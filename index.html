@@ -8,17 +8,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="icon" href="favicon.svg?v=5" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="lg-glow" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#f6c56b" stop-opacity=".5"/><stop offset="1" stop-color="#f6c56b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lg-flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1cf"/><stop offset=".45" stop-color="#f6c56b"/><stop offset="1" stop-color="#e08a2a"/></linearGradient>
+    <symbol id="logo-mark" viewBox="0 0 40 48">
+      <circle cx="20" cy="27" r="15" fill="url(#lg-glow)"/>
+      <path d="M5 46V19a15 15 0 0 1 30 0v27" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z" fill="url(#lg-flame)"/>
+      <ellipse cx="20" cy="28.6" rx="2" ry="3.4" fill="#fffaf0" opacity=".85"/>
+      <path d="M12 39.5h16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+  </defs>
+</svg>
 
 <a class="skip" href="#shop" data-i18n="skip">К каталогу</a>
 
 <header class="top">
   <div class="wrap top__row">
     <a href="#hero" class="brand" aria-label="Aura Lab">
-      <svg class="brand__mark" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 2c3 5 6 8 6 13a6 6 0 0 1-12 0c0-5 3-8 6-13z" fill="currentColor"/></svg>
-      <span>Aura Lab</span>
+      <svg class="brand__mark" viewBox="0 0 40 48" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="brand__text"><span class="brand__name">Aura</span><span class="brand__sub">Lab</span></span>
     </a>
     <nav class="nav" data-i18n-aria="aria_nav" aria-label="Главное меню">
       <a href="#shop" data-i18n="nav_shop">Каталог</a>
@@ -141,7 +155,7 @@
 
 <footer class="foot">
   <div class="wrap foot__row">
-    <span>© 2026 Aura Lab</span>
+    <span class="foot__brand"><svg class="brand__mark brand__mark--sm" viewBox="0 0 40 48" aria-hidden="true"><use href="#logo-mark"/></svg>© 2026 Aura Lab</span>
     <span data-i18n="foot_note">Сделано вручную в Баку</span>
   </div>
 </footer>
@@ -170,6 +184,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -43,8 +43,14 @@ p{max-width:62ch}
 /* Шапка */
 .top{position:sticky;top:0;z-index:40;background:rgba(29,25,40,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top__row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:1.55rem}
-.brand__mark{width:16px;height:22px;color:var(--honey)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--wax)}
+.brand__mark{width:34px;height:41px;color:var(--wax);flex-shrink:0;overflow:visible}
+.brand__text{display:flex;flex-direction:column;line-height:1}
+.brand__name{font-family:var(--serif);font-size:1.7rem;letter-spacing:.01em}
+.brand__sub{font-size:.68rem;letter-spacing:.62em;text-transform:uppercase;color:var(--honey-hi);margin-top:5px;padding-left:2px}
+.brand:hover .brand__mark{color:var(--honey-hi)}
+.foot__brand{display:flex;align-items:center;gap:10px}
+.brand__mark--sm{width:20px;height:24px}
 .nav{display:flex;gap:28px}
 .nav a{text-decoration:none;color:var(--wax-dim);font-size:1rem}
 .nav a:hover{color:var(--wax)}
@@ -292,7 +298,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
   .grid{grid-template-columns:1fr}
   .wrap{padding:0 18px}
   .langs button{padding:4px 8px}
-  .brand span{font-size:1.15rem}
+  .brand__name{font-size:1.4rem}
+  .brand__mark{width:28px;height:34px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
