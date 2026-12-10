@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
-<link rel="icon" href="favicon.svg?v=5" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="icon" href="favicon.svg?v=6" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -19,8 +19,9 @@
     <symbol id="logo-mark" viewBox="0 0 40 48">
       <circle cx="20" cy="27" r="15" fill="url(#lg-glow)"/>
       <path d="M5 46V19a15 15 0 0 1 30 0v27" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z" fill="url(#lg-flame)"/>
-      <ellipse cx="20" cy="28.6" rx="2" ry="3.4" fill="#fffaf0" opacity=".85"/>
+      <circle cx="20" cy="24" r="11" fill="url(#lg-glow)"><animate attributeName="opacity" dur="2.6s" repeatCount="indefinite" values=".7;1;.8;.95;.7"/></circle>
+      <path d="M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z" fill="url(#lg-flame)"><animate attributeName="d" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z;M20.8 11.5c3.6 5.8 5.9 9.6 5.9 14.4a6.6 6.6 0 0 1-13.2 0c0-4.6 2.9-8.6 7.3-14.4z;M19.3 12c4.2 5.5 7.2 9.4 7.2 14.1a6.6 6.6 0 0 1-13.2 0c0-4.3 2.2-8.3 6-14.1z;M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z"/></path>
+      <ellipse cx="20" cy="28.6" rx="2" ry="3.4" fill="#fffaf0" opacity=".85"><animate attributeName="ry" dur="2.4s" repeatCount="indefinite" values="3.4;3.8;3.2;3.4"/></ellipse>
       <path d="M12 39.5h16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
     </symbol>
   </defs>
@@ -184,6 +185,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
