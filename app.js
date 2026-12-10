@@ -142,7 +142,7 @@
 
   /* ---------- Товары ---------- */
   const P = [
-    { id:'miami', mood:'neon', throw:5, price:56, v:'#9e3a5f', label:'#fbeef3', tint:'#e07a9f', neon:true,
+    { id:'miami', mood:'neon', throw:5, price:56, v:'#b03a6c', label:'#fbeef3', tint:'#ef6fa3', neon:true,
       name:{ru:'Miami Neon',az:'Miami Neon',en:'Miami Neon',tr:'Miami Neon'},
       notes:{ru:['розовый грейпфрут','маракуйя','розовый перец'],az:['çəhrayı qreypfrut','marakuya','çəhrayı istiot'],en:['pink grapefruit','passion fruit','pink pepper'],tr:['pembe greyfurt','çarkıfelek','pembe biber']},
       desc:{ru:'Тёплая ночь у океана, неоновые вывески и синтвейв в колонках. Сочный, яркий и громкий аромат для вечеринки дома.',az:'Okean sahilində isti gecə, neon lövhələr və dinamiklərdə synthwave. Ev məclisi üçün şirəli, parlaq və güclü ətir.',en:'A warm night by the ocean, neon signs and synthwave on the speakers. A juicy, bright, loud scent for a party at home.',tr:'Okyanus kıyısında sıcak bir gece, neon tabelalar ve hoparlörde synthwave. Evde parti için sulu, parlak ve güçlü bir koku.'} },
@@ -181,7 +181,7 @@
   ];
   const SPEC = { burn:45, grams:220 };
   const MOODS = ['all','neon','calm','energy','evening','cozy'];
-  const MOOD_COLOR = { neon:'#e07a9f', calm:'#6fcfa8', energy:'#74c1d4', evening:'#a99bd6', cozy:'#e3b46a' };
+  const MOOD_COLOR = { neon:'#ef6fa3', calm:'#6fcfa8', energy:'#74c1d4', evening:'#a99bd6', cozy:'#e3b46a' };
   const throwHTML = p => `<span class="throw" style="--mc:${MOOD_COLOR[p.mood]}" aria-label="${t('throw')}: ${p.throw}/5">${[1,2,3,4,5].map(i=>`<i class="${i<=p.throw?'on':''}"></i>`).join('')}</span>`;
 
   /* ---------- Состояние ---------- */
