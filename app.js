@@ -7,10 +7,11 @@
   /* ---------- Тексты ---------- */
   const T = {
     ru: {
+      fact_burn_v:'45 ч', fact_cure_v:'14 дн.', meta_title:'Aura Lab — свечи ручной работы', meta_desc:'Соевые свечи ручной работы с ароматами настроения. Доставка по Баку.', aria_nav:'Главное меню', aria_lang:'Язык', aria_filter:'Фильтр по настроению', close:'Закрыть', pick_label:'Выберите свечу', hero_hint:'Нажмите на свечу, чтобы зажечь', minus:'Меньше', plus:'Больше',
       skip:'К каталогу', nav_shop:'Каталог', nav_craft:'Как мы делаем', nav_faq:'Вопросы', nav_contact:'Контакты',
       hero_title:'Свет, который пахнет настроением',
       hero_lead:'Соевые свечи, которые мы отливаем вручную в Баку небольшими партиями. Каждая горит около 45 часов и наполняет комнату одним ясным ароматом.',
-      hero_cta:'Выбрать свечу', hero_light:'Зажечь свечу', hero_out:'Задуть свечу', hero_hint:'Нажмите на фитиль', hero_label:'Гранатовый сад',
+      hero_cta:'Выбрать свечу', hero_light:'Зажечь свечу', hero_out:'Задуть свечу', hero_label:'Гранатовый сад',
       fact_soy:'соевый воск', fact_burn:'горения', fact_cure:'выдержки',
       shop_title:'Выберите настроение', shop_lead:'Мы собрали ароматы не по нотам, а по тому, что вы хотите почувствовать вечером.',
       craft_title:'Как рождается свеча', craft_lead:'От воска до вашей полки проходит три недели. Мы не торопим этот путь, поэтому аромат раскрывается ровно и долго.',
@@ -38,10 +39,11 @@
       msg_hi:'Здравствуйте! Меня зовут', msg_phone:'Мой номер',
     },
     az: {
+      fact_burn_v:'45 saat', fact_cure_v:'14 gün', meta_title:'Aura Lab — əl işi şamlar', meta_desc:'Əhval ətirli əl işi soya şamları. Bakı üzrə çatdırılma.', aria_nav:'Əsas menyu', aria_lang:'Dil', aria_filter:'Əhvala görə filtr', close:'Bağla', pick_label:'Şam seçin', hero_hint:'Yandırmaq üçün şama toxunun', minus:'Azalt', plus:'Artır',
       skip:'Kataloqa keç', nav_shop:'Kataloq', nav_craft:'Necə hazırlayırıq', nav_faq:'Suallar', nav_contact:'Əlaqə',
       hero_title:'Əhvalınızın ətri olan işıq',
       hero_lead:'Bakıda kiçik partiyalarla əl ilə tökdüyümüz soya şamları. Hər biri təxminən 45 saat yanır və otağı bir aydın ətirlə doldurur.',
-      hero_cta:'Şam seçin', hero_light:'Şamı yandırın', hero_out:'Şamı söndürün', hero_hint:'Fitilə toxunun', hero_label:'Nar bağı',
+      hero_cta:'Şam seçin', hero_light:'Şamı yandırın', hero_out:'Şamı söndürün', hero_label:'Nar bağı',
       fact_soy:'soya mumu', fact_burn:'yanma', fact_cure:'yetişmə',
       shop_title:'Əhvalınızı seçin', shop_lead:'Ətirləri notlara görə yox, axşam nə hiss etmək istədiyinizə görə qruplaşdırdıq.',
       craft_title:'Şam necə yaranır', craft_lead:'Mumdan rəfinizə qədər üç həftə keçir. Bu yolu tələsdirmirik, ona görə də ətir bərabər və uzun açılır.',
@@ -69,10 +71,11 @@
       msg_hi:'Salam! Mənim adım', msg_phone:'Nömrəm',
     },
     en: {
+      fact_burn_v:'45 h', fact_cure_v:'14 days', meta_title:'Aura Lab — handmade candles', meta_desc:'Hand-poured soy candles with mood scents. Delivery across Baku.', aria_nav:'Main menu', aria_lang:'Language', aria_filter:'Filter by mood', close:'Close', pick_label:'Choose a candle', hero_hint:'Tap the candle to light it', minus:'Fewer', plus:'More',
       skip:'Skip to shop', nav_shop:'Shop', nav_craft:'How we make them', nav_faq:'FAQ', nav_contact:'Contact',
       hero_title:'Light that smells like a mood',
       hero_lead:'Soy candles hand-poured in small batches in Baku. Each one burns for about 45 hours and fills the room with one clear scent.',
-      hero_cta:'Choose a candle', hero_light:'Light the candle', hero_out:'Blow it out', hero_hint:'Tap the wick', hero_label:'Pomegranate garden',
+      hero_cta:'Choose a candle', hero_light:'Light the candle', hero_out:'Blow it out', hero_label:'Pomegranate garden',
       fact_soy:'soy wax', fact_burn:'burn time', fact_cure:'curing',
       shop_title:'Pick a mood', shop_lead:'We grouped our scents not by notes, but by how you want your evening to feel.',
       craft_title:'How a candle is made', craft_lead:'It takes three weeks from wax to your shelf. We don’t rush it, so the scent throws evenly and lasts.',
@@ -100,10 +103,11 @@
       msg_hi:'Hello! My name is', msg_phone:'My number',
     },
     tr: {
+      fact_burn_v:'45 saat', fact_cure_v:'14 gün', meta_title:'Aura Lab — el yapımı mumlar', meta_desc:'Ruh haline göre kokulu, el yapımı soya mumları. Bakü içi teslimat.', aria_nav:'Ana menü', aria_lang:'Dil', aria_filter:'Ruh haline göre filtre', close:'Kapat', pick_label:'Mum seçin', hero_hint:'Yakmak için muma dokunun', minus:'Azalt', plus:'Artır',
       skip:'Kataloğa geç', nav_shop:'Katalog', nav_craft:'Nasıl yapıyoruz', nav_faq:'Sorular', nav_contact:'İletişim',
       hero_title:'Ruh halinizin kokusunu taşıyan ışık',
       hero_lead:'Bakü’de küçük partiler halinde elle döktüğümüz soya mumları. Her biri yaklaşık 45 saat yanar ve odayı tek, net bir kokuyla doldurur.',
-      hero_cta:'Mum seçin', hero_light:'Mumu yakın', hero_out:'Mumu söndürün', hero_hint:'Fitile dokunun', hero_label:'Nar bahçesi',
+      hero_cta:'Mum seçin', hero_light:'Mumu yakın', hero_out:'Mumu söndürün', hero_label:'Nar bahçesi',
       fact_soy:'soya mumu', fact_burn:'yanma', fact_cure:'dinlendirme',
       shop_title:'Ruh halinizi seçin', shop_lead:'Kokuları notalara göre değil, akşam ne hissetmek istediğinize göre grupladık.',
       craft_title:'Bir mum nasıl doğar', craft_lead:'Mumdan rafınıza kadar üç hafta geçer. Bu yolu acele ettirmiyoruz, bu yüzden koku dengeli ve uzun süre yayılır.',
@@ -175,16 +179,20 @@
   function applyLang(){
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
+    document.title = t('meta_title');
+    $('#metaDesc').setAttribute('content', t('meta_desc'));
     document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
     updateLightLabel();
-    renderFilters(); renderGrid(); renderCart();
+    renderHero(); renderFilters(); renderGrid(); renderCart();
   }
   document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
     lang = b.dataset.lang; localStorage.setItem('aura_lang', lang); applyLang();
   }));
 
-  /* ---------- Свеча в hero ---------- */
+  /* ---------- Hero: выбор свечи и пламя ---------- */
   const lightBtn = $('#lightBtn'), heroCandle = $('#heroCandle');
+  let heroId = P[0].id;
   function toggleLight(){ document.body.classList.toggle('lit'); updateLightLabel(); }
   function updateLightLabel(){
     const lit = document.body.classList.contains('lit');
@@ -195,17 +203,48 @@
   lightBtn.addEventListener('click', toggleLight);
   heroCandle.addEventListener('click', toggleLight);
 
+  function renderHero(){
+    const p = byId(heroId);
+    heroCandle.style.cssText = `--v:${p.v};--label:${p.label}`;
+    heroCandle.innerHTML = candleInner(p);
+    document.documentElement.style.setProperty('--hero-tint', p.tint);
+    $('#picker').innerHTML = P.map(x => `
+      <button class="picker__item" role="radio" aria-checked="${x.id===heroId}" tabindex="${x.id===heroId?0:-1}" data-pick="${x.id}" style="--v:${x.v};--label:${x.label}" title="${x.name[lang]}">
+        <span class="picker__jar"></span><span class="sr">${x.name[lang]}</span>
+      </button>`).join('');
+    $('#pick').innerHTML = `
+      <div class="pick__text">
+        <span class="pick__mood">${t(p.mood)}</span>
+        <h2 class="pick__name">${p.name[lang]}</h2>
+        <p class="pick__notes">${p.notes[lang].join(', ')}</p>
+      </div>
+      <div class="pick__buy">
+        <span class="pick__price">${money(p.price)}</span>
+        <button class="btn btn--honey" data-add="${p.id}">${t('add')}</button>
+      </div>`;
+    updateLightLabel();
+  }
+  function pick(id){ heroId = id; renderHero(); $(`[data-pick="${id}"]`).focus(); }
+  $('#picker').addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) pick(b.dataset.pick); });
+  $('#picker').addEventListener('keydown', e => {
+    if (!['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].includes(e.key)) return;
+    e.preventDefault();
+    const i = P.findIndex(x => x.id === heroId), d = (e.key==='ArrowRight'||e.key==='ArrowDown') ? 1 : -1;
+    pick(P[(i + d + P.length) % P.length].id);
+  });
+  $('#pick').addEventListener('click', e => { const a = e.target.closest('[data-add]'); if (a) addToCart(a.dataset.add, 1); });
+
   /* ---------- Рисунок свечи ---------- */
-  const candleHTML = (p, extra='') => `
-    <span class="candle ${extra}" style="--v:${p.v};--label:${p.label}" aria-hidden="true">
+  const candleInner = p => `
       <span class="candle__halo"></span>
       <span class="candle__flame"><span></span></span>
       <span class="candle__wick"></span>
       <span class="candle__jar"><span class="candle__wax"></span>
         <span class="candle__label" ${p.labelText ? `style="color:${p.labelText}"` : ''}><em>Aura</em><small>${p.name[lang]}</small></span>
       </span>
-      <span class="candle__shadow"></span>
-    </span>`;
+      <span class="candle__shadow"></span>`;
+  const candleHTML = (p, extra='') => `
+    <span class="candle ${extra}" style="--v:${p.v};--label:${p.label}" aria-hidden="true">${candleInner(p)}</span>`;
 
   /* ---------- Каталог ---------- */
   function renderFilters(){
@@ -263,7 +302,7 @@
           <div>${t('size')}<strong>${SPEC.grams} ${t('grams')}</strong></div>
         </div>
         <div class="modal__buy">
-          <div class="qty"><button data-q="-1" aria-label="−">−</button><span id="mq">1</span><button data-q="1" aria-label="+">+</button></div>
+          <div class="qty"><button data-q="-1" aria-label="${t('minus')}">−</button><span id="mq">1</span><button data-q="1" aria-label="${t('plus')}">+</button></div>
           <button class="btn btn--honey" id="modalAdd">${t('add')}</button>
         </div>
       </div>`;
@@ -306,7 +345,7 @@
           <div>
             <div class="line__name">${p.name[lang]}</div>
             <div class="line__meta">
-              <div class="qty"><button data-dec="${id}" aria-label="−">−</button><span>${q}</span><button data-inc="${id}" aria-label="+">+</button></div>
+              <div class="qty"><button data-dec="${id}" aria-label="${t('minus')}">−</button><span>${q}</span><button data-inc="${id}" aria-label="${t('plus')}">+</button></div>
               <button class="line__remove" data-rm="${id}">${t('remove')}</button>
             </div>
           </div>

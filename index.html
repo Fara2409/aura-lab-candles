@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aura Lab — свечи ручной работы</title>
-<meta name="description" content="Соевые свечи ручной работы с ароматами настроения. Доставка по Баку.">
+<title data-i18n="meta_title">Aura Lab — свечи ручной работы</title>
+<meta name="description" id="metaDesc" content="Соевые свечи ручной работы с ароматами настроения. Доставка по Баку.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
@@ -16,24 +16,24 @@
 
 <header class="top">
   <div class="wrap top__row">
-    <a href="#" class="brand" aria-label="Aura Lab">
+    <a href="#hero" class="brand" aria-label="Aura Lab">
       <svg class="brand__mark" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 2c3 5 6 8 6 13a6 6 0 0 1-12 0c0-5 3-8 6-13z" fill="currentColor"/></svg>
       <span>Aura Lab</span>
     </a>
-    <nav class="nav" aria-label="Главное меню">
+    <nav class="nav" data-i18n-aria="aria_nav" aria-label="Главное меню">
       <a href="#shop" data-i18n="nav_shop">Каталог</a>
       <a href="#craft" data-i18n="nav_craft">Как мы делаем</a>
       <a href="#faq" data-i18n="nav_faq">Вопросы</a>
       <a href="#contact" data-i18n="nav_contact">Контакты</a>
     </nav>
     <div class="top__tools">
-      <div class="langs" role="group" aria-label="Язык">
+      <div class="langs" role="group" data-i18n-aria="aria_lang" aria-label="Язык">
         <button data-lang="ru" aria-pressed="true">RU</button>
         <button data-lang="az" aria-pressed="false">AZ</button>
         <button data-lang="en" aria-pressed="false">EN</button>
         <button data-lang="tr" aria-pressed="false">TR</button>
       </div>
-      <button class="cart-btn" id="cartOpen" aria-label="Корзина">
+      <button class="cart-btn" id="cartOpen" data-i18n-aria="cart_title" aria-label="Корзина">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8zm3 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
         <span class="cart-btn__count" id="cartCount">0</span>
       </button>
@@ -42,7 +42,7 @@
 </header>
 
 <main>
-  <!-- HERO: свеча, которую можно зажечь -->
+  <!-- HERO: выбор свечи, её можно зажечь -->
   <section class="hero" id="hero">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="wrap hero__grid">
@@ -55,22 +55,18 @@
         </div>
         <ul class="hero__facts">
           <li><strong>100%</strong> <span data-i18n="fact_soy">соевый воск</span></li>
-          <li><strong>45 ч</strong> <span data-i18n="fact_burn">горения</span></li>
-          <li><strong>14 дн.</strong> <span data-i18n="fact_cure">выдержки</span></li>
+          <li><strong data-i18n="fact_burn_v">45 ч</strong> <span data-i18n="fact_burn">горения</span></li>
+          <li><strong data-i18n="fact_cure_v">14 дн.</strong> <span data-i18n="fact_cure">выдержки</span></li>
         </ul>
       </div>
-      <div class="hero__stage">
-        <button class="candle candle--hero" id="heroCandle" style="--v:#5a2633;--label:#efd9c4" aria-label="Зажечь свечу" data-i18n-aria="hero_light">
-          <span class="candle__halo"></span>
-          <span class="candle__flame"><span></span></span>
-          <span class="candle__wick"></span>
-          <span class="candle__jar">
-            <span class="candle__wax"></span>
-            <span class="candle__label"><em>Aura</em><small data-i18n="hero_label">Гранатовый сад</small></span>
-          </span>
-          <span class="candle__shadow"></span>
-        </button>
-        <p class="hero__hint" id="heroHint" data-i18n="hero_hint">Нажмите на фитиль</p>
+      <div class="hero__stage" id="heroStage">
+        <div class="arch">
+          <p class="hero__hint" data-i18n="hero_hint">Нажмите на свечу, чтобы зажечь</p>
+          <button class="candle candle--hero" id="heroCandle" aria-pressed="false"></button>
+          <span class="arch__shelf" aria-hidden="true"></span>
+        </div>
+        <div class="picker" id="picker" role="radiogroup" data-i18n-aria="pick_label" aria-label="Выберите свечу"></div>
+        <div class="pick" id="pick" aria-live="polite"></div>
       </div>
     </div>
   </section>
@@ -82,7 +78,7 @@
         <h2 data-i18n="shop_title">Выберите настроение</h2>
         <p data-i18n="shop_lead">Мы собрали ароматы не по нотам, а по тому, что вы хотите почувствовать вечером.</p>
       </div>
-      <div class="filters" role="group" aria-label="Фильтр по настроению" id="filters"></div>
+      <div class="filters" role="group" data-i18n-aria="aria_filter" aria-label="Фильтр по настроению" id="filters"></div>
       <div class="grid" id="grid"></div>
     </div>
   </section>
@@ -152,16 +148,16 @@
 
 <!-- Карточка товара -->
 <dialog class="modal" id="modal">
-  <button class="modal__close" id="modalClose" aria-label="Закрыть">×</button>
+  <button class="modal__close" id="modalClose" data-i18n-aria="close" aria-label="Закрыть">×</button>
   <div class="modal__body" id="modalBody"></div>
 </dialog>
 
 <!-- Корзина -->
 <div class="scrim" id="scrim" hidden></div>
-<aside class="drawer" id="drawer" aria-label="Корзина" aria-hidden="true">
+<aside class="drawer" id="drawer" data-i18n-aria="cart_title" aria-label="Корзина" aria-hidden="true">
   <div class="drawer__head">
     <h2 data-i18n="cart_title">Ваша корзина</h2>
-    <button class="modal__close" id="cartClose" aria-label="Закрыть">×</button>
+    <button class="modal__close" id="cartClose" data-i18n-aria="close" aria-label="Закрыть">×</button>
   </div>
   <div class="ship" id="ship"></div>
   <div class="drawer__items" id="cartItems"></div>
