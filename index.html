@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura Lab — свечи ручной работы</title>
+<meta name="description" content="Соевые свечи ручной работы с ароматами настроения. Доставка по Баку.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#shop" data-i18n="skip">К каталогу</a>
+
+<header class="top">
+  <div class="wrap top__row">
+    <a href="#" class="brand" aria-label="Aura Lab">
+      <svg class="brand__mark" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 2c3 5 6 8 6 13a6 6 0 0 1-12 0c0-5 3-8 6-13z" fill="currentColor"/></svg>
+      <span>Aura Lab</span>
+    </a>
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#shop" data-i18n="nav_shop">Каталог</a>
+      <a href="#craft" data-i18n="nav_craft">Как мы делаем</a>
+      <a href="#faq" data-i18n="nav_faq">Вопросы</a>
+      <a href="#contact" data-i18n="nav_contact">Контакты</a>
+    </nav>
+    <div class="top__tools">
+      <div class="langs" role="group" aria-label="Язык">
+        <button data-lang="ru" aria-pressed="true">RU</button>
+        <button data-lang="az" aria-pressed="false">AZ</button>
+        <button data-lang="en" aria-pressed="false">EN</button>
+        <button data-lang="tr" aria-pressed="false">TR</button>
+      </div>
+      <button class="cart-btn" id="cartOpen" aria-label="Корзина">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8zm3 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO: свеча, которую можно зажечь -->
+  <section class="hero" id="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 data-i18n="hero_title">Свет, который пахнет настроением</h1>
+        <p class="hero__lead" data-i18n="hero_lead">Соевые свечи, которые мы отливаем вручную в Баку небольшими партиями. Каждая горит около 45 часов и наполняет комнату одним ясным ароматом.</p>
+        <div class="hero__actions">
+          <a href="#shop" class="btn btn--honey" data-i18n="hero_cta">Выбрать свечу</a>
+          <button class="btn btn--ghost" id="lightBtn" data-i18n="hero_light">Зажечь свечу</button>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>100%</strong> <span data-i18n="fact_soy">соевый воск</span></li>
+          <li><strong>45 ч</strong> <span data-i18n="fact_burn">горения</span></li>
+          <li><strong>14 дн.</strong> <span data-i18n="fact_cure">выдержки</span></li>
+        </ul>
+      </div>
+      <div class="hero__stage">
+        <button class="candle candle--hero" id="heroCandle" style="--v:#5a2633;--label:#efd9c4" aria-label="Зажечь свечу" data-i18n-aria="hero_light">
+          <span class="candle__halo"></span>
+          <span class="candle__flame"><span></span></span>
+          <span class="candle__wick"></span>
+          <span class="candle__jar">
+            <span class="candle__wax"></span>
+            <span class="candle__label"><em>Aura</em><small data-i18n="hero_label">Гранатовый сад</small></span>
+          </span>
+          <span class="candle__shadow"></span>
+        </button>
+        <p class="hero__hint" id="heroHint" data-i18n="hero_hint">Нажмите на фитиль</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАТАЛОГ -->
+  <section class="shop" id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="shop_title">Выберите настроение</h2>
+        <p data-i18n="shop_lead">Мы собрали ароматы не по нотам, а по тому, что вы хотите почувствовать вечером.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр по настроению" id="filters"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- ПРОЦЕСС (реальная последовательность — поэтому с номерами) -->
+  <section class="craft" id="craft">
+    <div class="wrap craft__grid">
+      <div>
+        <h2 data-i18n="craft_title">Как рождается свеча</h2>
+        <p class="craft__lead" data-i18n="craft_lead">От воска до вашей полки проходит три недели. Мы не торопим этот путь, поэтому аромат раскрывается ровно и долго.</p>
+      </div>
+      <ol class="steps">
+        <li><h3 data-i18n="s1_t">Плавим воск</h3><p data-i18n="s1_d">Натуральный соевый воск без парафина нагреваем до 80 °C и вручную вмешиваем парфюмерное масло.</p></li>
+        <li><h3 data-i18n="s2_t">Отливаем в стекло</h3><p data-i18n="s2_d">Разливаем по одной свече, ставим хлопковый фитиль и даём воску медленно остыть.</p></li>
+        <li><h3 data-i18n="s3_t">Выдерживаем 14 дней</h3><p data-i18n="s3_d">За две недели аромат связывается с воском. Только после этого свеча едет к вам.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ДОСТАВКА -->
+  <section class="info">
+    <div class="wrap info__row">
+      <div><h3 data-i18n="i1_t">Доставка по Баку</h3><p data-i18n="i1_d">1–2 дня курьером. Бесплатно от 100 ₼.</p></div>
+      <div><h3 data-i18n="i2_t">Оплата</h3><p data-i18n="i2_d">Картой, переводом или наличными при получении.</p></div>
+      <div><h3 data-i18n="i3_t">В подарок</h3><p data-i18n="i3_d">Упакуем в коробку с открыткой и вашим текстом.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap wrap--narrow">
+      <h2 data-i18n="faq_title">Частые вопросы</h2>
+      <details><summary data-i18n="q1">Сколько горит одна свеча?</summary><p data-i18n="a1">Около 45 часов. Чтобы воск плавился ровно, в первый раз держите свечу зажжённой 2–3 часа, пока расплавится вся поверхность.</p></details>
+      <details><summary data-i18n="q2">Свечи безопасны для дома с детьми и животными?</summary><p data-i18n="a2">Соевый воск и хлопковый фитиль не дают копоти. Не оставляйте свечу без присмотра и держите её подальше от штор и питомцев.</p></details>
+      <details><summary data-i18n="q3">Можно ли заказать свечу с моим текстом?</summary><p data-i18n="a3">Да. Напишите нам в WhatsApp, и мы сделаем этикетку с именем или пожеланием. Это занимает 3–4 дня.</p></details>
+      <details><summary data-i18n="q4">Что делать со стеклом, когда свеча догорит?</summary><p data-i18n="a4">Принесите стакан нам, и мы наполним его заново со скидкой 15%. Или используйте его под кисти, ручки или суккулент.</p></details>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="contact" id="contact">
+    <div class="wrap contact__grid">
+      <div>
+        <h2 data-i18n="contact_title">Напишите нам</h2>
+        <p data-i18n="contact_lead">Поможем подобрать аромат, соберём подарочный набор или ответим на любой вопрос.</p>
+        <ul class="contact__list">
+          <li><a href="https://wa.me/994517450079" target="_blank" rel="noopener">WhatsApp +994 51 745 00 79</a></li>
+          <li><a href="https://wa.me/994702091747" target="_blank" rel="noopener">WhatsApp +994 70 209 17 47</a></li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm">
+        <label><span data-i18n="f_name">Ваше имя</span><input name="name" required autocomplete="name"></label>
+        <label><span data-i18n="f_phone">Телефон или WhatsApp</span><input name="phone" required autocomplete="tel" inputmode="tel"></label>
+        <label><span data-i18n="f_msg">Сообщение</span><textarea name="msg" rows="4"></textarea></label>
+        <button class="btn btn--honey" type="submit" data-i18n="f_send">Отправить в WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <span>© 2026 Aura Lab</span>
+    <span data-i18n="foot_note">Сделано вручную в Баку</span>
+  </div>
+</footer>
+
+<!-- Карточка товара -->
+<dialog class="modal" id="modal">
+  <button class="modal__close" id="modalClose" aria-label="Закрыть">×</button>
+  <div class="modal__body" id="modalBody"></div>
+</dialog>
+
+<!-- Корзина -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Корзина" aria-hidden="true">
+  <div class="drawer__head">
+    <h2 data-i18n="cart_title">Ваша корзина</h2>
+    <button class="modal__close" id="cartClose" aria-label="Закрыть">×</button>
+  </div>
+  <div class="ship" id="ship"></div>
+  <div class="drawer__items" id="cartItems"></div>
+  <div class="drawer__foot">
+    <div class="drawer__total"><span data-i18n="cart_total">Итого</span><strong id="cartTotal">0 ₼</strong></div>
+    <button class="btn btn--honey btn--wide" id="checkout" data-i18n="cart_checkout">Оформить заказ в WhatsApp</button>
+    <p class="drawer__note" data-i18n="cart_note">Мы подтвердим заказ и время доставки в течение часа.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
