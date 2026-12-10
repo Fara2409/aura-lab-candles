@@ -142,15 +142,15 @@
 
   /* ---------- Товары ---------- */
   const P = [
-    { id:'miami', mood:'neon', throw:5, price:56, v:'#c2185b', label:'#fff0f6', tint:'#ff3d8b', neon:true,
+    { id:'miami', mood:'neon', throw:5, price:56, v:'#9e3a5f', label:'#fbeef3', tint:'#e07a9f', neon:true,
       name:{ru:'Miami Neon',az:'Miami Neon',en:'Miami Neon',tr:'Miami Neon'},
       notes:{ru:['розовый грейпфрут','маракуйя','розовый перец'],az:['çəhrayı qreypfrut','marakuya','çəhrayı istiot'],en:['pink grapefruit','passion fruit','pink pepper'],tr:['pembe greyfurt','çarkıfelek','pembe biber']},
       desc:{ru:'Тёплая ночь у океана, неоновые вывески и синтвейв в колонках. Сочный, яркий и громкий аромат для вечеринки дома.',az:'Okean sahilində isti gecə, neon lövhələr və dinamiklərdə synthwave. Ev məclisi üçün şirəli, parlaq və güclü ətir.',en:'A warm night by the ocean, neon signs and synthwave on the speakers. A juicy, bright, loud scent for a party at home.',tr:'Okyanus kıyısında sıcak bir gece, neon tabelalar ve hoparlörde synthwave. Evde parti için sulu, parlak ve güçlü bir koku.'} },
-    { id:'matcha', mood:'energy', throw:3, price:49, v:'#1f5a43', label:'#eafff5', tint:'#1ff2a0', neon:true,
+    { id:'matcha', mood:'energy', throw:3, price:49, v:'#2e5e4b', label:'#eef7f2', tint:'#6fcfa8', neon:true,
       name:{ru:'Matcha Flow',az:'Matcha Flow',en:'Matcha Flow',tr:'Matcha Flow'},
       notes:{ru:['чай матча','лист лайма','кедр'],az:['matça çayı','laym yarpağı','sidr'],en:['matcha','lime leaf','cedar'],tr:['matcha çayı','misket yaprağı','sedir']},
       desc:{ru:'Зелёный, свежий и собранный. Помогает войти в рабочий поток и не отвлекаться.',az:'Yaşıl, təzə və toplu. İş axınına girməyə və diqqəti dağıtmamağa kömək edir.',en:'Green, fresh and focused. Helps you get into a work flow and stay there.',tr:'Yeşil, taze ve odaklı. İş akışına girmenize ve orada kalmanıza yardım eder.'} },
-    { id:'sunset', mood:'neon', throw:4, price:55, v:'#f1d4de', label:'#2a1f33', labelText:'#fff0f6', tint:'#ff7ab0', neon:true,
+    { id:'sunset', mood:'neon', throw:4, price:55, v:'#f1d4de', label:'#2a1f33', labelText:'#fff0f6', tint:'#e3a3bb', neon:true,
       name:{ru:'Sunset Drive',az:'Sunset Drive',en:'Sunset Drive',tr:'Sunset Drive'},
       notes:{ru:['ежевика','морская соль','белый мускус'],az:['böyürtkən','dəniz duzu','ağ müşk'],en:['blackberry','sea salt','white musk'],tr:['böğürtlen','deniz tuzu','beyaz misk']},
       desc:{ru:'Поездка вдоль моря на закате с открытыми окнами. Ягоды, соль и мягкий мускус.',az:'Gün batımında pəncərələri açıq dəniz kənarı ilə gəzinti. Giləmeyvə, duz və yumşaq müşk.',en:'A drive along the sea at sunset with the windows down. Berries, salt and soft musk.',tr:'Gün batımında camlar açık sahil yolunda bir sürüş. Böğürtlen, tuz ve yumuşak misk.'} },
@@ -181,7 +181,7 @@
   ];
   const SPEC = { burn:45, grams:220 };
   const MOODS = ['all','neon','calm','energy','evening','cozy'];
-  const MOOD_COLOR = { neon:'#ff3d8b', calm:'#1ff2a0', energy:'#22d3ee', evening:'#a78bfa', cozy:'#f6c56b' };
+  const MOOD_COLOR = { neon:'#e07a9f', calm:'#6fcfa8', energy:'#74c1d4', evening:'#a99bd6', cozy:'#e3b46a' };
   const throwHTML = p => `<span class="throw" style="--mc:${MOOD_COLOR[p.mood]}" aria-label="${t('throw')}: ${p.throw}/5">${[1,2,3,4,5].map(i=>`<i class="${i<=p.throw?'on':''}"></i>`).join('')}</span>`;
 
   /* ---------- Состояние ---------- */
