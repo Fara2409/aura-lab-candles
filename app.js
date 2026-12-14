@@ -17,7 +17,7 @@
       occ1:'Новый год', occ2:'Свадьба и помолвка', occ3:'День рождения', occ4:'8 Марта', occ5:'Подарки коллегам',
       shop_eyebrow:'Каталог', shop_title:'Готовые подарки', shop_lead:'Добавьте понравившееся в заказ, и мы пришлём цену, фото вариантов и сроки в WhatsApp.',
       custom_eyebrow:'На заказ', custom_title:'Сделаем свечу по вашей идее', custom_lead:'Выберите, что вам нравится, и напишите нам. Подберём цвет, аромат, упаковку и надпись под ваш повод.', custom_cta:'Обсудить идею в WhatsApp',
-      custom_card_t:'Ваша идея', custom_card_d:'Тюльпаны, пионы, розы, свечи-баблы и не только. Сделаем в ваших цветах.', custom_card_btn:'Выбрать идею',
+      custom_note:'Картинки — наши иллюстрации. Фото похожих работ пришлём в WhatsApp.', custom_card_t:'Ваша идея', custom_card_d:'Тюльпаны, пионы, розы, свечи-баблы и не только. Сделаем в ваших цветах.', custom_card_btn:'Выбрать идею',
       ask:'Спросить', want:'Хочу',
       gal_eyebrow:'Мастерская', gal_title:'Наши работы', gal_lead:'Кадры из нашей мастерской: так выглядят подарки, которые получают наши клиенты.', photo:'Фото',
       how_eyebrow:'Просто и быстро', how_title:'Как заказать', how_lead:'Без регистрации и онлайн-оплаты. Всё обсуждаем лично в WhatsApp.',
@@ -53,7 +53,7 @@
       occ1:'Yeni il', occ2:'Toy və nişan', occ3:'Ad günü', occ4:'8 Mart', occ5:'Həmkarlara hədiyyə',
       shop_eyebrow:'Kataloq', shop_title:'Hazır hədiyyələr', shop_lead:'Bəyəndiklərinizi sifarişə əlavə edin, qiyməti, variantların şəkillərini və müddəti WhatsApp-da göndərək.',
       custom_eyebrow:'Sifarişlə', custom_title:'İdeyanıza görə şam hazırlayaq', custom_lead:'Xoşunuza gələni seçin və bizə yazın. Rəngi, ətri, qablaşdırmanı və yazını münasibətinizə uyğun seçərik.', custom_cta:'İdeyanı WhatsApp-da müzakirə edin',
-      custom_card_t:'Sizin ideyanız', custom_card_d:'Lalələr, pionlar, qızılgüllər, bubble şamlar və daha çoxu. Sizin rənglərdə hazırlayarıq.', custom_card_btn:'İdeya seçin',
+      custom_note:'Şəkillər bizim illüstrasiyalarımızdır. Oxşar işlərin fotolarını WhatsApp-da göndərərik.', custom_card_t:'Sizin ideyanız', custom_card_d:'Lalələr, pionlar, qızılgüllər, bubble şamlar və daha çoxu. Sizin rənglərdə hazırlayarıq.', custom_card_btn:'İdeya seçin',
       ask:'Soruşun', want:'İstəyirəm',
       gal_eyebrow:'Emalatxana', gal_title:'İşlərimiz', gal_lead:'Emalatxanamızdan kadrlar: müştərilərimizin aldığı hədiyyələr belə görünür.', photo:'Şəkil',
       how_eyebrow:'Sadə və tez', how_title:'Necə sifariş etməli', how_lead:'Qeydiyyat və onlayn ödəniş yoxdur. Hər şeyi WhatsApp-da şəxsən danışırıq.',
@@ -89,7 +89,7 @@
       occ1:'New Year', occ2:'Weddings & engagements', occ3:'Birthdays', occ4:'Women’s Day', occ5:'Gifts for colleagues',
       shop_eyebrow:'Shop', shop_title:'Ready-made gifts', shop_lead:'Add what you like to your order and we’ll send the price, photos of options and timing on WhatsApp.',
       custom_eyebrow:'Custom', custom_title:'A candle made to your idea', custom_lead:'Pick what you like and message us. We’ll match the colour, scent, wrapping and text to your occasion.', custom_cta:'Discuss your idea on WhatsApp',
-      custom_card_t:'Your idea', custom_card_d:'Tulips, peonies, roses, bubble candles and more. Made in your colours.', custom_card_btn:'Pick an idea',
+      custom_note:'Pictures are our illustrations. We’ll send photos of similar pieces on WhatsApp.', custom_card_t:'Your idea', custom_card_d:'Tulips, peonies, roses, bubble candles and more. Made in your colours.', custom_card_btn:'Pick an idea',
       ask:'Ask', want:'I want',
       gal_eyebrow:'Workshop', gal_title:'Our work', gal_lead:'Shots from our workshop: this is what our customers’ gifts look like.', photo:'Photo',
       how_eyebrow:'Quick and easy', how_title:'How to order', how_lead:'No sign-up, no online payment. We sort everything out with you on WhatsApp.',
@@ -125,7 +125,7 @@
       occ1:'Yılbaşı', occ2:'Düğün ve nişan', occ3:'Doğum günü', occ4:'8 Mart', occ5:'İş arkadaşlarına hediye',
       shop_eyebrow:'Katalog', shop_title:'Hazır hediyeler', shop_lead:'Beğendiklerinizi siparişe ekleyin; fiyatı, seçeneklerin fotoğraflarını ve süreyi WhatsApp’tan gönderelim.',
       custom_eyebrow:'Özel sipariş', custom_title:'Fikrinize göre mum yapalım', custom_lead:'Beğendiğinizi seçin ve bize yazın. Rengi, kokuyu, paketi ve yazıyı özel gününüze göre seçeriz.', custom_cta:'Fikrinizi WhatsApp’ta konuşalım',
-      custom_card_t:'Sizin fikriniz', custom_card_d:'Laleler, şakayıklar, güller, bubble mumlar ve daha fazlası. Sizin renklerinizde yaparız.', custom_card_btn:'Fikir seçin',
+      custom_note:'Görseller bizim illüstrasyonlarımızdır. Benzer çalışmaların fotoğraflarını WhatsApp’tan göndeririz.', custom_card_t:'Sizin fikriniz', custom_card_d:'Laleler, şakayıklar, güller, bubble mumlar ve daha fazlası. Sizin renklerinizde yaparız.', custom_card_btn:'Fikir seçin',
       ask:'Sorun', want:'İstiyorum',
       gal_eyebrow:'Atölye', gal_title:'Çalışmalarımız', gal_lead:'Atölyemizden kareler: müşterilerimizin aldığı hediyeler böyle görünüyor.', photo:'Fotoğraf',
       how_eyebrow:'Kolay ve hızlı', how_title:'Nasıl sipariş verilir', how_lead:'Üyelik ve online ödeme yok. Her şeyi WhatsApp’ta birlikte konuşuyoruz.',
@@ -187,14 +187,12 @@
     rings:'<circle cx="9.5" cy="14" r="5"/><circle cx="14.5" cy="14" r="5"/><path d="M12.6 5.5L14 4l1.4 1.5L14 7z"/>',
   };
   const K = [
-    { id:'tulip', ru:'Букеты тюльпанов', az:'Lalə buketləri', en:'Tulip bouquets', tr:'Lale buketleri' },
-    { id:'peony', ru:'Пионы', az:'Pionlar', en:'Peonies', tr:'Şakayıklar' },
-    { id:'rose', ru:'Розы', az:'Qızılgüllər', en:'Roses', tr:'Güller' },
-    { id:'bubble', ru:'Свечи-баблы', az:'Bubble şamlar', en:'Bubble candles', tr:'Bubble mumlar' },
-    { id:'pearl', ru:'Свечи с жемчугом', az:'İncili şamlar', en:'Pearl candles', tr:'İncili mumlar' },
-    { id:'glass', ru:'Свечи в стакане', az:'Stəkanda şamlar', en:'Candles in glass', tr:'Bardak mumlar' },
-    { id:'box', ru:'Подарочные боксы', az:'Hədiyyə qutuları', en:'Gift boxes', tr:'Hediye kutuları' },
-    { id:'rings', ru:'Свадебные комплименты', az:'Toy hədiyyələri', en:'Wedding favours', tr:'Düğün hediyelikleri' },
+    { id:'tulips', ru:'Букеты тюльпанов', az:'Lalə buketləri', en:'Tulip bouquets', tr:'Lale buketleri' },
+    { id:'bubbles', ru:'Свечи-баблы', az:'Bubble şamlar', en:'Bubble candles', tr:'Bubble mumlar' },
+    { id:'bouquets', ru:'Букеты-свечи в обёртке', az:'Qablaşdırılmış buket şamlar', en:'Wrapped bouquet candles', tr:'Ambalajlı buket mumlar' },
+    { id:'roses', ru:'Свечи-розы', az:'Qızılgül şamlar', en:'Rose candles', tr:'Gül mumlar' },
+    { id:'flowerpot', ru:'Цветы в кашпо', az:'Dibçəkdə çiçəklər', en:'Flowers in a pot', tr:'Saksıda çiçekler' },
+    { id:'hatbox', ru:'Букет в шляпной коробке', az:'Şlyapa qutusunda buket', en:'Bouquet in a hat box', tr:'Silindir kutuda buket' },
   ];
   const GAL = ['swirl','xmas-pack','tulip-box2','favor-rows','xmas-table','tulip-close'];
 
@@ -293,7 +291,7 @@
   function renderKinds(){
     $('#kinds').innerHTML = K.map(k => `
       <li><a class="kind" href="${wa(`${t('idea_hi')} ${k[lang]}`)}" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k.id]}</svg>
+        ${img('idea-'+k.id, k[lang], 'kind__img')}
         <span class="kind__name">${k[lang]}</span>
         <span class="kind__go">${t('ask')} →</span>
       </a></li>`).join('');
