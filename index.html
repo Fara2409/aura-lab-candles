@@ -3,26 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta_title">Aura Lab — свечи ручной работы</title>
-<meta name="description" id="metaDesc" content="Соевые свечи ручной работы с ароматами настроения. Доставка по Баку.">
+<title data-i18n="meta_title">Aroma Candle — свечи ручной работы и подарки</title>
+<meta name="description" id="metaDesc" content="Свечи ручной работы и подарочные боксы в Баку: букеты тюльпанов, новогодние боксы, свадебные свечи-комплименты. Заказ в WhatsApp.">
+<meta name="theme-color" content="#14100d">
+<meta property="og:title" content="Aroma Candle">
+<meta property="og:description" content="Свечи ручной работы и подарки. Заказ в WhatsApp.">
+<meta property="og:image" content="https://fara2409.github.io/aura-lab-candles/img/og.jpg">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
-<link rel="icon" href="favicon.svg?v=8" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg?v=9" type="image/svg+xml">
+<link rel="preload" as="image" href="img/promo-poster.webp">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
-    <radialGradient id="lg-glow" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#f6c56b" stop-opacity=".5"/><stop offset="1" stop-color="#f6c56b" stop-opacity="0"/></radialGradient>
-    <linearGradient id="lg-flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1cf"/><stop offset=".45" stop-color="#f6c56b"/><stop offset="1" stop-color="#e08a2a"/></linearGradient>
-    <symbol id="logo-mark" viewBox="0 0 40 48">
-      <circle cx="20" cy="27" r="15" fill="url(#lg-glow)"/>
-      <path d="M5 46V19a15 15 0 0 1 30 0v27" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <circle cx="20" cy="24" r="11" fill="url(#lg-glow)"><animate attributeName="opacity" dur="2.6s" repeatCount="indefinite" values=".7;1;.8;.95;.7"/></circle>
-      <path d="M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z" fill="url(#lg-flame)"><animate attributeName="d" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z;M20.8 11.5c3.6 5.8 5.9 9.6 5.9 14.4a6.6 6.6 0 0 1-13.2 0c0-4.6 2.9-8.6 7.3-14.4z;M19.3 12c4.2 5.5 7.2 9.4 7.2 14.1a6.6 6.6 0 0 1-13.2 0c0-4.3 2.2-8.3 6-14.1z;M20 12.5c4 5.6 6.6 9.2 6.6 13.6a6.6 6.6 0 0 1-13.2 0c0-4.4 2.6-8 6.6-13.6z"/></path>
-      <ellipse cx="20" cy="28.6" rx="2" ry="3.4" fill="#fffaf0" opacity=".85"><animate attributeName="ry" dur="2.4s" repeatCount="indefinite" values="3.4;3.8;3.2;3.4"/></ellipse>
-      <path d="M12 39.5h16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dcb2"/><stop offset=".5" stop-color="#d4b07a"/><stop offset="1" stop-color="#b48b54"/></linearGradient>
+    <radialGradient id="g-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd890" stop-opacity=".55"/><stop offset="1" stop-color="#ffd890" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g-flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6dc"/><stop offset=".5" stop-color="#ffcf73"/><stop offset="1" stop-color="#e88b2c"/></linearGradient>
+    <linearGradient id="g-wax" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e9d2"/><stop offset="1" stop-color="#c9ae8a"/></linearGradient>
+    <path id="star4" d="M0-7C.6-2 2-.6 7 0 2 .6.6 2 0 7-.6 2-2 .6-7 0-2-.6-.6-2 0-7z"/>
+    <path id="leaf" d="M0 0c3-4 8-5 11-4-2 3-7 5-11 4z"/>
+    <!-- Знак: арка, звезда, свеча в стакане -->
+    <symbol id="logo-mark" viewBox="0 0 48 60">
+      <path d="M4 58V24a20 20 0 0 1 40 0v34" fill="none" stroke="url(#g-gold)" stroke-width="1.6" stroke-linecap="round"/>
+      <use href="#star4" transform="translate(24 11) scale(.55)" fill="url(#g-gold)"/>
+      <circle cx="24" cy="30" r="12" fill="url(#g-glow)"><animate attributeName="opacity" dur="2.6s" repeatCount="indefinite" values=".7;1;.8;.95;.7"/></circle>
+      <path d="M24 22.5c2.6 3.6 4 5.8 4 8.3a4 4 0 0 1-8 0c0-2.5 1.4-4.7 4-8.3z" fill="url(#g-flame)"><animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M24 22.5c2.6 3.6 4 5.8 4 8.3a4 4 0 0 1-8 0c0-2.5 1.4-4.7 4-8.3z;M24.6 21.8c2.3 3.8 3.5 6.1 3.5 9a4 4 0 0 1-8 0c0-2.8 1.8-5.2 4.5-9z;M23.5 22.2c2.8 3.5 4.4 5.9 4.4 8.6a4 4 0 0 1-8 0c0-2.6 1.3-5 3.6-8.6z;M24 22.5c2.6 3.6 4 5.8 4 8.3a4 4 0 0 1-8 0c0-2.5 1.4-4.7 4-8.3z"/></path>
+      <path d="M24 33v3.4" stroke="#3a2a1c" stroke-width="1"/>
+      <rect x="14.5" y="35" width="19" height="17" rx="2.5" fill="url(#g-wax)" opacity=".92"/>
+      <rect x="14.5" y="35" width="19" height="17" rx="2.5" fill="none" stroke="url(#g-gold)" stroke-width=".9"/>
+      <ellipse cx="24" cy="36.2" rx="8.6" ry="1.3" fill="#fff4e0" opacity=".7"/>
     </symbol>
   </defs>
 </svg>
@@ -31,13 +44,14 @@
 
 <header class="top">
   <div class="wrap top__row">
-    <a href="#hero" class="brand" aria-label="Aura Lab">
-      <svg class="brand__mark" viewBox="0 0 40 48" aria-hidden="true"><use href="#logo-mark"/></svg>
-      <span class="brand__text"><span class="brand__name">Aura</span><span class="brand__sub">Lab</span></span>
+    <a href="#hero" class="brand" aria-label="Aroma Candle">
+      <svg class="brand__mark" viewBox="0 0 48 60" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="brand__text"><span class="brand__name">Aroma</span><span class="brand__sub">Candle</span></span>
     </a>
     <nav class="nav" data-i18n-aria="aria_nav" aria-label="Главное меню">
       <a href="#shop" data-i18n="nav_shop">Каталог</a>
-      <a href="#craft" data-i18n="nav_craft">Как мы делаем</a>
+      <a href="#custom" data-i18n="nav_custom">На заказ</a>
+      <a href="#gallery" data-i18n="nav_gallery">Наши работы</a>
       <a href="#faq" data-i18n="nav_faq">Вопросы</a>
       <a href="#contact" data-i18n="nav_contact">Контакты</a>
     </nav>
@@ -48,7 +62,7 @@
         <button data-lang="en" aria-pressed="false">EN</button>
         <button data-lang="tr" aria-pressed="false">TR</button>
       </div>
-      <button class="cart-btn" id="cartOpen" data-i18n-aria="cart_title" aria-label="Корзина">
+      <button class="cart-btn" id="cartOpen" data-i18n-aria="cart_title" aria-label="Ваш заказ">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8zm3 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
         <span class="cart-btn__count" id="cartCount">0</span>
       </button>
@@ -57,32 +71,51 @@
 </header>
 
 <main>
-  <!-- HERO: выбор свечи, её можно зажечь -->
+  <!-- HERO с видео в арке -->
   <section class="hero" id="hero">
-    <div class="hero__glow" aria-hidden="true"></div>
     <div class="wrap hero__grid">
       <div class="hero__text">
-        <h1 data-i18n="hero_title">Свет, который пахнет настроением</h1>
-        <p class="hero__lead" data-i18n="hero_lead">Соевые свечи, которые мы отливаем вручную в Баку небольшими партиями. Каждая горит около 45 часов и наполняет комнату одним ясным ароматом.</p>
+        <p class="eyebrow"><span class="eyebrow__star" aria-hidden="true">✦</span> <span data-i18n="hero_eyebrow">Свечи ручной работы · Баку</span></p>
+        <h1 data-i18n="hero_title">Свечи-подарки, которые хочется хранить</h1>
+        <p class="hero__lead" data-i18n="hero_lead">Букеты из воска, новогодние боксы и свадебные свечи-комплименты. Каждую свечу делаем вручную и упаковываем так, что её можно дарить сразу.</p>
         <div class="hero__actions">
-          <a href="#shop" class="btn btn--honey" data-i18n="hero_cta">Выбрать свечу</a>
-          <button class="btn btn--ghost" id="lightBtn" data-i18n="hero_light">Зажечь свечу</button>
+          <a href="#shop" class="btn btn--gold" data-i18n="hero_cta">Смотреть каталог</a>
+          <a href="https://wa.me/994517450079" class="btn btn--ghost" target="_blank" rel="noopener" data-wa="hero">
+            <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 17.3c-1.5 0-3-.4-4.2-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A7.8 7.8 0 1 1 12 19.8zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.4 6.4 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.3z" fill="currentColor"/></svg>
+            <span data-i18n="hero_wa">Написать в WhatsApp</span>
+          </a>
         </div>
         <ul class="hero__facts">
-          <li><strong>100%</strong> <span data-i18n="fact_soy">соевый воск</span></li>
-          <li><strong data-i18n="fact_burn_v">45 ч</strong> <span data-i18n="fact_burn">горения</span></li>
-          <li><strong data-i18n="fact_cure_v">14 дн.</strong> <span data-i18n="fact_cure">выдержки</span></li>
+          <li><strong data-i18n="f1_t">Вручную</strong><span data-i18n="f1_d">каждая свеча</span></li>
+          <li><strong data-i18n="f2_t">В подарок</strong><span data-i18n="f2_d">коробка и бант</span></li>
+          <li><strong data-i18n="f3_t">Под вас</strong><span data-i18n="f3_d">цвет и надпись</span></li>
         </ul>
       </div>
-      <div class="hero__stage" id="heroStage">
-        <div class="arch">
-          <p class="hero__hint" data-i18n="hero_hint">Нажмите на свечу, чтобы зажечь</p>
-          <button class="candle candle--hero" id="heroCandle" aria-pressed="false"></button>
-          <span class="arch__shelf" aria-hidden="true"></span>
+      <figure class="hero__media">
+        <div class="arch-video">
+          <video id="promo" src="video/aroma-candle.mp4" poster="img/promo-poster.webp" muted loop playsinline preload="metadata" aria-label="Видео Aroma Candle" data-i18n-aria="video_label"></video>
+          <button class="vbtn vbtn--sound" id="soundBtn" aria-pressed="false" data-i18n-aria="sound_on" aria-label="Включить звук">
+            <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l4 6m0-6l-4 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <button class="vbtn vbtn--play" id="playBtn" aria-pressed="true" data-i18n-aria="pause" aria-label="Пауза">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+          </button>
         </div>
-        <div class="picker" id="picker" role="radiogroup" data-i18n-aria="pick_label" aria-label="Выберите свечу"></div>
-        <div class="pick" id="pick" aria-live="polite"></div>
-      </div>
+        <figcaption><span class="dot" aria-hidden="true"></span><span data-i18n="video_caption">Так мы собираем ваши подарки</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Поводы -->
+  <section class="occasions" aria-label="Поводы" data-i18n-aria="occ_label">
+    <div class="wrap occasions__row">
+      <span data-i18n="occ1">Новый год</span><i aria-hidden="true">✦</i>
+      <span data-i18n="occ2">Свадьба и помолвка</span><i aria-hidden="true">✦</i>
+      <span data-i18n="occ3">День рождения</span><i aria-hidden="true">✦</i>
+      <span data-i18n="occ4">8 Марта</span><i aria-hidden="true">✦</i>
+      <span data-i18n="occ5">Подарки коллегам</span>
     </div>
   </section>
 
@@ -90,35 +123,56 @@
   <section class="shop" id="shop">
     <div class="wrap">
       <div class="section-head">
-        <h2 data-i18n="shop_title">Выберите настроение</h2>
-        <p data-i18n="shop_lead">Мы собрали ароматы не по нотам, а по тому, что вы хотите почувствовать вечером.</p>
+        <div>
+          <p class="eyebrow" data-i18n="shop_eyebrow">Каталог</p>
+          <h2 data-i18n="shop_title">Готовые подарки</h2>
+        </div>
+        <p data-i18n="shop_lead">Добавьте понравившееся в заказ, и мы пришлём цену, фото вариантов и сроки в WhatsApp.</p>
       </div>
-      <div class="filters" role="group" data-i18n-aria="aria_filter" aria-label="Фильтр по настроению" id="filters"></div>
       <div class="grid" id="grid"></div>
     </div>
   </section>
 
-  <!-- ПРОЦЕСС (реальная последовательность — поэтому с номерами) -->
-  <section class="craft" id="craft">
-    <div class="wrap craft__grid">
-      <div>
-        <h2 data-i18n="craft_title">Как рождается свеча</h2>
-        <p class="craft__lead" data-i18n="craft_lead">От воска до вашей полки проходит три недели. Мы не торопим этот путь, поэтому аромат раскрывается ровно и долго.</p>
+  <!-- НА ЗАКАЗ -->
+  <section class="custom" id="custom">
+    <div class="wrap custom__grid">
+      <div class="custom__text">
+        <p class="eyebrow" data-i18n="custom_eyebrow">На заказ</p>
+        <h2 data-i18n="custom_title">Сделаем свечу по вашей идее</h2>
+        <p data-i18n="custom_lead">Выберите, что вам нравится, и напишите нам. Подберём цвет, аромат, упаковку и надпись под ваш повод.</p>
+        <a href="https://wa.me/994517450079" class="btn btn--gold" target="_blank" rel="noopener" data-wa="custom" data-i18n="custom_cta">Обсудить идею в WhatsApp</a>
       </div>
-      <ol class="steps">
-        <li><h3 data-i18n="s1_t">Плавим воск</h3><p data-i18n="s1_d">Натуральный соевый воск без парафина нагреваем до 80 °C и вручную вмешиваем парфюмерное масло.</p></li>
-        <li><h3 data-i18n="s2_t">Отливаем в стекло</h3><p data-i18n="s2_d">Разливаем по одной свече, ставим хлопковый фитиль и даём воску медленно остыть.</p></li>
-        <li><h3 data-i18n="s3_t">Выдерживаем 14 дней</h3><p data-i18n="s3_d">За две недели аромат связывается с воском. Только после этого свеча едет к вам.</p></li>
-      </ol>
+      <ul class="kinds" id="kinds"></ul>
     </div>
   </section>
 
-  <!-- ДОСТАВКА -->
-  <section class="info">
-    <div class="wrap info__row">
-      <div><h3 data-i18n="i1_t">Доставка по Баку</h3><p data-i18n="i1_d">1–2 дня курьером. Бесплатно от 100 ₼.</p></div>
-      <div><h3 data-i18n="i2_t">Оплата</h3><p data-i18n="i2_d">Картой, переводом или наличными при получении.</p></div>
-      <div><h3 data-i18n="i3_t">В подарок</h3><p data-i18n="i3_d">Упакуем в коробку с открыткой и вашим текстом.</p></div>
+  <!-- ГАЛЕРЕЯ -->
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow" data-i18n="gal_eyebrow">Мастерская</p>
+          <h2 data-i18n="gal_title">Наши работы</h2>
+        </div>
+        <p data-i18n="gal_lead">Кадры из нашей мастерской: так выглядят подарки, которые получают наши клиенты.</p>
+      </div>
+      <div class="gal" id="gal"></div>
+    </div>
+  </section>
+
+  <!-- КАК ЗАКАЗАТЬ -->
+  <section class="craft" id="how">
+    <div class="wrap craft__grid">
+      <div>
+        <p class="eyebrow" data-i18n="how_eyebrow">Просто и быстро</p>
+        <h2 data-i18n="how_title">Как заказать</h2>
+        <p class="craft__lead" data-i18n="how_lead">Без регистрации и онлайн-оплаты. Всё обсуждаем лично в WhatsApp.</p>
+      </div>
+      <ol class="steps">
+        <li><h3 data-i18n="s1_t">Выберите подарок</h3><p data-i18n="s1_d">Добавьте товары в заказ или выберите идею в разделе «На заказ».</p></li>
+        <li><h3 data-i18n="s2_t">Напишите нам</h3><p data-i18n="s2_d">Кнопка отправит список в WhatsApp. Мы ответим с ценой, вариантами цветов и сроком.</p></li>
+        <li><h3 data-i18n="s3_t">Получите в упаковке</h3><p data-i18n="s3_d">Подарок приезжает готовым: в коробке, с бантом и, если нужно, с открыткой.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -126,10 +180,11 @@
   <section class="faq" id="faq">
     <div class="wrap wrap--narrow">
       <h2 data-i18n="faq_title">Частые вопросы</h2>
-      <details><summary data-i18n="q1">Сколько горит одна свеча?</summary><p data-i18n="a1">Около 45 часов. Чтобы воск плавился ровно, в первый раз держите свечу зажжённой 2–3 часа, пока расплавится вся поверхность.</p></details>
-      <details><summary data-i18n="q2">Свечи безопасны для дома с детьми и животными?</summary><p data-i18n="a2">Соевый воск и хлопковый фитиль не дают копоти. Не оставляйте свечу без присмотра и держите её подальше от штор и питомцев.</p></details>
-      <details><summary data-i18n="q3">Можно ли заказать свечу с моим текстом?</summary><p data-i18n="a3">Да. Напишите нам в WhatsApp, и мы сделаем этикетку с именем или пожеланием. Это занимает 3–4 дня.</p></details>
-      <details><summary data-i18n="q4">Что делать со стеклом, когда свеча догорит?</summary><p data-i18n="a4">Принесите стакан нам, и мы наполним его заново со скидкой 15%. Или используйте его под кисти, ручки или суккулент.</p></details>
+      <details><summary data-i18n="q1">Сколько стоит свеча?</summary><p data-i18n="a1">Цена зависит от размера, количества и упаковки. Добавьте товары в заказ или напишите нам, и мы сразу назовём цену.</p></details>
+      <details><summary data-i18n="q2">Можно выбрать свой цвет?</summary><p data-i18n="a2">Да. Тюльпаны, органзу, ленты и коробку подбираем под ваш повод и любимые цвета.</p></details>
+      <details><summary data-i18n="q3">Делаете свечи для свадьбы большим количеством?</summary><p data-i18n="a3">Да, делаем свечи-комплименты партиями, с бирками с именами и датой. Напишите заранее: количество и сроки обсудим.</p></details>
+      <details><summary data-i18n="q4">Как доставляете?</summary><p data-i18n="a4">Доставляем по Баку. Способ, стоимость и время согласуем при заказе в WhatsApp.</p></details>
+      <details><summary data-i18n="q5">Как безопасно жечь свечу?</summary><p data-i18n="a5">Ставьте свечу на ровную негорючую подставку, не оставляйте без присмотра и держите подальше от штор, детей и животных. Декоративные свечи-цветы многие оставляют как украшение.</p></details>
     </div>
   </section>
 
@@ -138,7 +193,7 @@
     <div class="wrap contact__grid">
       <div>
         <h2 data-i18n="contact_title">Напишите нам</h2>
-        <p data-i18n="contact_lead">Поможем подобрать аромат, соберём подарочный набор или ответим на любой вопрос.</p>
+        <p data-i18n="contact_lead">Поможем выбрать подарок, соберём набор под ваш повод или ответим на любой вопрос.</p>
         <ul class="contact__list">
           <li><a href="https://wa.me/994517450079" target="_blank" rel="noopener">WhatsApp +994 51 745 00 79</a></li>
           <li><a href="https://wa.me/994702091747" target="_blank" rel="noopener">WhatsApp +994 70 209 17 47</a></li>
@@ -148,7 +203,7 @@
         <label><span data-i18n="f_name">Ваше имя</span><input name="name" required autocomplete="name"></label>
         <label><span data-i18n="f_phone">Телефон или WhatsApp</span><input name="phone" required autocomplete="tel" inputmode="tel"></label>
         <label><span data-i18n="f_msg">Сообщение</span><textarea name="msg" rows="4"></textarea></label>
-        <button class="btn btn--honey" type="submit" data-i18n="f_send">Отправить в WhatsApp</button>
+        <button class="btn btn--gold" type="submit" data-i18n="f_send">Отправить в WhatsApp</button>
       </form>
     </div>
   </section>
@@ -156,35 +211,57 @@
 
 <footer class="foot">
   <div class="wrap foot__row">
-    <span class="foot__brand"><svg class="brand__mark brand__mark--sm" viewBox="0 0 40 48" aria-hidden="true"><use href="#logo-mark"/></svg>© 2026 Aura Lab</span>
-    <span data-i18n="foot_note">Сделано вручную в Баку</span>
+    <svg class="foot__logo" viewBox="0 0 220 250" role="img" aria-label="Aroma Candle">
+      <path d="M12 246V104a98 98 0 0 1 196 0v142" fill="none" stroke="url(#g-gold)" stroke-width="1.6"/>
+      <use href="#star4" transform="translate(110 34) scale(1.1)" fill="url(#g-gold)"/>
+      <use href="#star4" transform="translate(110 236) scale(.9)" fill="url(#g-gold)"/>
+      <circle cx="110" cy="86" r="34" fill="url(#g-glow)"/>
+      <path d="M110 58c5 7 7.6 11 7.6 15.6a7.6 7.6 0 0 1-15.2 0c0-4.6 2.6-8.6 7.6-15.6z" fill="url(#g-flame)"/>
+      <rect x="84" y="88" width="52" height="56" rx="6" fill="url(#g-wax)" opacity=".9"/>
+      <rect x="82" y="84" width="56" height="62" rx="7" fill="none" stroke="url(#g-gold)" stroke-width="1"/>
+      <g fill="url(#g-gold)" opacity=".8">
+        <g transform="translate(72 140) rotate(-120)"><use href="#leaf"/><use href="#leaf" transform="translate(9 0) rotate(-40)"/><use href="#leaf" transform="translate(18 0) rotate(-30)"/><use href="#leaf" transform="translate(9 0) rotate(60) scale(1 -1)"/><use href="#leaf" transform="translate(18 0) rotate(50) scale(1 -1)"/></g>
+        <g transform="translate(148 140) rotate(-60) scale(1 -1)"><use href="#leaf"/><use href="#leaf" transform="translate(9 0) rotate(-40)"/><use href="#leaf" transform="translate(18 0) rotate(-30)"/><use href="#leaf" transform="translate(9 0) rotate(60) scale(1 -1)"/><use href="#leaf" transform="translate(18 0) rotate(50) scale(1 -1)"/></g>
+      </g>
+      <text x="110" y="192" text-anchor="middle" class="foot__aroma">AROMA</text>
+      <path d="M48 212h34M138 212h34" stroke="url(#g-gold)" stroke-width="1"/>
+      <text x="110" y="216" text-anchor="middle" class="foot__candle">CANDLE</text>
+    </svg>
+    <div class="foot__meta">
+      <span data-i18n="foot_note">Сделано вручную в Баку</span>
+      <span>© 2026 Aroma Candle</span>
+    </div>
   </div>
 </footer>
 
-<!-- Карточка товара -->
+<!-- Плавающая кнопка WhatsApp -->
+<a class="wa-float" id="waFloat" href="https://wa.me/994517450079" target="_blank" rel="noopener" data-wa="float" data-i18n-aria="hero_wa" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 17.3c-1.5 0-3-.4-4.2-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A7.8 7.8 0 1 1 12 19.8zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.4 6.4 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.3z" fill="currentColor"/></svg>
+</a>
+
+<!-- Карточка товара / фото -->
 <dialog class="modal" id="modal">
   <button class="modal__close" id="modalClose" data-i18n-aria="close" aria-label="Закрыть">×</button>
   <div class="modal__body" id="modalBody"></div>
 </dialog>
 
-<!-- Корзина -->
+<!-- Заказ -->
 <div class="scrim" id="scrim" hidden></div>
-<aside class="drawer" id="drawer" data-i18n-aria="cart_title" aria-label="Корзина" aria-hidden="true">
+<aside class="drawer" id="drawer" data-i18n-aria="cart_title" aria-label="Ваш заказ" aria-hidden="true">
   <div class="drawer__head">
-    <h2 data-i18n="cart_title">Ваша корзина</h2>
+    <h2 data-i18n="cart_title">Ваш заказ</h2>
     <button class="modal__close" id="cartClose" data-i18n-aria="close" aria-label="Закрыть">×</button>
   </div>
-  <div class="ship" id="ship"></div>
   <div class="drawer__items" id="cartItems"></div>
   <div class="drawer__foot">
-    <div class="drawer__total"><span data-i18n="cart_total">Итого</span><strong id="cartTotal">0 ₼</strong></div>
-    <button class="btn btn--honey btn--wide" id="checkout" data-i18n="cart_checkout">Оформить заказ в WhatsApp</button>
-    <p class="drawer__note" data-i18n="cart_note">Мы подтвердим заказ и время доставки в течение часа.</p>
+    <label class="drawer__comment"><span data-i18n="cart_comment">Пожелания (цвет, надпись, дата)</span><textarea id="cartComment" rows="2"></textarea></label>
+    <button class="btn btn--gold btn--wide" id="checkout" data-i18n="cart_checkout">Отправить заказ в WhatsApp</button>
+    <p class="drawer__note" data-i18n="cart_note">Мы ответим с ценой и сроками. Оплата только после подтверждения.</p>
   </div>
 </aside>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

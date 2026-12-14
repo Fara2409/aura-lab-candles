@@ -1,197 +1,215 @@
-/* Aura Lab — логика магазина: языки, каталог, карточка товара, корзина, заказ в WhatsApp */
+/* Aroma Candle — языки, каталог, «на заказ», галерея, видео, заказ в WhatsApp */
 (() => {
   const WHATSAPP = '994517450079'; // основной номер для заказов
-  const FREE_SHIP = 100;
-  const SHIP_COST = 5;
 
   /* ---------- Тексты ---------- */
   const T = {
     ru: {
-      neon:'Неон', throw:'Сила аромата',
-      fact_burn_v:'45 ч', fact_cure_v:'14 дн.', meta_title:'Aura Lab — свечи ручной работы', meta_desc:'Соевые свечи ручной работы с ароматами настроения. Доставка по Баку.', aria_nav:'Главное меню', aria_lang:'Язык', aria_filter:'Фильтр по настроению', close:'Закрыть', pick_label:'Выберите свечу', hero_hint:'Нажмите на свечу, чтобы зажечь', minus:'Меньше', plus:'Больше',
-      skip:'К каталогу', nav_shop:'Каталог', nav_craft:'Как мы делаем', nav_faq:'Вопросы', nav_contact:'Контакты',
-      hero_title:'Свет, который пахнет настроением',
-      hero_lead:'Соевые свечи, которые мы отливаем вручную в Баку небольшими партиями. Каждая горит около 45 часов и наполняет комнату одним ясным ароматом.',
-      hero_cta:'Выбрать свечу', hero_light:'Зажечь свечу', hero_out:'Задуть свечу', hero_label:'Гранатовый сад',
-      fact_soy:'соевый воск', fact_burn:'горения', fact_cure:'выдержки',
-      shop_title:'Выберите настроение', shop_lead:'Мы собрали ароматы не по нотам, а по тому, что вы хотите почувствовать вечером.',
-      craft_title:'Как рождается свеча', craft_lead:'От воска до вашей полки проходит три недели. Мы не торопим этот путь, поэтому аромат раскрывается ровно и долго.',
-      s1_t:'Плавим воск', s1_d:'Натуральный соевый воск без парафина нагреваем до 80 °C и вручную вмешиваем парфюмерное масло.',
-      s2_t:'Отливаем в стекло', s2_d:'Разливаем по одной свече, ставим хлопковый фитиль и даём воску медленно остыть.',
-      s3_t:'Выдерживаем 14 дней', s3_d:'За две недели аромат связывается с воском. Только после этого свеча едет к вам.',
-      i1_t:'Доставка по Баку', i1_d:'1–2 дня курьером. Бесплатно от 100 ₼.',
-      i2_t:'Оплата', i2_d:'Картой, переводом или наличными при получении.',
-      i3_t:'В подарок', i3_d:'Упакуем в коробку с открыткой и вашим текстом.',
+      meta_title:'Aroma Candle — свечи ручной работы и подарки', meta_desc:'Свечи ручной работы и подарочные боксы в Баку: букеты тюльпанов, новогодние боксы, свадебные свечи-комплименты. Заказ в WhatsApp.',
+      aria_nav:'Главное меню', aria_lang:'Язык', close:'Закрыть', minus:'Меньше', plus:'Больше', occ_label:'Поводы',
+      skip:'К каталогу', nav_shop:'Каталог', nav_custom:'На заказ', nav_gallery:'Наши работы', nav_faq:'Вопросы', nav_contact:'Контакты',
+      hero_eyebrow:'Свечи ручной работы · Баку',
+      hero_title:'Свечи-подарки, которые хочется хранить',
+      hero_lead:'Букеты из воска, новогодние боксы и свадебные свечи-комплименты. Каждую свечу делаем вручную и упаковываем так, что её можно дарить сразу.',
+      hero_cta:'Смотреть каталог', hero_wa:'Написать в WhatsApp',
+      f1_t:'Вручную', f1_d:'каждая свеча', f2_t:'В подарок', f2_d:'коробка и бант', f3_t:'Под вас', f3_d:'цвет и надпись',
+      video_label:'Видео Aroma Candle', video_caption:'Так мы собираем ваши подарки', sound_on:'Включить звук', sound_off:'Выключить звук', pause:'Пауза', play:'Смотреть видео',
+      occ1:'Новый год', occ2:'Свадьба и помолвка', occ3:'День рождения', occ4:'8 Марта', occ5:'Подарки коллегам',
+      shop_eyebrow:'Каталог', shop_title:'Готовые подарки', shop_lead:'Добавьте понравившееся в заказ, и мы пришлём цену, фото вариантов и сроки в WhatsApp.',
+      custom_eyebrow:'На заказ', custom_title:'Сделаем свечу по вашей идее', custom_lead:'Выберите, что вам нравится, и напишите нам. Подберём цвет, аромат, упаковку и надпись под ваш повод.', custom_cta:'Обсудить идею в WhatsApp',
+      custom_card_t:'Ваша идея', custom_card_d:'Тюльпаны, пионы, розы, свечи-баблы и не только. Сделаем в ваших цветах.', custom_card_btn:'Выбрать идею',
+      ask:'Спросить', want:'Хочу',
+      gal_eyebrow:'Мастерская', gal_title:'Наши работы', gal_lead:'Кадры из нашей мастерской: так выглядят подарки, которые получают наши клиенты.', photo:'Фото',
+      how_eyebrow:'Просто и быстро', how_title:'Как заказать', how_lead:'Без регистрации и онлайн-оплаты. Всё обсуждаем лично в WhatsApp.',
+      s1_t:'Выберите подарок', s1_d:'Добавьте товары в заказ или выберите идею в разделе «На заказ».',
+      s2_t:'Напишите нам', s2_d:'Кнопка отправит список в WhatsApp. Мы ответим с ценой, вариантами цветов и сроком.',
+      s3_t:'Получите в упаковке', s3_d:'Подарок приезжает готовым: в коробке, с бантом и, если нужно, с открыткой.',
       faq_title:'Частые вопросы',
-      q1:'Сколько горит одна свеча?', a1:'Около 45 часов. Чтобы воск плавился ровно, в первый раз держите свечу зажжённой 2–3 часа, пока расплавится вся поверхность.',
-      q2:'Свечи безопасны для дома с детьми и животными?', a2:'Соевый воск и хлопковый фитиль не дают копоти. Не оставляйте свечу без присмотра и держите её подальше от штор и питомцев.',
-      q3:'Можно ли заказать свечу с моим текстом?', a3:'Да. Напишите нам в WhatsApp, и мы сделаем этикетку с именем или пожеланием. Это занимает 3–4 дня.',
-      q4:'Что делать со стеклом, когда свеча догорит?', a4:'Принесите стакан нам, и мы наполним его заново со скидкой 15%. Или используйте его под кисти, ручки или суккулент.',
-      contact_title:'Напишите нам', contact_lead:'Поможем подобрать аромат, соберём подарочный набор или ответим на любой вопрос.',
+      q1:'Сколько стоит свеча?', a1:'Цена зависит от размера, количества и упаковки. Добавьте товары в заказ или напишите нам, и мы сразу назовём цену.',
+      q2:'Можно выбрать свой цвет?', a2:'Да. Тюльпаны, органзу, ленты и коробку подбираем под ваш повод и любимые цвета.',
+      q3:'Делаете свечи для свадьбы большим количеством?', a3:'Да, делаем свечи-комплименты партиями, с бирками с именами и датой. Напишите заранее: количество и сроки обсудим.',
+      q4:'Как доставляете?', a4:'Доставляем по Баку. Способ, стоимость и время согласуем при заказе в WhatsApp.',
+      q5:'Как безопасно жечь свечу?', a5:'Ставьте свечу на ровную негорючую подставку, не оставляйте без присмотра и держите подальше от штор, детей и животных. Декоративные свечи-цветы многие оставляют как украшение.',
+      contact_title:'Напишите нам', contact_lead:'Поможем выбрать подарок, соберём набор под ваш повод или ответим на любой вопрос.',
       f_name:'Ваше имя', f_phone:'Телефон или WhatsApp', f_msg:'Сообщение', f_send:'Отправить в WhatsApp',
       foot_note:'Сделано вручную в Баку',
-      cart_title:'Ваша корзина', cart_total:'Итого', cart_checkout:'Оформить заказ в WhatsApp', cart_note:'Мы подтвердим заказ и время доставки в течение часа.',
-      cart_empty:'В корзине пока пусто.', cart_browse:'Перейти в каталог', remove:'Убрать',
-      ship_left:'До бесплатной доставки осталось {x}', ship_free:'Доставка будет бесплатной', ship_cost:'Доставка',
-      add:'В корзину', added:'Добавлено в корзину', more:'Подробнее',
-      all:'Все', calm:'Спокойствие', energy:'Бодрость', evening:'Вечер', cozy:'Уют',
-      top:'Верх', heart:'Сердце', base:'База', burn:'Горение', size:'Объём', hours:'ч', grams:'г',
-      order_hi:'Здравствуйте! Хочу заказать:', order_total:'Итого', order_ship:'доставка',
-      msg_hi:'Здравствуйте! Меня зовут', msg_phone:'Мой номер',
+      cart_title:'Ваш заказ', cart_checkout:'Отправить заказ в WhatsApp', cart_note:'Мы ответим с ценой и сроками доставки.', cart_comment:'Пожелания (цвет, надпись, дата)',
+      cart_empty:'Пока ничего не выбрано.', cart_browse:'Перейти в каталог', remove:'Убрать',
+      add:'В заказ', added:'Добавлено в заказ', more:'Подробнее', price_ask:'Цена по запросу', includes:'Что внутри', wa_ask:'Узнать цену в WhatsApp',
+      order_hi:'Здравствуйте! Хочу заказать:', order_note:'Пожелания', ask_hi:'Здравствуйте! Хочу узнать цену:', idea_hi:'Здравствуйте! Хочу заказать на заказ:', hi:'Здравствуйте! У меня вопрос по свечам Aroma Candle.',
+      msg_hi:'Здравствуйте! Меня зовут', msg_phone:'Мой номер', pcs:'шт.',
+      b_hit:'Хит', b_ny:'Новый год', b_wed:'Свадьба',
     },
     az: {
-      neon:'Neon', throw:'Ətir gücü',
-      fact_burn_v:'45 saat', fact_cure_v:'14 gün', meta_title:'Aura Lab — əl işi şamlar', meta_desc:'Əhval ətirli əl işi soya şamları. Bakı üzrə çatdırılma.', aria_nav:'Əsas menyu', aria_lang:'Dil', aria_filter:'Əhvala görə filtr', close:'Bağla', pick_label:'Şam seçin', hero_hint:'Yandırmaq üçün şama toxunun', minus:'Azalt', plus:'Artır',
-      skip:'Kataloqa keç', nav_shop:'Kataloq', nav_craft:'Necə hazırlayırıq', nav_faq:'Suallar', nav_contact:'Əlaqə',
-      hero_title:'Əhvalınızın ətri olan işıq',
-      hero_lead:'Bakıda kiçik partiyalarla əl ilə tökdüyümüz soya şamları. Hər biri təxminən 45 saat yanır və otağı bir aydın ətirlə doldurur.',
-      hero_cta:'Şam seçin', hero_light:'Şamı yandırın', hero_out:'Şamı söndürün', hero_label:'Nar bağı',
-      fact_soy:'soya mumu', fact_burn:'yanma', fact_cure:'yetişmə',
-      shop_title:'Əhvalınızı seçin', shop_lead:'Ətirləri notlara görə yox, axşam nə hiss etmək istədiyinizə görə qruplaşdırdıq.',
-      craft_title:'Şam necə yaranır', craft_lead:'Mumdan rəfinizə qədər üç həftə keçir. Bu yolu tələsdirmirik, ona görə də ətir bərabər və uzun açılır.',
-      s1_t:'Mumu əridirik', s1_d:'Parafinsiz təbii soya mumunu 80 °C-yə qədər qızdırır və ətir yağını əl ilə qarışdırırıq.',
-      s2_t:'Şüşəyə tökürük', s2_d:'Hər şamı ayrıca tökür, pambıq fitil qoyur və mumun yavaş soyumasına imkan veririk.',
-      s3_t:'14 gün saxlayırıq', s3_d:'İki həftə ərzində ətir mumla birləşir. Yalnız bundan sonra şam sizə yola düşür.',
-      i1_t:'Bakı üzrə çatdırılma', i1_d:'Kuryerlə 1–2 gün. 100 ₼-dan pulsuz.',
-      i2_t:'Ödəniş', i2_d:'Kartla, köçürmə ilə və ya təhvil zamanı nağd.',
-      i3_t:'Hədiyyə üçün', i3_d:'Qutuya qablaşdırıb, sizin mətninizlə açıqca əlavə edərik.',
+      meta_title:'Aroma Candle — əl işi şamlar və hədiyyələr', meta_desc:'Bakıda əl işi şamlar və hədiyyə qutuları: lalə buketləri, Yeni il qutuları, toy üçün hədiyyə şamları. WhatsApp ilə sifariş.',
+      aria_nav:'Əsas menyu', aria_lang:'Dil', close:'Bağla', minus:'Azalt', plus:'Artır', occ_label:'Münasibətlər',
+      skip:'Kataloqa keç', nav_shop:'Kataloq', nav_custom:'Sifarişlə', nav_gallery:'İşlərimiz', nav_faq:'Suallar', nav_contact:'Əlaqə',
+      hero_eyebrow:'Əl işi şamlar · Bakı',
+      hero_title:'Saxlamaq istəyəcəyiniz hədiyyə şamlar',
+      hero_lead:'Mumdan buketlər, Yeni il qutuları və toy üçün hədiyyə şamları. Hər şamı əl ilə hazırlayır və elə qablaşdırırıq ki, dərhal hədiyyə etmək olar.',
+      hero_cta:'Kataloqa baxın', hero_wa:'WhatsApp-da yazın',
+      f1_t:'Əl işi', f1_d:'hər bir şam', f2_t:'Hədiyyəlik', f2_d:'qutu və bant', f3_t:'Sizə görə', f3_d:'rəng və yazı',
+      video_label:'Aroma Candle videosu', video_caption:'Hədiyyələrinizi belə hazırlayırıq', sound_on:'Səsi aç', sound_off:'Səsi bağla', pause:'Pauza', play:'Videoya baxın',
+      occ1:'Yeni il', occ2:'Toy və nişan', occ3:'Ad günü', occ4:'8 Mart', occ5:'Həmkarlara hədiyyə',
+      shop_eyebrow:'Kataloq', shop_title:'Hazır hədiyyələr', shop_lead:'Bəyəndiklərinizi sifarişə əlavə edin, qiyməti, variantların şəkillərini və müddəti WhatsApp-da göndərək.',
+      custom_eyebrow:'Sifarişlə', custom_title:'İdeyanıza görə şam hazırlayaq', custom_lead:'Xoşunuza gələni seçin və bizə yazın. Rəngi, ətri, qablaşdırmanı və yazını münasibətinizə uyğun seçərik.', custom_cta:'İdeyanı WhatsApp-da müzakirə edin',
+      custom_card_t:'Sizin ideyanız', custom_card_d:'Lalələr, pionlar, qızılgüllər, bubble şamlar və daha çoxu. Sizin rənglərdə hazırlayarıq.', custom_card_btn:'İdeya seçin',
+      ask:'Soruşun', want:'İstəyirəm',
+      gal_eyebrow:'Emalatxana', gal_title:'İşlərimiz', gal_lead:'Emalatxanamızdan kadrlar: müştərilərimizin aldığı hədiyyələr belə görünür.', photo:'Şəkil',
+      how_eyebrow:'Sadə və tez', how_title:'Necə sifariş etməli', how_lead:'Qeydiyyat və onlayn ödəniş yoxdur. Hər şeyi WhatsApp-da şəxsən danışırıq.',
+      s1_t:'Hədiyyə seçin', s1_d:'Məhsulları sifarişə əlavə edin və ya «Sifarişlə» bölməsində ideya seçin.',
+      s2_t:'Bizə yazın', s2_d:'Düymə siyahını WhatsApp-a göndərəcək. Qiymət, rəng variantları və müddətlə cavab verəcəyik.',
+      s3_t:'Qablaşdırılmış alın', s3_d:'Hədiyyə hazır gəlir: qutuda, bantla və lazım olsa, açıqca ilə.',
       faq_title:'Tez-tez verilən suallar',
-      q1:'Bir şam nə qədər yanır?', a1:'Təxminən 45 saat. Mumun bərabər əriməsi üçün ilk dəfə şamı bütün səth əriyənə qədər 2–3 saat yandırın.',
-      q2:'Şamlar uşaqlı və heyvanlı ev üçün təhlükəsizdirmi?', a2:'Soya mumu və pambıq fitil his vermir. Şamı nəzarətsiz qoymayın, pərdələrdən və ev heyvanlarından uzaq saxlayın.',
-      q3:'Öz mətnimlə şam sifariş edə bilərəmmi?', a3:'Bəli. WhatsApp-da yazın, ad və ya arzu ilə etiket hazırlayaq. Bu 3–4 gün çəkir.',
-      q4:'Şam bitəndə şüşə ilə nə etməli?', a4:'Stəkanı bizə gətirin, onu 15% endirimlə yenidən dolduraq. Və ya fırça, qələm və ya sukkulent üçün istifadə edin.',
-      contact_title:'Bizə yazın', contact_lead:'Ətir seçməyə kömək edər, hədiyyə dəsti yığar və ya istənilən suala cavab verərik.',
+      q1:'Şam neçəyədir?', a1:'Qiymət ölçüdən, saydan və qablaşdırmadan asılıdır. Məhsulları sifarişə əlavə edin və ya bizə yazın, qiyməti dərhal deyək.',
+      q2:'Öz rəngimi seçə bilərəm?', a2:'Bəli. Lalələri, orqanzanı, lentləri və qutunu münasibətinizə və sevdiyiniz rənglərə uyğun seçirik.',
+      q3:'Toy üçün çoxlu şam hazırlayırsınız?', a3:'Bəli, adlar və tarix yazılmış etiketlərlə hədiyyə şamlarını partiya ilə hazırlayırıq. Əvvəlcədən yazın: say və müddəti razılaşdıraq.',
+      q4:'Necə çatdırırsınız?', a4:'Bakı üzrə çatdırırıq. Üsulu, qiyməti və vaxtı WhatsApp-da sifariş zamanı razılaşdırırıq.',
+      q5:'Şamı necə təhlükəsiz yandırmaq olar?', a5:'Şamı düz, yanmayan altlığa qoyun, nəzarətsiz qoymayın, pərdələrdən, uşaqlardan və heyvanlardan uzaq saxlayın. Çoxları dekorativ çiçək şamları bəzək kimi saxlayır.',
+      contact_title:'Bizə yazın', contact_lead:'Hədiyyə seçməyə kömək edər, münasibətinizə uyğun dəst yığar və ya istənilən suala cavab verərik.',
       f_name:'Adınız', f_phone:'Telefon və ya WhatsApp', f_msg:'Mesaj', f_send:'WhatsApp-a göndərin',
       foot_note:'Bakıda əl ilə hazırlanıb',
-      cart_title:'Səbətiniz', cart_total:'Cəmi', cart_checkout:'WhatsApp-da sifariş verin', cart_note:'Sifarişi və çatdırılma vaxtını bir saat ərzində təsdiqləyəcəyik.',
-      cart_empty:'Səbət hələ boşdur.', cart_browse:'Kataloqa keçin', remove:'Sil',
-      ship_left:'Pulsuz çatdırılmaya {x} qalıb', ship_free:'Çatdırılma pulsuz olacaq', ship_cost:'Çatdırılma',
-      add:'Səbətə at', added:'Səbətə əlavə olundu', more:'Ətraflı',
-      all:'Hamısı', calm:'Sakitlik', energy:'Gümrahlıq', evening:'Axşam', cozy:'Rahatlıq',
-      top:'Üst', heart:'Ürək', base:'Baza', burn:'Yanma', size:'Həcm', hours:'saat', grams:'q',
-      order_hi:'Salam! Sifariş etmək istəyirəm:', order_total:'Cəmi', order_ship:'çatdırılma',
-      msg_hi:'Salam! Mənim adım', msg_phone:'Nömrəm',
+      cart_title:'Sifarişiniz', cart_checkout:'Sifarişi WhatsApp-a göndərin', cart_note:'Qiymət və çatdırılma müddəti ilə cavab verəcəyik.', cart_comment:'İstəklər (rəng, yazı, tarix)',
+      cart_empty:'Hələ heç nə seçilməyib.', cart_browse:'Kataloqa keçin', remove:'Sil',
+      add:'Sifarişə', added:'Sifarişə əlavə olundu', more:'Ətraflı', price_ask:'Qiymət sorğu ilə', includes:'İçində nə var', wa_ask:'Qiyməti WhatsApp-da öyrənin',
+      order_hi:'Salam! Sifariş etmək istəyirəm:', order_note:'İstəklər', ask_hi:'Salam! Qiyməti öyrənmək istəyirəm:', idea_hi:'Salam! Sifarişlə istəyirəm:', hi:'Salam! Aroma Candle şamları ilə bağlı sualım var.',
+      msg_hi:'Salam! Mənim adım', msg_phone:'Nömrəm', pcs:'əd.',
+      b_hit:'Hit', b_ny:'Yeni il', b_wed:'Toy',
     },
     en: {
-      neon:'Neon', throw:'Scent throw',
-      fact_burn_v:'45 h', fact_cure_v:'14 days', meta_title:'Aura Lab — handmade candles', meta_desc:'Hand-poured soy candles with mood scents. Delivery across Baku.', aria_nav:'Main menu', aria_lang:'Language', aria_filter:'Filter by mood', close:'Close', pick_label:'Choose a candle', hero_hint:'Tap the candle to light it', minus:'Fewer', plus:'More',
-      skip:'Skip to shop', nav_shop:'Shop', nav_craft:'How we make them', nav_faq:'FAQ', nav_contact:'Contact',
-      hero_title:'Light that smells like a mood',
-      hero_lead:'Soy candles hand-poured in small batches in Baku. Each one burns for about 45 hours and fills the room with one clear scent.',
-      hero_cta:'Choose a candle', hero_light:'Light the candle', hero_out:'Blow it out', hero_label:'Pomegranate garden',
-      fact_soy:'soy wax', fact_burn:'burn time', fact_cure:'curing',
-      shop_title:'Pick a mood', shop_lead:'We grouped our scents not by notes, but by how you want your evening to feel.',
-      craft_title:'How a candle is made', craft_lead:'It takes three weeks from wax to your shelf. We don’t rush it, so the scent throws evenly and lasts.',
-      s1_t:'We melt the wax', s1_d:'Paraffin-free soy wax is heated to 80 °C and the fragrance oil is stirred in by hand.',
-      s2_t:'We pour into glass', s2_d:'Each candle is poured one at a time, set with a cotton wick and left to cool slowly.',
-      s3_t:'We cure for 14 days', s3_d:'Over two weeks the scent binds with the wax. Only then does the candle ship to you.',
-      i1_t:'Delivery in Baku', i1_d:'1–2 days by courier. Free over 100 ₼.',
-      i2_t:'Payment', i2_d:'Card, bank transfer or cash on delivery.',
-      i3_t:'As a gift', i3_d:'We’ll box it with a card carrying your message.',
+      meta_title:'Aroma Candle — handmade candles and gifts', meta_desc:'Handmade candles and gift boxes in Baku: tulip bouquets, New Year boxes, wedding favour candles. Order on WhatsApp.',
+      aria_nav:'Main menu', aria_lang:'Language', close:'Close', minus:'Fewer', plus:'More', occ_label:'Occasions',
+      skip:'Skip to shop', nav_shop:'Shop', nav_custom:'Custom', nav_gallery:'Our work', nav_faq:'FAQ', nav_contact:'Contact',
+      hero_eyebrow:'Handmade candles · Baku',
+      hero_title:'Candle gifts worth keeping',
+      hero_lead:'Wax bouquets, New Year gift boxes and wedding favour candles. Every candle is made by hand and wrapped so it’s ready to give.',
+      hero_cta:'Browse the shop', hero_wa:'Message us on WhatsApp',
+      f1_t:'By hand', f1_d:'every candle', f2_t:'Gift-ready', f2_d:'box and bow', f3_t:'For you', f3_d:'colour and text',
+      video_label:'Aroma Candle video', video_caption:'How we put your gifts together', sound_on:'Turn sound on', sound_off:'Turn sound off', pause:'Pause', play:'Play video',
+      occ1:'New Year', occ2:'Weddings & engagements', occ3:'Birthdays', occ4:'Women’s Day', occ5:'Gifts for colleagues',
+      shop_eyebrow:'Shop', shop_title:'Ready-made gifts', shop_lead:'Add what you like to your order and we’ll send the price, photos of options and timing on WhatsApp.',
+      custom_eyebrow:'Custom', custom_title:'A candle made to your idea', custom_lead:'Pick what you like and message us. We’ll match the colour, scent, wrapping and text to your occasion.', custom_cta:'Discuss your idea on WhatsApp',
+      custom_card_t:'Your idea', custom_card_d:'Tulips, peonies, roses, bubble candles and more. Made in your colours.', custom_card_btn:'Pick an idea',
+      ask:'Ask', want:'I want',
+      gal_eyebrow:'Workshop', gal_title:'Our work', gal_lead:'Shots from our workshop: this is what our customers’ gifts look like.', photo:'Photo',
+      how_eyebrow:'Quick and easy', how_title:'How to order', how_lead:'No sign-up, no online payment. We sort everything out with you on WhatsApp.',
+      s1_t:'Pick a gift', s1_d:'Add items to your order or choose an idea in the Custom section.',
+      s2_t:'Message us', s2_d:'The button sends your list to WhatsApp. We reply with the price, colour options and timing.',
+      s3_t:'Receive it wrapped', s3_d:'Your gift arrives ready: boxed, with a bow and a card if you like.',
       faq_title:'Questions',
-      q1:'How long does one candle burn?', a1:'About 45 hours. On the first burn, keep it lit for 2–3 hours until the whole surface melts so it burns evenly.',
-      q2:'Are they safe around kids and pets?', a2:'Soy wax and cotton wicks burn without soot. Never leave a candle unattended and keep it away from curtains and pets.',
-      q3:'Can I order a candle with my own text?', a3:'Yes. Message us on WhatsApp and we’ll make a label with a name or a wish. It takes 3–4 days.',
-      q4:'What do I do with the glass afterwards?', a4:'Bring it back and we’ll refill it for 15% less. Or use it for brushes, pens or a succulent.',
-      contact_title:'Write to us', contact_lead:'We’ll help you choose a scent, put together a gift set or answer any question.',
+      q1:'How much does a candle cost?', a1:'It depends on the size, quantity and wrapping. Add items to your order or message us and we’ll tell you the price right away.',
+      q2:'Can I choose my own colours?', a2:'Yes. We match the tulips, organza, ribbons and box to your occasion and favourite colours.',
+      q3:'Do you make wedding candles in large quantities?', a3:'Yes, we make favour candles in batches, with name and date tags. Message us early so we can agree the quantity and timing.',
+      q4:'How do you deliver?', a4:'We deliver across Baku. We agree the method, cost and time with you on WhatsApp.',
+      q5:'How do I burn a candle safely?', a5:'Place it on a flat, heat-proof surface, never leave it unattended and keep it away from curtains, children and pets. Many people keep the flower candles as decor.',
+      contact_title:'Write to us', contact_lead:'We’ll help you choose a gift, put together a set for your occasion or answer any question.',
       f_name:'Your name', f_phone:'Phone or WhatsApp', f_msg:'Message', f_send:'Send via WhatsApp',
       foot_note:'Handmade in Baku',
-      cart_title:'Your cart', cart_total:'Total', cart_checkout:'Order via WhatsApp', cart_note:'We’ll confirm your order and delivery time within an hour.',
-      cart_empty:'Your cart is empty.', cart_browse:'Browse candles', remove:'Remove',
-      ship_left:'{x} more for free delivery', ship_free:'Delivery is free', ship_cost:'Delivery',
-      add:'Add to cart', added:'Added to cart', more:'Details',
-      all:'All', calm:'Calm', energy:'Energy', evening:'Evening', cozy:'Cozy',
-      top:'Top', heart:'Heart', base:'Base', burn:'Burn time', size:'Size', hours:'h', grams:'g',
-      order_hi:'Hello! I’d like to order:', order_total:'Total', order_ship:'delivery',
-      msg_hi:'Hello! My name is', msg_phone:'My number',
+      cart_title:'Your order', cart_checkout:'Send order via WhatsApp', cart_note:'We’ll reply with the price and delivery time.', cart_comment:'Wishes (colour, text, date)',
+      cart_empty:'Nothing chosen yet.', cart_browse:'Browse the shop', remove:'Remove',
+      add:'Add to order', added:'Added to order', more:'Details', price_ask:'Price on request', includes:'What’s inside', wa_ask:'Ask the price on WhatsApp',
+      order_hi:'Hello! I’d like to order:', order_note:'Wishes', ask_hi:'Hello! I’d like to know the price of:', idea_hi:'Hello! I’d like a custom order:', hi:'Hello! I have a question about Aroma Candle candles.',
+      msg_hi:'Hello! My name is', msg_phone:'My number', pcs:'pcs',
+      b_hit:'Bestseller', b_ny:'New Year', b_wed:'Wedding',
     },
     tr: {
-      neon:'Neon', throw:'Koku gücü',
-      fact_burn_v:'45 saat', fact_cure_v:'14 gün', meta_title:'Aura Lab — el yapımı mumlar', meta_desc:'Ruh haline göre kokulu, el yapımı soya mumları. Bakü içi teslimat.', aria_nav:'Ana menü', aria_lang:'Dil', aria_filter:'Ruh haline göre filtre', close:'Kapat', pick_label:'Mum seçin', hero_hint:'Yakmak için muma dokunun', minus:'Azalt', plus:'Artır',
-      skip:'Kataloğa geç', nav_shop:'Katalog', nav_craft:'Nasıl yapıyoruz', nav_faq:'Sorular', nav_contact:'İletişim',
-      hero_title:'Ruh halinizin kokusunu taşıyan ışık',
-      hero_lead:'Bakü’de küçük partiler halinde elle döktüğümüz soya mumları. Her biri yaklaşık 45 saat yanar ve odayı tek, net bir kokuyla doldurur.',
-      hero_cta:'Mum seçin', hero_light:'Mumu yakın', hero_out:'Mumu söndürün', hero_label:'Nar bahçesi',
-      fact_soy:'soya mumu', fact_burn:'yanma', fact_cure:'dinlendirme',
-      shop_title:'Ruh halinizi seçin', shop_lead:'Kokuları notalara göre değil, akşam ne hissetmek istediğinize göre grupladık.',
-      craft_title:'Bir mum nasıl doğar', craft_lead:'Mumdan rafınıza kadar üç hafta geçer. Bu yolu acele ettirmiyoruz, bu yüzden koku dengeli ve uzun süre yayılır.',
-      s1_t:'Mumu eritiyoruz', s1_d:'Parafinsiz doğal soya mumunu 80 °C’ye kadar ısıtıp parfüm yağını elle karıştırıyoruz.',
-      s2_t:'Cama döküyoruz', s2_d:'Her mumu tek tek döküyor, pamuk fitilini yerleştiriyor ve mumun yavaşça soğumasını bekliyoruz.',
-      s3_t:'14 gün dinlendiriyoruz', s3_d:'İki hafta boyunca koku mumla bütünleşir. Mum ancak bundan sonra size yola çıkar.',
-      i1_t:'Bakü içi teslimat', i1_d:'Kuryeyle 1–2 gün. 100 ₼ üzeri ücretsiz.',
-      i2_t:'Ödeme', i2_d:'Kart, havale veya kapıda nakit.',
-      i3_t:'Hediye olarak', i3_d:'Kutuya koyup sizin mesajınızla bir kart ekleriz.',
+      meta_title:'Aroma Candle — el yapımı mumlar ve hediyeler', meta_desc:'Bakü’de el yapımı mumlar ve hediye kutuları: lale buketleri, yılbaşı kutuları, düğün hediyelik mumları. WhatsApp’tan sipariş.',
+      aria_nav:'Ana menü', aria_lang:'Dil', close:'Kapat', minus:'Azalt', plus:'Artır', occ_label:'Özel günler',
+      skip:'Kataloğa geç', nav_shop:'Katalog', nav_custom:'Özel sipariş', nav_gallery:'Çalışmalarımız', nav_faq:'Sorular', nav_contact:'İletişim',
+      hero_eyebrow:'El yapımı mumlar · Bakü',
+      hero_title:'Saklamak isteyeceğiniz hediye mumlar',
+      hero_lead:'Mumdan buketler, yılbaşı kutuları ve düğün hediyelik mumları. Her mumu elle yapıyor ve hemen hediye edilebilecek şekilde paketliyoruz.',
+      hero_cta:'Kataloğa göz atın', hero_wa:'WhatsApp’tan yazın',
+      f1_t:'El yapımı', f1_d:'her bir mum', f2_t:'Hediyelik', f2_d:'kutu ve fiyonk', f3_t:'Size özel', f3_d:'renk ve yazı',
+      video_label:'Aroma Candle videosu', video_caption:'Hediyelerinizi böyle hazırlıyoruz', sound_on:'Sesi aç', sound_off:'Sesi kapat', pause:'Duraklat', play:'Videoyu izleyin',
+      occ1:'Yılbaşı', occ2:'Düğün ve nişan', occ3:'Doğum günü', occ4:'8 Mart', occ5:'İş arkadaşlarına hediye',
+      shop_eyebrow:'Katalog', shop_title:'Hazır hediyeler', shop_lead:'Beğendiklerinizi siparişe ekleyin; fiyatı, seçeneklerin fotoğraflarını ve süreyi WhatsApp’tan gönderelim.',
+      custom_eyebrow:'Özel sipariş', custom_title:'Fikrinize göre mum yapalım', custom_lead:'Beğendiğinizi seçin ve bize yazın. Rengi, kokuyu, paketi ve yazıyı özel gününüze göre seçeriz.', custom_cta:'Fikrinizi WhatsApp’ta konuşalım',
+      custom_card_t:'Sizin fikriniz', custom_card_d:'Laleler, şakayıklar, güller, bubble mumlar ve daha fazlası. Sizin renklerinizde yaparız.', custom_card_btn:'Fikir seçin',
+      ask:'Sorun', want:'İstiyorum',
+      gal_eyebrow:'Atölye', gal_title:'Çalışmalarımız', gal_lead:'Atölyemizden kareler: müşterilerimizin aldığı hediyeler böyle görünüyor.', photo:'Fotoğraf',
+      how_eyebrow:'Kolay ve hızlı', how_title:'Nasıl sipariş verilir', how_lead:'Üyelik ve online ödeme yok. Her şeyi WhatsApp’ta birlikte konuşuyoruz.',
+      s1_t:'Hediyenizi seçin', s1_d:'Ürünleri siparişe ekleyin veya «Özel sipariş» bölümünden bir fikir seçin.',
+      s2_t:'Bize yazın', s2_d:'Buton listeyi WhatsApp’a gönderir. Fiyat, renk seçenekleri ve süreyle yanıt veririz.',
+      s3_t:'Paketli teslim alın', s3_d:'Hediyeniz hazır gelir: kutuda, fiyonklu ve isterseniz kartlı.',
       faq_title:'Sık sorulan sorular',
-      q1:'Bir mum ne kadar yanar?', a1:'Yaklaşık 45 saat. İlk yakışta tüm yüzey eriyene kadar 2–3 saat yanık tutun, böylece mum eşit yanar.',
-      q2:'Çocuklu ve evcil hayvanlı evler için güvenli mi?', a2:'Soya mumu ve pamuk fitil is yapmaz. Mumu gözetimsiz bırakmayın, perdelerden ve evcil hayvanlardan uzak tutun.',
-      q3:'Kendi yazımla mum sipariş edebilir miyim?', a3:'Evet. WhatsApp’tan yazın, isim veya dilek içeren bir etiket hazırlayalım. Bu 3–4 gün sürer.',
-      q4:'Mum bitince camı ne yapmalıyım?', a4:'Bardağı bize getirin, %15 indirimle yeniden dolduralım. Ya da fırça, kalem veya sukulent için kullanın.',
-      contact_title:'Bize yazın', contact_lead:'Koku seçmenize yardım eder, hediye seti hazırlar veya her sorunuzu yanıtlarız.',
+      q1:'Bir mum ne kadar?', a1:'Fiyat boyuta, adede ve pakete göre değişir. Ürünleri siparişe ekleyin veya bize yazın, fiyatı hemen söyleyelim.',
+      q2:'Kendi rengimi seçebilir miyim?', a2:'Evet. Laleleri, organzayı, kurdeleleri ve kutuyu özel gününüze ve sevdiğiniz renklere göre seçiyoruz.',
+      q3:'Düğün için çok sayıda mum yapıyor musunuz?', a3:'Evet, isim ve tarih etiketli hediyelik mumları toplu hazırlıyoruz. Erken yazın, adet ve süreyi birlikte belirleyelim.',
+      q4:'Nasıl teslim ediyorsunuz?', a4:'Bakü içinde teslim ediyoruz. Yöntemi, ücreti ve saati WhatsApp’ta sipariş sırasında belirliyoruz.',
+      q5:'Mum güvenle nasıl yakılır?', a5:'Mumu düz ve yanmaz bir zemine koyun, gözetimsiz bırakmayın, perdelerden, çocuklardan ve evcil hayvanlardan uzak tutun. Çiçek mumları birçok kişi süs olarak saklıyor.',
+      contact_title:'Bize yazın', contact_lead:'Hediye seçmenize yardım eder, özel gününüze göre set hazırlar veya her sorunuzu yanıtlarız.',
       f_name:'Adınız', f_phone:'Telefon veya WhatsApp', f_msg:'Mesaj', f_send:'WhatsApp’a gönderin',
       foot_note:'Bakü’de el yapımı',
-      cart_title:'Sepetiniz', cart_total:'Toplam', cart_checkout:'WhatsApp’tan sipariş verin', cart_note:'Siparişinizi ve teslimat saatini bir saat içinde onaylayacağız.',
-      cart_empty:'Sepetiniz henüz boş.', cart_browse:'Kataloğa geçin', remove:'Kaldır',
-      ship_left:'Ücretsiz teslimata {x} kaldı', ship_free:'Teslimat ücretsiz olacak', ship_cost:'Teslimat',
-      add:'Sepete ekle', added:'Sepete eklendi', more:'Detaylar',
-      all:'Tümü', calm:'Sakinlik', energy:'Enerji', evening:'Akşam', cozy:'Huzur',
-      top:'Üst', heart:'Kalp', base:'Dip', burn:'Yanma süresi', size:'Hacim', hours:'sa', grams:'g',
-      order_hi:'Merhaba! Sipariş vermek istiyorum:', order_total:'Toplam', order_ship:'teslimat',
-      msg_hi:'Merhaba! Benim adım', msg_phone:'Numaram',
+      cart_title:'Siparişiniz', cart_checkout:'Siparişi WhatsApp’a gönderin', cart_note:'Fiyat ve teslimat süresiyle yanıt vereceğiz.', cart_comment:'İstekler (renk, yazı, tarih)',
+      cart_empty:'Henüz bir şey seçilmedi.', cart_browse:'Kataloğa geçin', remove:'Kaldır',
+      add:'Siparişe ekle', added:'Siparişe eklendi', more:'Detaylar', price_ask:'Fiyat için sorun', includes:'İçinde neler var', wa_ask:'Fiyatı WhatsApp’tan sorun',
+      order_hi:'Merhaba! Sipariş vermek istiyorum:', order_note:'İstekler', ask_hi:'Merhaba! Fiyatını öğrenmek istiyorum:', idea_hi:'Merhaba! Özel sipariş istiyorum:', hi:'Merhaba! Aroma Candle mumları hakkında bir sorum var.',
+      msg_hi:'Merhaba! Benim adım', msg_phone:'Numaram', pcs:'adet',
+      b_hit:'Çok satan', b_ny:'Yılbaşı', b_wed:'Düğün',
     }
   };
 
-  /* ---------- Товары ---------- */
+  /* ---------- Товары (фото — кадры из видео мастерской) ---------- */
   const P = [
-    { id:'miami', mood:'neon', throw:5, price:56, v:'#b03a6c', label:'#fbeef3', tint:'#ef6fa3', neon:true,
-      name:{ru:'Miami Neon',az:'Miami Neon',en:'Miami Neon',tr:'Miami Neon'},
-      notes:{ru:['розовый грейпфрут','маракуйя','розовый перец'],az:['çəhrayı qreypfrut','marakuya','çəhrayı istiot'],en:['pink grapefruit','passion fruit','pink pepper'],tr:['pembe greyfurt','çarkıfelek','pembe biber']},
-      desc:{ru:'Тёплая ночь у океана, неоновые вывески и синтвейв в колонках. Сочный, яркий и громкий аромат для вечеринки дома.',az:'Okean sahilində isti gecə, neon lövhələr və dinamiklərdə synthwave. Ev məclisi üçün şirəli, parlaq və güclü ətir.',en:'A warm night by the ocean, neon signs and synthwave on the speakers. A juicy, bright, loud scent for a party at home.',tr:'Okyanus kıyısında sıcak bir gece, neon tabelalar ve hoparlörde synthwave. Evde parti için sulu, parlak ve güçlü bir koku.'} },
-    { id:'matcha', mood:'energy', throw:3, price:49, v:'#2e5e4b', label:'#eef7f2', tint:'#6fcfa8', neon:true,
-      name:{ru:'Matcha Flow',az:'Matcha Flow',en:'Matcha Flow',tr:'Matcha Flow'},
-      notes:{ru:['чай матча','лист лайма','кедр'],az:['matça çayı','laym yarpağı','sidr'],en:['matcha','lime leaf','cedar'],tr:['matcha çayı','misket yaprağı','sedir']},
-      desc:{ru:'Зелёный, свежий и собранный. Помогает войти в рабочий поток и не отвлекаться.',az:'Yaşıl, təzə və toplu. İş axınına girməyə və diqqəti dağıtmamağa kömək edir.',en:'Green, fresh and focused. Helps you get into a work flow and stay there.',tr:'Yeşil, taze ve odaklı. İş akışına girmenize ve orada kalmanıza yardım eder.'} },
-    { id:'sunset', mood:'neon', throw:4, price:55, v:'#f1d4de', label:'#2a1f33', labelText:'#fff0f6', tint:'#e3a3bb', neon:true,
-      name:{ru:'Sunset Drive',az:'Sunset Drive',en:'Sunset Drive',tr:'Sunset Drive'},
-      notes:{ru:['ежевика','морская соль','белый мускус'],az:['böyürtkən','dəniz duzu','ağ müşk'],en:['blackberry','sea salt','white musk'],tr:['böğürtlen','deniz tuzu','beyaz misk']},
-      desc:{ru:'Поездка вдоль моря на закате с открытыми окнами. Ягоды, соль и мягкий мускус.',az:'Gün batımında pəncərələri açıq dəniz kənarı ilə gəzinti. Giləmeyvə, duz və yumşaq müşk.',en:'A drive along the sea at sunset with the windows down. Berries, salt and soft musk.',tr:'Gün batımında camlar açık sahil yolunda bir sürüş. Böğürtlen, tuz ve yumuşak misk.'} },
-    { id:'pomegranate', throw:4, mood:'evening', price:56, v:'#5a2633', label:'#efd9c4', tint:'#b5404f',
-      name:{ru:'Гранатовый сад',az:'Nar bağı',en:'Pomegranate garden',tr:'Nar bahçesi'},
-      notes:{ru:['гранат','роза','уд'],az:['nar','qızılgül','ud'],en:['pomegranate','rose','oud'],tr:['nar','gül','ud']},
-      desc:{ru:'Спелый гранат, бархатная роза и тёплое дерево уда. Для долгих разговоров после ужина.',az:'Yetişmiş nar, məxməri qızılgül və isti ud ağacı. Şam yeməyindən sonrakı uzun söhbətlər üçün.',en:'Ripe pomegranate, velvet rose and warm oud. For long talks after dinner.',tr:'Olgun nar, kadifemsi gül ve sıcak ud ağacı. Akşam yemeğinden sonraki uzun sohbetler için.'} },
-    { id:'morning', throw:3, mood:'calm', price:48, v:'#c9cdc4', label:'#2f3a35', labelText:'#efe6d6', tint:'#9aa79f',
-      name:{ru:'Тихое утро',az:'Sakit səhər',en:'Quiet morning',tr:'Sessiz sabah'},
-      notes:{ru:['бергамот','белый чай','кедр'],az:['berqamot','ağ çay','sidr'],en:['bergamot','white tea','cedar'],tr:['bergamot','beyaz çay','sedir']},
-      desc:{ru:'Чистый и светлый аромат, который не отвлекает. Хорош для работы из дома и чтения.',az:'İşdən yayındırmayan təmiz və yüngül ətir. Evdən iş və mütaliə üçün yaxşıdır.',en:'A clean, light scent that stays in the background. Good for working from home and reading.',tr:'Dikkat dağıtmayan temiz ve hafif bir koku. Evden çalışmak ve kitap okumak için ideal.'} },
-    { id:'caspian', throw:4, mood:'energy', price:49, v:'#2f5966', label:'#e7efe9', tint:'#4f8a95',
-      name:{ru:'Каспийский бриз',az:'Xəzər mehi',en:'Caspian breeze',tr:'Hazar esintisi'},
-      notes:{ru:['морская соль','лайм','мята'],az:['dəniz duzu','laym','nanə'],en:['sea salt','lime','mint'],tr:['deniz tuzu','misket limonu','nane']},
-      desc:{ru:'Свежий ветер с набережной: соль, цитрус и прохладная мята. Бодрит лучше кофе.',az:'Bulvardan təzə külək: duz, sitrus və sərin nanə. Qəhvədən yaxşı gümrahlaşdırır.',en:'A fresh wind off the boulevard: salt, citrus and cool mint. Wakes you up better than coffee.',tr:'Sahilden esen taze rüzgâr: tuz, narenciye ve serin nane. Kahveden iyi uyandırır.'} },
-    { id:'saffron', throw:5, mood:'cozy', price:55, v:'#b9772a', label:'#fbf1dc', tint:'#e6a23c',
-      name:{ru:'Шафран и мёд',az:'Zəfəran və bal',en:'Saffron & honey',tr:'Safran ve bal'},
-      notes:{ru:['шафран','мёд','амбра'],az:['zəfəran','bal','ənbər'],en:['saffron','honey','amber'],tr:['safran','bal','amber']},
-      desc:{ru:'Тёплый, как бабушкина кухня в праздник. Пряный шафран, густой мёд и мягкая амбра.',az:'Bayramda nənənin mətbəxi kimi isti. Ədviyyatlı zəfəran, qatı bal və yumşaq ənbər.',en:'Warm as a holiday kitchen. Spicy saffron, thick honey and soft amber.',tr:'Bayram mutfağı kadar sıcak. Baharatlı safran, koyu bal ve yumuşak amber.'} },
-    { id:'library', throw:4, mood:'evening', price:54, v:'#2a2438', label:'#d8c6a5', tint:'#7a6a9a',
-      name:{ru:'Полночная библиотека',az:'Gecə kitabxanası',en:'Midnight library',tr:'Gece kütüphanesi'},
-      notes:{ru:['кожа','табак','ваниль'],az:['dəri','tütün','vanil'],en:['leather','tobacco','vanilla'],tr:['deri','tütün','vanilya']},
-      desc:{ru:'Старые переплёты, табачный лист и капля ванили. Для вечера с книгой и пледом.',az:'Köhnə cildlər, tütün yarpağı və bir damla vanil. Kitab və pledlə axşam üçün.',en:'Old bindings, tobacco leaf and a drop of vanilla. For an evening with a book and a blanket.',tr:'Eski kitap ciltleri, tütün yaprağı ve bir damla vanilya. Kitap ve battaniyeyle geçen bir akşam için.'} },
-    { id:'teahouse', throw:3, mood:'calm', price:52, v:'#6b4a36', label:'#f2e6d2', tint:'#a8775a',
-      name:{ru:'Чайхана',az:'Çayxana',en:'Teahouse',tr:'Çayhane'},
-      notes:{ru:['чёрный чай','инжир','ветивер'],az:['qara çay','əncir','vetiver'],en:['black tea','fig','vetiver'],tr:['siyah çay','incir','vetiver']},
-      desc:{ru:'Армуду, свежий инжир и травы. Замедляет день и помогает выдохнуть.',az:'Armudu stəkan, təzə əncir və otlar. Günü yavaşladır və nəfəs almağa kömək edir.',en:'A tulip glass of tea, fresh figs and herbs. Slows the day down and helps you exhale.',tr:'İnce belli bardakta çay, taze incir ve otlar. Günü yavaşlatır, nefes almanızı sağlar.'} },
+    { id:'tulips', badge:'b_hit', imgs:['tulip-box','tulip-close','tulip-box2','swirl'],
+      name:{ru:'Тюльпаны в органзе',az:'Orqanzada lalələr',en:'Tulips in organza',tr:'Organzada laleler'},
+      desc:{ru:'Букет белых тюльпанов из воска в синей органзе, в подарочной коробке с бантом. Цвет органзы и тюльпанов подберём под ваш повод.',
+            az:'Göy orqanzada ağ mum lalə buketi, bantlı hədiyyə qutusunda. Orqanza və lalələrin rəngini münasibətinizə uyğun seçərik.',
+            en:'A bouquet of white wax tulips wrapped in blue organza, in a gift box with a bow. We’ll match the organza and tulip colours to your occasion.',
+            tr:'Mavi organzaya sarılı beyaz mum lale buketi, fiyonklu hediye kutusunda. Organza ve lale rengini özel gününüze göre seçeriz.'},
+      inc:{ru:['свеча-букет тюльпанов','органза','подарочная коробка с бантом'],az:['lalə buketi şam','orqanza','bantlı hədiyyə qutusu'],en:['tulip bouquet candle','organza wrap','gift box with a bow'],tr:['lale buketi mum','organza','fiyonklu hediye kutusu']} },
+    { id:'newyear', badge:'b_ny', imgs:['xmas-open','xmas-closed','xmas-pack','xmas-table'],
+      name:{ru:'Новогодний бокс',az:'Yeni il qutusu',en:'New Year gift box',tr:'Yılbaşı kutusu'},
+      desc:{ru:'Красная коробка с окошком и атласным бантом: свечи-баблы с красной лентой и декоративный фонарик. Готовый подарок, который не нужно упаковывать.',
+            az:'Pəncərəli və atlaz bantlı qırmızı qutu: qırmızı lentli bubble şamlar və dekorativ fənər. Qablaşdırmağa ehtiyac olmayan hazır hədiyyə.',
+            en:'A red window box with a satin bow: bubble candles tied with red ribbon and a decorative lantern. A ready-made gift, no wrapping needed.',
+            tr:'Pencereli, saten fiyonklu kırmızı kutu: kırmızı kurdeleli bubble mumlar ve dekoratif fener. Paketlemeye gerek olmayan hazır bir hediye.'},
+      inc:{ru:['свечи-баблы с лентой','декоративный фонарик','коробка с окошком и бантом'],az:['lentli bubble şamlar','dekorativ fənər','pəncərəli bantlı qutu'],en:['bubble candles with ribbon','decorative lantern','window box with a bow'],tr:['kurdeleli bubble mumlar','dekoratif fener','pencereli fiyonklu kutu']} },
+    { id:'wedding', badge:'b_wed', imgs:['favor-hand','favor-rows'],
+      name:{ru:'Свечи-комплименты для свадьбы',az:'Toy üçün hədiyyə şamları',en:'Wedding favour candles',tr:'Düğün hediyelik mumları'},
+      desc:{ru:'Маленькие белые свечи-цветы в фатине с атласным бантом и именной биркой. Делаем партиями для свадеб, помолвок и праздников. Количество и надпись обсудим.',
+            az:'Fatin və atlaz bantlı, adlı etiketli kiçik ağ çiçək şamlar. Toy, nişan və bayramlar üçün partiya ilə hazırlayırıq. Sayı və yazını razılaşdırarıq.',
+            en:'Small white flower candles in tulle with a satin bow and a name tag. Made in batches for weddings, engagements and parties. We’ll agree the quantity and wording with you.',
+            tr:'Tül ve saten fiyonklu, isimli etiketli küçük beyaz çiçek mumlar. Düğün, nişan ve kutlamalar için toplu hazırlıyoruz. Adet ve yazıyı birlikte belirleriz.'},
+      inc:{ru:['свеча-цветок','фатин и атласный бант','бирка с именами и датой'],az:['çiçək şam','fatin və atlaz bant','adlar və tarix yazılmış etiket'],en:['flower candle','tulle and satin bow','tag with names and date'],tr:['çiçek mum','tül ve saten fiyonk','isim ve tarihli etiket']} },
   ];
-  const SPEC = { burn:45, grams:220 };
-  const MOODS = ['all','neon','calm','energy','evening','cozy'];
-  const MOOD_COLOR = { neon:'#ef6fa3', calm:'#6fcfa8', energy:'#74c1d4', evening:'#a99bd6', cozy:'#e3b46a' };
-  const throwHTML = p => `<span class="throw" style="--mc:${MOOD_COLOR[p.mood]}" aria-label="${t('throw')}: ${p.throw}/5">${[1,2,3,4,5].map(i=>`<i class="${i<=p.throw?'on':''}"></i>`).join('')}</span>`;
+
+  /* ---------- Идеи «на заказ» (иконки рисуем сами) ---------- */
+  const ICON = {
+    tulip:'<path d="M12 21v-8M12 17c-2-2-4-2.5-6-2 1 2 3 3 6 2zm0-1c2-1.6 4-2 5.5-1.5-1 1.8-3 2.6-5.5 1.5z"/><path d="M8 4l2 2.5L12 3l2 3.5L16 4v4.5a4 4 0 0 1-8 0z"/>',
+    peony:'<circle cx="12" cy="11" r="2.2"/><path d="M12 5.5c2.3 0 3.2 1.5 3.2 2.8 1.8-.3 3.3.9 3.3 2.7 0 2.4-2.4 3.4-3.6 3.1.2 1.7-1.2 3.2-2.9 3.2s-3.1-1.5-2.9-3.2C7.9 14.4 5.5 13.4 5.5 11c0-1.8 1.5-3 3.3-2.7 0-1.3.9-2.8 3.2-2.8z"/><path d="M12 17.3V21"/>',
+    rose:'<path d="M12 6c3.5 0 6 2.3 6 5.4S15.5 17 12 17s-6-2.5-6-5.6S8.5 6 12 6z"/><path d="M12 9.2c1.6 0 2.6.9 2.6 2.1 0 1.4-1.2 2.3-2.6 2.3-1.1 0-2-.7-2-1.7 0-.9.7-1.4 1.5-1.4"/><path d="M12 17v4M12 19c1.5-1 3-1.2 4-.8"/>',
+    bubble:'<circle cx="8.5" cy="8.5" r="3"/><circle cx="15.5" cy="8.5" r="3"/><circle cx="8.5" cy="15.5" r="3"/><circle cx="15.5" cy="15.5" r="3"/>',
+    pearl:'<path d="M6 9h12v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><circle cx="9" cy="13" r="1"/><circle cx="12" cy="12.5" r="1"/><circle cx="15" cy="13" r="1"/><circle cx="10.5" cy="15.5" r="1"/><circle cx="13.5" cy="15.5" r="1"/><path d="M12 9V6.5M12 3c1 1.3 1.5 2 1.5 2.7a1.5 1.5 0 0 1-3 0c0-.7.5-1.4 1.5-2.7z"/>',
+    glass:'<path d="M7 8h10l-1 12H8z"/><path d="M7.4 12h9.2"/><path d="M12 8V5.6M12 2.5c1 1.3 1.5 2 1.5 2.6a1.5 1.5 0 0 1-3 0c0-.6.5-1.3 1.5-2.6z"/>',
+    box:'<path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13"/><path d="M12 7c-1.5-3-5-3.5-5-1.5S10 7 12 7zm0 0c1.5-3 5-3.5 5-1.5S14 7 12 7z"/>',
+    rings:'<circle cx="9.5" cy="14" r="5"/><circle cx="14.5" cy="14" r="5"/><path d="M12.6 5.5L14 4l1.4 1.5L14 7z"/>',
+  };
+  const K = [
+    { id:'tulip', ru:'Букеты тюльпанов', az:'Lalə buketləri', en:'Tulip bouquets', tr:'Lale buketleri' },
+    { id:'peony', ru:'Пионы', az:'Pionlar', en:'Peonies', tr:'Şakayıklar' },
+    { id:'rose', ru:'Розы', az:'Qızılgüllər', en:'Roses', tr:'Güller' },
+    { id:'bubble', ru:'Свечи-баблы', az:'Bubble şamlar', en:'Bubble candles', tr:'Bubble mumlar' },
+    { id:'pearl', ru:'Свечи с жемчугом', az:'İncili şamlar', en:'Pearl candles', tr:'İncili mumlar' },
+    { id:'glass', ru:'Свечи в стакане', az:'Stəkanda şamlar', en:'Candles in glass', tr:'Bardak mumlar' },
+    { id:'box', ru:'Подарочные боксы', az:'Hədiyyə qutuları', en:'Gift boxes', tr:'Hediye kutuları' },
+    { id:'rings', ru:'Свадебные комплименты', az:'Toy hədiyyələri', en:'Wedding favours', tr:'Düğün hediyelikleri' },
+  ];
+  const GAL = ['swirl','xmas-pack','tulip-box2','favor-rows','xmas-table','tulip-close'];
 
   /* ---------- Состояние ---------- */
-  let lang = localStorage.getItem('aura_lang') || 'ru';
-  let mood = 'all';
-  let cart = JSON.parse(localStorage.getItem('aura_cart') || '{}');
+  let lang = localStorage.getItem('ac_lang') || localStorage.getItem('aura_lang') || 'ru';
+  if (!T[lang]) lang = 'ru';
   const $ = s => document.querySelector(s);
   const t = k => T[lang][k] ?? T.ru[k] ?? k;
-  const money = n => `${n} ₼`;
   const byId = id => P.find(p => p.id === id);
+  let cart = {};
+  try { cart = JSON.parse(localStorage.getItem('ac_cart') || '{}'); } catch { cart = {}; }
+  Object.keys(cart).forEach(id => { if (!byId(id)) delete cart[id]; });
+  const img = (name, alt, cls='', eager=false) =>
+    `<img class="${cls}" src="img/${name}.webp" alt="${alt}" width="720" height="900" ${eager?'':'loading="lazy"'} decoding="async">`;
+  const wa = text => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
 
   /* ---------- Язык ---------- */
   function applyLang(){
@@ -201,103 +219,95 @@
     document.title = t('meta_title');
     $('#metaDesc').setAttribute('content', t('meta_desc'));
     document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-    updateLightLabel();
-    renderHero(); renderFilters(); renderGrid(); renderCart();
+    document.querySelectorAll('[data-wa]').forEach(a => a.href = wa(t('hi')));
+    renderGrid(); renderKinds(); renderGallery(); renderCart(); updateVideoLabels();
   }
   document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
-    lang = b.dataset.lang; localStorage.setItem('aura_lang', lang); applyLang();
+    lang = b.dataset.lang; localStorage.setItem('ac_lang', lang); applyLang();
   }));
 
-  /* ---------- Hero: выбор свечи и пламя ---------- */
-  const lightBtn = $('#lightBtn'), heroCandle = $('#heroCandle');
-  let heroId = P[0].id;
-  function toggleLight(){ document.body.classList.toggle('lit'); updateLightLabel(); }
-  function updateLightLabel(){
-    const lit = document.body.classList.contains('lit');
-    lightBtn.textContent = lit ? t('hero_out') : t('hero_light');
-    heroCandle.setAttribute('aria-label', lit ? t('hero_out') : t('hero_light'));
-    heroCandle.setAttribute('aria-pressed', lit);
+  /* ---------- Видео ---------- */
+  const video = $('#promo'), soundBtn = $('#soundBtn'), playBtn = $('#playBtn');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function updateVideoLabels(){
+    soundBtn.setAttribute('aria-label', video.muted ? t('sound_on') : t('sound_off'));
+    soundBtn.setAttribute('aria-pressed', String(!video.muted));
+    playBtn.setAttribute('aria-label', video.paused ? t('play') : t('pause'));
+    playBtn.setAttribute('aria-pressed', String(!video.paused));
   }
-  lightBtn.addEventListener('click', toggleLight);
-  heroCandle.addEventListener('click', toggleLight);
-
-  function renderHero(){
-    const p = byId(heroId);
-    heroCandle.style.cssText = `--v:${p.v};--label:${p.label};--tint:${p.tint}`;
-    heroCandle.classList.toggle('candle--neon', !!p.neon);
-    heroCandle.innerHTML = candleInner(p);
-    document.documentElement.style.setProperty('--hero-tint', p.tint);
-    $('#picker').innerHTML = P.map(x => `
-      <button class="picker__item" role="radio" aria-checked="${x.id===heroId}" tabindex="${x.id===heroId?0:-1}" data-pick="${x.id}" style="--v:${x.v};--label:${x.label}" title="${x.name[lang]}">
-        <span class="picker__jar"></span><span class="sr">${x.name[lang]}</span>
-      </button>`).join('');
-    $('#pick').innerHTML = `
-      <div class="pick__text">
-        <span class="pick__mood" style="--mc:${MOOD_COLOR[p.mood]}">${t(p.mood)}</span>
-        <h2 class="pick__name">${p.name[lang]}</h2>
-        <p class="pick__notes">${p.notes[lang].join(', ')}</p>
-      </div>
-      <div class="pick__buy">
-        <span class="pick__price">${money(p.price)}</span>
-        <button class="btn btn--honey" data-add="${p.id}">${t('add')}</button>
-      </div>`;
-    updateLightLabel();
-  }
-  function pick(id){ heroId = id; renderHero(); $(`[data-pick="${id}"]`).focus(); }
-  $('#picker').addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) pick(b.dataset.pick); });
-  $('#picker').addEventListener('keydown', e => {
-    if (!['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].includes(e.key)) return;
-    e.preventDefault();
-    const i = P.findIndex(x => x.id === heroId), d = (e.key==='ArrowRight'||e.key==='ArrowDown') ? 1 : -1;
-    pick(P[(i + d + P.length) % P.length].id);
+  soundBtn.addEventListener('click', () => {
+    video.muted = !video.muted;
+    if (!video.muted) { video.volume = .8; if (video.paused) video.play(); }
+    updateVideoLabels();
   });
-  $('#pick').addEventListener('click', e => { const a = e.target.closest('[data-add]'); if (a) addToCart(a.dataset.add, 1); });
-
-  /* ---------- Рисунок свечи ---------- */
-  const candleInner = p => `
-      <span class="candle__halo"></span>
-      <span class="candle__flame"><span></span></span>
-      <span class="candle__wick"></span>
-      <span class="candle__jar"><span class="candle__wax"></span>
-        <span class="candle__label" ${p.labelText ? `style="color:${p.labelText}"` : ''}><em>Aura</em><small>${p.name[lang]}</small></span>
-      </span>
-      <span class="candle__shadow"></span>`;
-  const candleHTML = (p, extra='') => `
-    <span class="candle ${extra} ${p.neon?'candle--neon':''}" style="--v:${p.v};--label:${p.label};--tint:${p.tint}" aria-hidden="true">${candleInner(p)}</span>`;
+  playBtn.addEventListener('click', () => { video.paused ? video.play() : video.pause(); });
+  video.addEventListener('click', () => { video.paused ? video.play() : video.pause(); });
+  ['play','pause','volumechange'].forEach(ev => video.addEventListener(ev, updateVideoLabels));
+  // Автозапуск без звука, только когда видео на экране
+  if (!reduce && 'IntersectionObserver' in window) {
+    let userPaused = false;
+    playBtn.addEventListener('click', () => { userPaused = video.paused; });
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !userPaused) video.play().catch(()=>{});
+      else if (!e.isIntersecting && !video.paused) video.pause();
+    }, { threshold:.35 }).observe(video);
+  }
 
   /* ---------- Каталог ---------- */
-  function renderFilters(){
-    $('#filters').innerHTML = MOODS.map(m =>
-      `<button data-mood="${m}" aria-pressed="${m===mood}" style="--mc:${MOOD_COLOR[m]||'#efe6d6'}">${t(m)}</button>`).join('');
-    $('#filters').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-      mood = b.dataset.mood; renderFilters(); renderGrid();
-    }));
-  }
   function renderGrid(){
-    const list = P.filter(p => mood === 'all' || p.mood === mood);
-    $('#grid').innerHTML = list.map(p => `
+    $('#grid').innerHTML = P.map(p => `
       <article class="card">
-        <button class="card__stage" style="--tint:${p.tint}" data-open="${p.id}" aria-label="${t('more')}: ${p.name[lang]}">
-          <span class="card__mood" style="--mc:${MOOD_COLOR[p.mood]}">${t(p.mood)}</span>
-          ${candleHTML(p)}
+        <button class="card__media" data-open="${p.id}" aria-label="${t('more')}: ${p.name[lang]}">
+          ${img(p.imgs[0], p.name[lang], 'card__img')}
+          ${p.imgs[1] ? img(p.imgs[1], '', 'card__img card__img--alt') : ''}
+          <span class="badge">${t(p.badge)}</span>
         </button>
         <div class="card__body">
-          <div class="card__top">
-            <h3 class="card__name">${p.name[lang]}</h3>
-            <span class="card__price">${money(p.price)}</span>
-          </div>
-          <p class="card__notes">${p.notes[lang].join(', ')}</p>
-          <div class="card__throw"><span>${t('throw')}</span>${throwHTML(p)}</div>
+          <h3 class="card__name">${p.name[lang]}</h3>
+          <p class="card__desc">${p.desc[lang]}</p>
+          <p class="card__price">${t('price_ask')}</p>
           <div class="card__foot">
-            <button class="btn btn--honey" data-add="${p.id}">${t('add')}</button>
+            <button class="btn btn--gold" data-add="${p.id}">${t('add')}</button>
             <button class="btn btn--ghost" data-open="${p.id}">${t('more')}</button>
           </div>
         </div>
-      </article>`).join('');
+      </article>`).join('') + `
+      <article class="card card--idea">
+        <a class="card__media card__media--idea" href="#custom">
+          <span class="idea__icons" aria-hidden="true">${['tulip','peony','bubble','rose'].map(k=>`<svg viewBox="0 0 24 24">${ICON[k]}</svg>`).join('')}</span>
+          <span class="idea__plus" aria-hidden="true">+</span>
+        </a>
+        <div class="card__body">
+          <h3 class="card__name">${t('custom_card_t')}</h3>
+          <p class="card__desc">${t('custom_card_d')}</p>
+          <div class="card__foot"><a class="btn btn--ghost" href="#custom">${t('custom_card_btn')}</a></div>
+        </div>
+      </article>`;
   }
   $('#grid').addEventListener('click', e => {
     const add = e.target.closest('[data-add]'); if (add) return addToCart(add.dataset.add, 1);
     const open = e.target.closest('[data-open]'); if (open) openModal(open.dataset.open);
+  });
+
+  /* ---------- На заказ ---------- */
+  function renderKinds(){
+    $('#kinds').innerHTML = K.map(k => `
+      <li><a class="kind" href="${wa(`${t('idea_hi')} ${k[lang]}`)}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k.id]}</svg>
+        <span class="kind__name">${k[lang]}</span>
+        <span class="kind__go">${t('ask')} →</span>
+      </a></li>`).join('');
+  }
+
+  /* ---------- Галерея ---------- */
+  function renderGallery(){
+    $('#gal').innerHTML = GAL.map((g,i) => `
+      <button class="gal__item" data-photo="${g}" aria-label="${t('photo')} ${i+1}">${img(g, `${t('gal_title')} ${i+1}`)}</button>`).join('');
+  }
+  $('#gal').addEventListener('click', e => {
+    const b = e.target.closest('[data-photo]'); if (!b) return;
+    $('#modalBody').innerHTML = `<div class="photo-view">${img(b.dataset.photo, t('gal_title'), '', true)}</div>`;
+    modal.classList.add('modal--photo'); modal.removeAttribute('aria-labelledby'); modal.showModal();
   });
 
   /* ---------- Карточка товара ---------- */
@@ -305,31 +315,31 @@
   let modalQty = 1;
   function openModal(id){
     const p = byId(id); modalQty = 1;
-    const [top, heart, base] = p.notes[lang];
+    modal.classList.remove('modal--photo');
     $('#modalBody').innerHTML = `
-      <div class="modal__stage" style="--tint:${p.tint}">${candleHTML(p, 'candle--hero is-lit')}</div>
+      <div class="modal__gallery">
+        <div class="modal__main">${img(p.imgs[0], p.name[lang], '', true)}</div>
+        <div class="thumbs">${p.imgs.map((s,i)=>`<button data-img="${s}" aria-pressed="${i===0}" aria-label="${t('photo')} ${i+1}">${img(s,'')}</button>`).join('')}</div>
+      </div>
       <div class="modal__info">
+        <span class="badge badge--static">${t(p.badge)}</span>
         <h2 id="modalTitle">${p.name[lang]}</h2>
-        <div class="modal__price">${money(p.price)}</div>
         <p>${p.desc[lang]}</p>
-        <dl class="notes">
-          <div><dt>${t('top')}</dt><dd>${top}</dd></div>
-          <div><dt>${t('heart')}</dt><dd>${heart}</dd></div>
-          <div><dt>${t('base')}</dt><dd>${base}</dd></div>
-        </dl>
-        <div class="specs">
-          <div>${t('burn')}<strong>~${SPEC.burn} ${t('hours')}</strong></div>
-          <div>${t('size')}<strong>${SPEC.grams} ${t('grams')}</strong></div>
-          <div>${t('throw')}<strong>${throwHTML(p)}</strong></div>
-        </div>
+        <div class="inc"><h3>${t('includes')}</h3><ul>${p.inc[lang].map(x=>`<li>${x}</li>`).join('')}</ul></div>
+        <p class="modal__price">${t('price_ask')}</p>
         <div class="modal__buy">
           <div class="qty"><button data-q="-1" aria-label="${t('minus')}">−</button><span id="mq">1</span><button data-q="1" aria-label="${t('plus')}">+</button></div>
-          <button class="btn btn--honey" id="modalAdd">${t('add')}</button>
+          <button class="btn btn--gold" id="modalAdd">${t('add')}</button>
         </div>
+        <a class="modal__ask" href="${wa(`${t('ask_hi')} ${p.name[lang]}`)}" target="_blank" rel="noopener">${t('wa_ask')} →</a>
       </div>`;
     modal.setAttribute('aria-labelledby','modalTitle');
     modal.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => {
       modalQty = Math.max(1, modalQty + +b.dataset.q); $('#mq').textContent = modalQty;
+    }));
+    modal.querySelectorAll('[data-img]').forEach(b => b.addEventListener('click', () => {
+      modal.querySelector('.modal__main img').src = `img/${b.dataset.img}.webp`;
+      modal.querySelectorAll('[data-img]').forEach(x => x.setAttribute('aria-pressed', x === b));
     }));
     $('#modalAdd').addEventListener('click', () => { addToCart(id, modalQty); modal.close(); });
     modal.showModal();
@@ -337,32 +347,25 @@
   $('#modalClose').addEventListener('click', () => modal.close());
   modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
 
-  /* ---------- Корзина ---------- */
+  /* ---------- Заказ ---------- */
   const drawer = $('#drawer'), scrim = $('#scrim');
   let lastFocus = null;
-  function save(){ localStorage.setItem('aura_cart', JSON.stringify(cart)); }
+  function save(){ localStorage.setItem('ac_cart', JSON.stringify(cart)); }
   function count(){ return Object.values(cart).reduce((a,b)=>a+b,0); }
-  function subtotal(){ return Object.entries(cart).reduce((s,[id,q]) => s + byId(id).price*q, 0); }
   function addToCart(id, q){
     cart[id] = (cart[id]||0) + q; save(); renderCart();
     toast(`${t('added')}: ${byId(id).name[lang]}`);
     const b = $('#cartOpen'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
   }
   function setQty(id, q){ if (q <= 0) delete cart[id]; else cart[id] = q; save(); renderCart(); }
-
   function renderCart(){
-    const n = count(), sub = subtotal();
+    const n = count();
     const c = $('#cartCount'); c.textContent = n; c.dataset.empty = n === 0;
-    const left = Math.max(0, FREE_SHIP - sub);
-    $('#ship').innerHTML = n === 0 ? '' :
-      `${left > 0 ? t('ship_left').replace('{x}', money(left)) : t('ship_free')}
-       <div class="ship__bar"><i style="width:${Math.min(100, sub/FREE_SHIP*100)}%"></i></div>`;
-    $('#ship').hidden = n === 0;
     $('#cartItems').innerHTML = n === 0
       ? `<div class="empty"><p>${t('cart_empty')}</p><a href="#shop" class="btn btn--ghost" data-close>${t('cart_browse')}</a></div>`
       : Object.entries(cart).map(([id,q]) => { const p = byId(id); return `
         <div class="line">
-          <span class="line__swatch" style="--v:${p.v};--label:${p.label}"></span>
+          ${img(p.imgs[0], '', 'line__img')}
           <div>
             <div class="line__name">${p.name[lang]}</div>
             <div class="line__meta">
@@ -370,12 +373,9 @@
               <button class="line__remove" data-rm="${id}">${t('remove')}</button>
             </div>
           </div>
-          <strong>${money(p.price*q)}</strong>
         </div>`; }).join('');
-    const ship = n && left > 0 ? SHIP_COST : 0;
-    $('#cartTotal').textContent = money(sub + ship);
     $('#checkout').disabled = n === 0;
-    $('#checkout').style.opacity = n === 0 ? .5 : 1;
+    $('.drawer__comment').hidden = n === 0;
   }
   $('#cartItems').addEventListener('click', e => {
     const d = e.target.closest('[data-dec]'), i = e.target.closest('[data-inc]'), r = e.target.closest('[data-rm]');
@@ -384,8 +384,8 @@
     if (r) setQty(r.dataset.rm, 0);
     if (e.target.closest('[data-close]')) closeCart();
   });
-  function openCart(){ lastFocus = document.activeElement; scrim.hidden = false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false'); $('#cartClose').focus(); }
-  function closeCart(){ scrim.hidden = true; drawer.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); lastFocus?.focus(); }
+  function openCart(){ lastFocus = document.activeElement; scrim.hidden = false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false'); document.body.classList.add('drawer-open'); $('#cartClose').focus(); }
+  function closeCart(){ scrim.hidden = true; drawer.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); document.body.classList.remove('drawer-open'); lastFocus?.focus(); }
   $('#cartOpen').addEventListener('click', openCart);
   $('#cartClose').addEventListener('click', closeCart);
   scrim.addEventListener('click', closeCart);
@@ -393,10 +393,10 @@
 
   $('#checkout').addEventListener('click', () => {
     if (!count()) return;
-    const sub = subtotal(), ship = sub >= FREE_SHIP ? 0 : SHIP_COST;
-    const lines = Object.entries(cart).map(([id,q]) => `• ${byId(id).name[lang]} × ${q} = ${money(byId(id).price*q)}`);
-    const text = [t('order_hi'), ...lines, `${t('order_ship')}: ${money(ship)}`, `${t('order_total')}: ${money(sub+ship)}`].join('\n');
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    const lines = Object.entries(cart).map(([id,q]) => `• ${byId(id).name[lang]} × ${q} ${t('pcs')}`);
+    const note = $('#cartComment').value.trim();
+    const text = [t('order_hi'), ...lines, ...(note ? ['', `${t('order_note')}: ${note}`] : [])].join('\n');
+    window.open(wa(text), '_blank', 'noopener');
   });
 
   /* ---------- Форма связи ---------- */
@@ -404,7 +404,7 @@
     e.preventDefault();
     const f = new FormData(e.target);
     const text = `${t('msg_hi')} ${f.get('name')}. ${t('msg_phone')}: ${f.get('phone')}.\n${f.get('msg')||''}`;
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    window.open(wa(text), '_blank', 'noopener');
   });
 
   /* ---------- Уведомление ---------- */
