@@ -296,7 +296,6 @@
         <span class="kind__name">${k[lang]}</span>
         <span class="kind__go">${t('ask')} →</span>
       </a></li>`).join('');
-    $('#kindsCredit').innerHTML = `${t('photo_credit')}: ` + K.map(k => `<a href="https://www.pexels.com/photo/${k.px}/" target="_blank" rel="noopener">${k.by}</a>`).join(', ') + ' / Pexels';
   }
 
   /* ---------- Галерея ---------- */
