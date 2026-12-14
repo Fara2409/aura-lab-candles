@@ -319,3 +319,18 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+/* Живое пламя в логотипе */
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 3.4s ease-in-out infinite}
+.fl-core{transform-box:fill-box;transform-origin:50% 100%;animation:flicker-core 1.9s ease-in-out infinite}
+.fl-glow{transform-box:fill-box;transform-origin:center;animation:glow 3.4s ease-in-out infinite}
+@keyframes flicker{
+  0%,100%{transform:rotate(0) scale(1,1)}
+  18%{transform:rotate(-3deg) scale(.97,1.05)}
+  37%{transform:rotate(2deg) scale(1.02,.96)}
+  55%{transform:rotate(-1.5deg) scale(.98,1.07)}
+  76%{transform:rotate(2.6deg) scale(1.01,.98)}
+}
+@keyframes flicker-core{0%,100%{transform:scale(1,1);opacity:.9}50%{transform:scale(.9,1.1);opacity:.75}}
+@keyframes glow{0%,100%{opacity:.8;transform:scale(1)}30%{opacity:1;transform:scale(1.08)}62%{opacity:.86;transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){.fl,.fl-core,.fl-glow{animation:none}}
