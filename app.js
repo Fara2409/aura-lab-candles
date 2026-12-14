@@ -288,19 +288,23 @@
   });
 
   /* ---------- На заказ ---------- */
+  const ownPhotos = {};
   function renderKinds(){
     $('#kinds').innerHTML = K.map((k, i) => `
       <li><a class="kind" href="${wa(`${t('idea_hi')} ${k[lang]}`)}" target="_blank" rel="noopener">
-        <img class="kind__img" src="img/custom/custom-${i+1}.jpg" data-px="https://images.pexels.com/photos/${k.px}/pexels-photo-${k.px}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900" alt="${k[lang]}" width="720" height="900" loading="lazy" decoding="async">
+        <img class="kind__img" data-own="img/custom/custom-${i+1}.jpg" data-px="https://images.pexels.com/photos/${k.px}/pexels-photo-${k.px}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900" alt="${k[lang]}" width="720" height="900" decoding="async">
         <span class="kind__tag">${t('example')}</span>
         <span class="kind__name">${k[lang]}</span>
         <span class="kind__go">${t('ask')} →</span>
       </a></li>`).join('');
     // Свои фото: img/custom/custom-1.jpg … custom-6.jpg. Пока файла нет — показываем пример с Pexels.
     $('#kinds').querySelectorAll('.kind__img').forEach(im => {
-      const fallback = () => { if (im.dataset.px && im.src !== im.dataset.px) { im.closest('.kind').classList.add('is-example'); im.src = im.dataset.px; } };
-      im.addEventListener('error', fallback, { once: true });
-      if (im.complete && im.naturalWidth === 0) fallback();
+      const useExample = () => { im.closest('.kind').classList.add('is-example'); im.src = im.dataset.px; };
+      if (ownPhotos[im.dataset.own] === true) { im.src = im.dataset.own; return; }
+      if (ownPhotos[im.dataset.own] === false) { useExample(); return; }
+      fetch(im.dataset.own, { method: 'HEAD', cache: 'no-cache' })
+        .then(r => { ownPhotos[im.dataset.own] = r.ok; r.ok ? (im.src = im.dataset.own) : useExample(); })
+        .catch(useExample);
     });
   }
 
