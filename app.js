@@ -1,11 +1,11 @@
-/* Aroma Candle — языки, каталог, «на заказ», галерея, видео, заказ в WhatsApp */
+/* Linascent — языки, каталог, «на заказ», галерея, видео, заказ в WhatsApp */
 (() => {
   const WHATSAPP = '994517450079'; // основной номер для заказов
 
   /* ---------- Тексты ---------- */
   const T = {
     ru: {
-      meta_title:'Aroma Candle — свечи ручной работы и подарки', meta_desc:'Свечи ручной работы и подарочные боксы в Баку: букеты тюльпанов, новогодние боксы, свадебные свечи-комплименты. Заказ в WhatsApp.',
+      meta_title:'Linascent — свечи ручной работы и подарки', meta_desc:'Свечи ручной работы и подарочные боксы в Баку: букеты тюльпанов, новогодние боксы, свадебные свечи-комплименты. Заказ в WhatsApp.',
       aria_nav:'Главное меню', aria_lang:'Язык', close:'Закрыть', minus:'Меньше', plus:'Больше', occ_label:'Поводы',
       skip:'К каталогу', nav_shop:'Каталог', nav_custom:'На заказ', nav_gallery:'Наши работы', nav_faq:'Вопросы', nav_contact:'Контакты',
       hero_eyebrow:'Свечи ручной работы · Баку',
@@ -13,7 +13,7 @@
       hero_lead:'Букеты из воска, новогодние боксы и свадебные свечи-комплименты. Каждую свечу делаем вручную и упаковываем так, что её можно дарить сразу.',
       hero_cta:'Смотреть каталог', hero_wa:'Написать в WhatsApp',
       f1_t:'Вручную', f1_d:'каждая свеча', f2_t:'В подарок', f2_d:'коробка и бант', f3_t:'Под вас', f3_d:'цвет и надпись',
-      video_label:'Видео Aroma Candle', video_caption:'Так мы собираем ваши подарки', sound_on:'Включить звук', sound_off:'Выключить звук', pause:'Пауза', play:'Смотреть видео',
+      video_label:'Видео Linascent', video_caption:'Так мы собираем ваши подарки', sound_on:'Включить звук', sound_off:'Выключить звук', pause:'Пауза', play:'Смотреть видео',
       occ1:'Новый год', occ2:'Свадьба и помолвка', occ3:'День рождения', occ4:'8 Марта', occ5:'Подарки коллегам',
       shop_eyebrow:'Каталог', shop_title:'Готовые подарки', shop_lead:'Добавьте понравившееся в заказ, и мы пришлём цену, фото вариантов и сроки в WhatsApp.',
       custom_eyebrow:'На заказ', custom_title:'Сделаем свечу по вашей идее', custom_lead:'Выберите, что вам нравится, и напишите нам. Подберём цвет, аромат, упаковку и надпись под ваш повод.', custom_cta:'Обсудить идею в WhatsApp',
@@ -36,12 +36,12 @@
       cart_title:'Ваш заказ', cart_checkout:'Отправить заказ в WhatsApp', cart_note:'Мы ответим с ценой и сроками доставки.', cart_comment:'Пожелания (цвет, надпись, дата)',
       cart_empty:'Пока ничего не выбрано.', cart_browse:'Перейти в каталог', remove:'Убрать',
       add:'В заказ', added:'Добавлено в заказ', more:'Подробнее', price_ask:'Цена по запросу', includes:'Что внутри', wa_ask:'Узнать цену в WhatsApp',
-      order_hi:'Здравствуйте! Хочу заказать:', order_note:'Пожелания', ask_hi:'Здравствуйте! Хочу узнать цену:', idea_hi:'Здравствуйте! Хочу заказать на заказ:', hi:'Здравствуйте! У меня вопрос по свечам Aroma Candle.',
+      order_hi:'Здравствуйте! Хочу заказать:', order_note:'Пожелания', ask_hi:'Здравствуйте! Хочу узнать цену:', idea_hi:'Здравствуйте! Хочу заказать на заказ:', hi:'Здравствуйте! У меня вопрос по свечам Linascent.',
       msg_hi:'Здравствуйте! Меня зовут', msg_phone:'Мой номер', pcs:'шт.',
       b_hit:'Хит', b_ny:'Новый год', b_wed:'Свадьба',
     },
     az: {
-      meta_title:'Aroma Candle — əl işi şamlar və hədiyyələr', meta_desc:'Bakıda əl işi şamlar və hədiyyə qutuları: lalə buketləri, Yeni il qutuları, toy üçün hədiyyə şamları. WhatsApp ilə sifariş.',
+      meta_title:'Linascent — əl işi şamlar və hədiyyələr', meta_desc:'Bakıda əl işi şamlar və hədiyyə qutuları: lalə buketləri, Yeni il qutuları, toy üçün hədiyyə şamları. WhatsApp ilə sifariş.',
       aria_nav:'Əsas menyu', aria_lang:'Dil', close:'Bağla', minus:'Azalt', plus:'Artır', occ_label:'Münasibətlər',
       skip:'Kataloqa keç', nav_shop:'Kataloq', nav_custom:'Sifarişlə', nav_gallery:'İşlərimiz', nav_faq:'Suallar', nav_contact:'Əlaqə',
       hero_eyebrow:'Əl işi şamlar · Bakı',
@@ -49,7 +49,7 @@
       hero_lead:'Mumdan buketlər, Yeni il qutuları və toy üçün hədiyyə şamları. Hər şamı əl ilə hazırlayır və elə qablaşdırırıq ki, dərhal hədiyyə etmək olar.',
       hero_cta:'Kataloqa baxın', hero_wa:'WhatsApp-da yazın',
       f1_t:'Əl işi', f1_d:'hər bir şam', f2_t:'Hədiyyəlik', f2_d:'qutu və bant', f3_t:'Sizə görə', f3_d:'rəng və yazı',
-      video_label:'Aroma Candle videosu', video_caption:'Hədiyyələrinizi belə hazırlayırıq', sound_on:'Səsi aç', sound_off:'Səsi bağla', pause:'Pauza', play:'Videoya baxın',
+      video_label:'Linascent videosu', video_caption:'Hədiyyələrinizi belə hazırlayırıq', sound_on:'Səsi aç', sound_off:'Səsi bağla', pause:'Pauza', play:'Videoya baxın',
       occ1:'Yeni il', occ2:'Toy və nişan', occ3:'Ad günü', occ4:'8 Mart', occ5:'Həmkarlara hədiyyə',
       shop_eyebrow:'Kataloq', shop_title:'Hazır hədiyyələr', shop_lead:'Bəyəndiklərinizi sifarişə əlavə edin, qiyməti, variantların şəkillərini və müddəti WhatsApp-da göndərək.',
       custom_eyebrow:'Sifarişlə', custom_title:'İdeyanıza görə şam hazırlayaq', custom_lead:'Xoşunuza gələni seçin və bizə yazın. Rəngi, ətri, qablaşdırmanı və yazını münasibətinizə uyğun seçərik.', custom_cta:'İdeyanı WhatsApp-da müzakirə edin',
@@ -72,12 +72,12 @@
       cart_title:'Sifarişiniz', cart_checkout:'Sifarişi WhatsApp-a göndərin', cart_note:'Qiymət və çatdırılma müddəti ilə cavab verəcəyik.', cart_comment:'İstəklər (rəng, yazı, tarix)',
       cart_empty:'Hələ heç nə seçilməyib.', cart_browse:'Kataloqa keçin', remove:'Sil',
       add:'Sifarişə', added:'Sifarişə əlavə olundu', more:'Ətraflı', price_ask:'Qiymət sorğu ilə', includes:'İçində nə var', wa_ask:'Qiyməti WhatsApp-da öyrənin',
-      order_hi:'Salam! Sifariş etmək istəyirəm:', order_note:'İstəklər', ask_hi:'Salam! Qiyməti öyrənmək istəyirəm:', idea_hi:'Salam! Sifarişlə istəyirəm:', hi:'Salam! Aroma Candle şamları ilə bağlı sualım var.',
+      order_hi:'Salam! Sifariş etmək istəyirəm:', order_note:'İstəklər', ask_hi:'Salam! Qiyməti öyrənmək istəyirəm:', idea_hi:'Salam! Sifarişlə istəyirəm:', hi:'Salam! Linascent şamları ilə bağlı sualım var.',
       msg_hi:'Salam! Mənim adım', msg_phone:'Nömrəm', pcs:'əd.',
       b_hit:'Hit', b_ny:'Yeni il', b_wed:'Toy',
     },
     en: {
-      meta_title:'Aroma Candle — handmade candles and gifts', meta_desc:'Handmade candles and gift boxes in Baku: tulip bouquets, New Year boxes, wedding favour candles. Order on WhatsApp.',
+      meta_title:'Linascent — handmade candles and gifts', meta_desc:'Handmade candles and gift boxes in Baku: tulip bouquets, New Year boxes, wedding favour candles. Order on WhatsApp.',
       aria_nav:'Main menu', aria_lang:'Language', close:'Close', minus:'Fewer', plus:'More', occ_label:'Occasions',
       skip:'Skip to shop', nav_shop:'Shop', nav_custom:'Custom', nav_gallery:'Our work', nav_faq:'FAQ', nav_contact:'Contact',
       hero_eyebrow:'Handmade candles · Baku',
@@ -85,7 +85,7 @@
       hero_lead:'Wax bouquets, New Year gift boxes and wedding favour candles. Every candle is made by hand and wrapped so it’s ready to give.',
       hero_cta:'Browse the shop', hero_wa:'Message us on WhatsApp',
       f1_t:'By hand', f1_d:'every candle', f2_t:'Gift-ready', f2_d:'box and bow', f3_t:'For you', f3_d:'colour and text',
-      video_label:'Aroma Candle video', video_caption:'How we put your gifts together', sound_on:'Turn sound on', sound_off:'Turn sound off', pause:'Pause', play:'Play video',
+      video_label:'Linascent video', video_caption:'How we put your gifts together', sound_on:'Turn sound on', sound_off:'Turn sound off', pause:'Pause', play:'Play video',
       occ1:'New Year', occ2:'Weddings & engagements', occ3:'Birthdays', occ4:'Women’s Day', occ5:'Gifts for colleagues',
       shop_eyebrow:'Shop', shop_title:'Ready-made gifts', shop_lead:'Add what you like to your order and we’ll send the price, photos of options and timing on WhatsApp.',
       custom_eyebrow:'Custom', custom_title:'A candle made to your idea', custom_lead:'Pick what you like and message us. We’ll match the colour, scent, wrapping and text to your occasion.', custom_cta:'Discuss your idea on WhatsApp',
@@ -108,12 +108,12 @@
       cart_title:'Your order', cart_checkout:'Send order via WhatsApp', cart_note:'We’ll reply with the price and delivery time.', cart_comment:'Wishes (colour, text, date)',
       cart_empty:'Nothing chosen yet.', cart_browse:'Browse the shop', remove:'Remove',
       add:'Add to order', added:'Added to order', more:'Details', price_ask:'Price on request', includes:'What’s inside', wa_ask:'Ask the price on WhatsApp',
-      order_hi:'Hello! I’d like to order:', order_note:'Wishes', ask_hi:'Hello! I’d like to know the price of:', idea_hi:'Hello! I’d like a custom order:', hi:'Hello! I have a question about Aroma Candle candles.',
+      order_hi:'Hello! I’d like to order:', order_note:'Wishes', ask_hi:'Hello! I’d like to know the price of:', idea_hi:'Hello! I’d like a custom order:', hi:'Hello! I have a question about Linascent candles.',
       msg_hi:'Hello! My name is', msg_phone:'My number', pcs:'pcs',
       b_hit:'Bestseller', b_ny:'New Year', b_wed:'Wedding',
     },
     tr: {
-      meta_title:'Aroma Candle — el yapımı mumlar ve hediyeler', meta_desc:'Bakü’de el yapımı mumlar ve hediye kutuları: lale buketleri, yılbaşı kutuları, düğün hediyelik mumları. WhatsApp’tan sipariş.',
+      meta_title:'Linascent — el yapımı mumlar ve hediyeler', meta_desc:'Bakü’de el yapımı mumlar ve hediye kutuları: lale buketleri, yılbaşı kutuları, düğün hediyelik mumları. WhatsApp’tan sipariş.',
       aria_nav:'Ana menü', aria_lang:'Dil', close:'Kapat', minus:'Azalt', plus:'Artır', occ_label:'Özel günler',
       skip:'Kataloğa geç', nav_shop:'Katalog', nav_custom:'Özel sipariş', nav_gallery:'Çalışmalarımız', nav_faq:'Sorular', nav_contact:'İletişim',
       hero_eyebrow:'El yapımı mumlar · Bakü',
@@ -121,7 +121,7 @@
       hero_lead:'Mumdan buketler, yılbaşı kutuları ve düğün hediyelik mumları. Her mumu elle yapıyor ve hemen hediye edilebilecek şekilde paketliyoruz.',
       hero_cta:'Kataloğa göz atın', hero_wa:'WhatsApp’tan yazın',
       f1_t:'El yapımı', f1_d:'her bir mum', f2_t:'Hediyelik', f2_d:'kutu ve fiyonk', f3_t:'Size özel', f3_d:'renk ve yazı',
-      video_label:'Aroma Candle videosu', video_caption:'Hediyelerinizi böyle hazırlıyoruz', sound_on:'Sesi aç', sound_off:'Sesi kapat', pause:'Duraklat', play:'Videoyu izleyin',
+      video_label:'Linascent videosu', video_caption:'Hediyelerinizi böyle hazırlıyoruz', sound_on:'Sesi aç', sound_off:'Sesi kapat', pause:'Duraklat', play:'Videoyu izleyin',
       occ1:'Yılbaşı', occ2:'Düğün ve nişan', occ3:'Doğum günü', occ4:'8 Mart', occ5:'İş arkadaşlarına hediye',
       shop_eyebrow:'Katalog', shop_title:'Hazır hediyeler', shop_lead:'Beğendiklerinizi siparişe ekleyin; fiyatı, seçeneklerin fotoğraflarını ve süreyi WhatsApp’tan gönderelim.',
       custom_eyebrow:'Özel sipariş', custom_title:'Fikrinize göre mum yapalım', custom_lead:'Beğendiğinizi seçin ve bize yazın. Rengi, kokuyu, paketi ve yazıyı özel gününüze göre seçeriz.', custom_cta:'Fikrinizi WhatsApp’ta konuşalım',
@@ -144,7 +144,7 @@
       cart_title:'Siparişiniz', cart_checkout:'Siparişi WhatsApp’a gönderin', cart_note:'Fiyat ve teslimat süresiyle yanıt vereceğiz.', cart_comment:'İstekler (renk, yazı, tarih)',
       cart_empty:'Henüz bir şey seçilmedi.', cart_browse:'Kataloğa geçin', remove:'Kaldır',
       add:'Siparişe ekle', added:'Siparişe eklendi', more:'Detaylar', price_ask:'Fiyat için sorun', includes:'İçinde neler var', wa_ask:'Fiyatı WhatsApp’tan sorun',
-      order_hi:'Merhaba! Sipariş vermek istiyorum:', order_note:'İstekler', ask_hi:'Merhaba! Fiyatını öğrenmek istiyorum:', idea_hi:'Merhaba! Özel sipariş istiyorum:', hi:'Merhaba! Aroma Candle mumları hakkında bir sorum var.',
+      order_hi:'Merhaba! Sipariş vermek istiyorum:', order_note:'İstekler', ask_hi:'Merhaba! Fiyatını öğrenmek istiyorum:', idea_hi:'Merhaba! Özel sipariş istiyorum:', hi:'Merhaba! Linascent mumları hakkında bir sorum var.',
       msg_hi:'Merhaba! Benim adım', msg_phone:'Numaram', pcs:'adet',
       b_hit:'Çok satan', b_ny:'Yılbaşı', b_wed:'Düğün',
     }
