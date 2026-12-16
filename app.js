@@ -5,12 +5,12 @@
   /* ---------- Тексты ---------- */
   const T = {
     ru: {
-      meta_title:'Aroma Candle — свечи ручной работы и подарки', meta_desc:'Свечи ручной работы и подарочные боксы в Баку: букеты тюльпанов, новогодние боксы, свадебные свечи-комплименты. Заказ в Instagram.',
+      meta_title:'Aroma Candle — свечи ручной работы и подарки', meta_desc:'Свечи ручной работы и подарочные боксы в Баку: фигурные свечи, новогодние боксы, свадебные свечи-комплименты. Заказ в Instagram.',
       aria_nav:'Главное меню', aria_lang:'Язык', close:'Закрыть', minus:'Меньше', plus:'Больше', occ_label:'Поводы',
       skip:'К каталогу', nav_shop:'Каталог', nav_custom:'На заказ', nav_gallery:'Наши работы', nav_faq:'Вопросы', nav_contact:'Контакты',
       hero_eyebrow:'Натуральный воск · особые ароматы · Баку',
       hero_title:'Свечи-подарки, которые хочется хранить',
-      hero_lead:'Ароматные подарки, которые сделают ваши особые дни ещё красивее. Букеты из воска, новогодние боксы и свадебные свечи-комплименты. Каждую свечу делаем вручную и упаковываем так, что её можно дарить сразу.',
+      hero_lead:'Ароматные подарки, которые сделают ваши особые дни ещё красивее. Фигурные свечи, новогодние боксы и свадебные свечи-комплименты. Каждую свечу делаем вручную и упаковываем так, что её можно дарить сразу.',
       hero_cta:'Смотреть каталог', hero_wa:'Написать в Instagram',
       f1_t:'Вручную', f1_d:'каждая свеча', f2_t:'В подарок', f2_d:'коробка и бант', f3_t:'Под вас', f3_d:'цвет и надпись',
       video_label:'Видео Aroma Candle', video_caption:'Так мы собираем ваши подарки', sound_on:'Включить звук', sound_off:'Выключить звук', pause:'Пауза', play:'Смотреть видео',
@@ -26,7 +26,7 @@
       s3_t:'Получите в упаковке', s3_d:'Подарок приезжает готовым: в коробке, с бантом и, если нужно, с открыткой.',
       faq_title:'Частые вопросы', ig_eyebrow:'Instagram', ig_title:'Заказ в Direct', ig_lead:'Новинки, готовые работы и идеи к праздникам выкладываем в Instagram. Чтобы заказать, просто напишите нам в Direct.', ig_dm:'Написать в Direct', ig_follow:'Подписаться', quiz_eyebrow:'Вопросы', quiz_title:'Чем вам помочь?', quiz_lead:'Ответьте на 4 коротких вопроса, просто нажимая на варианты. Мы соберём ваш запрос, а вы отправите его нам в Instagram.', quiz_step:'Вопрос', quiz_of:'из', quiz_back:'Назад', quiz_done:'Готово! Ваш запрос', quiz_edit:'изменить', quiz_extra:'Добавить пожелание (цвет, надпись, аромат)…', quiz_send:'Отправить в Instagram', quiz_restart:'Начать заново', quiz_date:'Или выберите точную дату', quiz_hi:'Здравствуйте! Мой запрос:', quiz_wish:'Пожелания',
       q1:'Сколько стоит свеча?', a1:'Цена зависит от размера, количества и упаковки. Добавьте товары в заказ или напишите нам, и мы сразу назовём цену.',
-      q2:'Можно выбрать свой цвет?', a2:'Да. Тюльпаны, органзу, ленты и коробку подбираем под ваш повод и любимые цвета.',
+      q2:'Можно выбрать свой цвет?', a2:'Да. Цвет свечей, ленты и коробку подбираем под ваш повод и любимые цвета.',
       q3:'Делаете свечи для свадьбы большим количеством?', a3:'Да, делаем свечи-комплименты партиями, с бирками с именами и датой. Напишите заранее: количество и сроки обсудим.',
       q4:'Как доставляете?', a4:'Доставляем по Баку. Способ, стоимость и время согласуем при заказе в Instagram.',
       q5:'Как безопасно жечь свечу?', a5:'Ставьте свечу на ровную негорючую подставку, не оставляйте без присмотра и держите подальше от штор, детей и животных. Декоративные свечи-цветы многие оставляют как украшение.',
@@ -41,12 +41,12 @@
       b_hit:'Хит', b_ny:'Новый год', b_wed:'Свадьба',
     },
     az: {
-      meta_title:'Aroma Candle — əl işi şamlar və hədiyyələr', meta_desc:'Bakıda əl işi şamlar və hədiyyə qutuları: lalə buketləri, Yeni il qutuları, toy üçün hədiyyə şamları. Instagram ilə sifariş.',
+      meta_title:'Aroma Candle — əl işi şamlar və hədiyyələr', meta_desc:'Bakıda əl işi şamlar və hədiyyə qutuları: fiqurlu şamlar, Yeni il qutuları, toy üçün hədiyyə şamları. Instagram ilə sifariş.',
       aria_nav:'Əsas menyu', aria_lang:'Dil', close:'Bağla', minus:'Azalt', plus:'Artır', occ_label:'Münasibətlər',
       skip:'Kataloqa keç', nav_shop:'Kataloq', nav_custom:'Sifarişlə', nav_gallery:'İşlərimiz', nav_faq:'Suallar', nav_contact:'Əlaqə',
       hero_eyebrow:'Təbii mum · Xüsusi ətirlər · Bakı',
       hero_title:'Saxlamaq istəyəcəyiniz hədiyyə şamlar',
-      hero_lead:'Özəl günlərinizi daha da gözəlləşdirəcək ətirli hədiyyələr. Mumdan buketlər, Yeni il qutuları və toy üçün hədiyyə şamları. Hər şamı əl ilə hazırlayır və elə qablaşdırırıq ki, dərhal hədiyyə etmək olar.',
+      hero_lead:'Özəl günlərinizi daha da gözəlləşdirəcək ətirli hədiyyələr. Fiqurlu şamlar, Yeni il qutuları və toy üçün hədiyyə şamları. Hər şamı əl ilə hazırlayır və elə qablaşdırırıq ki, dərhal hədiyyə etmək olar.',
       hero_cta:'Kataloqa baxın', hero_wa:'Instagram-da yazın',
       f1_t:'Əl işi', f1_d:'hər bir şam', f2_t:'Hədiyyəlik', f2_d:'qutu və bant', f3_t:'Sizə görə', f3_d:'rəng və yazı',
       video_label:'Aroma Candle videosu', video_caption:'Hədiyyələrinizi belə hazırlayırıq', sound_on:'Səsi aç', sound_off:'Səsi bağla', pause:'Pauza', play:'Videoya baxın',
@@ -62,7 +62,7 @@
       s3_t:'Qablaşdırılmış alın', s3_d:'Hədiyyə hazır gəlir: qutuda, bantla və lazım olsa, açıqca ilə.',
       faq_title:'Tez-tez verilən suallar', ig_eyebrow:'Instagram', ig_title:'Sifariş üçün DM', ig_lead:'Yeniliklər, hazır işlər və bayram ideyaları Instagram-dadır. Sifariş üçün sadəcə Direct-ə yazın.', ig_dm:'Direct-ə yazın', ig_follow:'İzləyin', quiz_eyebrow:'Suallar', quiz_title:'Sizə necə kömək edək?', quiz_lead:'4 qısa suala variantları seçməklə cavab verin. Sorğunuzu hazırlayaq, siz isə onu bizə Instagram-da göndərin.', quiz_step:'Sual', quiz_of:'/', quiz_back:'Geri', quiz_done:'Hazırdır! Sorğunuz', quiz_edit:'dəyiş', quiz_extra:'İstək əlavə edin (rəng, yazı, ətir)…', quiz_send:'Instagram-a göndərin', quiz_restart:'Yenidən başla', quiz_date:'Və ya dəqiq tarixi seçin', quiz_hi:'Salam! Sorğum:', quiz_wish:'İstəklər',
       q1:'Şam neçəyədir?', a1:'Qiymət ölçüdən, saydan və qablaşdırmadan asılıdır. Məhsulları sifarişə əlavə edin və ya bizə yazın, qiyməti dərhal deyək.',
-      q2:'Öz rəngimi seçə bilərəm?', a2:'Bəli. Lalələri, orqanzanı, lentləri və qutunu münasibətinizə və sevdiyiniz rənglərə uyğun seçirik.',
+      q2:'Öz rəngimi seçə bilərəm?', a2:'Bəli. Şamların rəngini, lentləri və qutunu münasibətinizə və sevdiyiniz rənglərə uyğun seçirik.',
       q3:'Toy üçün çoxlu şam hazırlayırsınız?', a3:'Bəli, adlar və tarix yazılmış etiketlərlə hədiyyə şamlarını partiya ilə hazırlayırıq. Əvvəlcədən yazın: say və müddəti razılaşdıraq.',
       q4:'Necə çatdırırsınız?', a4:'Bakı üzrə çatdırırıq. Üsulu, qiyməti və vaxtı Instagram-da sifariş zamanı razılaşdırırıq.',
       q5:'Şamı necə təhlükəsiz yandırmaq olar?', a5:'Şamı düz, yanmayan altlığa qoyun, nəzarətsiz qoymayın, pərdələrdən, uşaqlardan və heyvanlardan uzaq saxlayın. Çoxları dekorativ çiçək şamları bəzək kimi saxlayır.',
@@ -77,12 +77,12 @@
       b_hit:'Hit', b_ny:'Yeni il', b_wed:'Toy',
     },
     en: {
-      meta_title:'Aroma Candle — handmade candles and gifts', meta_desc:'Handmade candles and gift boxes in Baku: tulip bouquets, New Year boxes, wedding favour candles. Order on Instagram.',
+      meta_title:'Aroma Candle — handmade candles and gifts', meta_desc:'Handmade candles and gift boxes in Baku: sculpted candles, New Year boxes, wedding favour candles. Order on Instagram.',
       aria_nav:'Main menu', aria_lang:'Language', close:'Close', minus:'Fewer', plus:'More', occ_label:'Occasions',
       skip:'Skip to shop', nav_shop:'Shop', nav_custom:'Custom', nav_gallery:'Our work', nav_faq:'FAQ', nav_contact:'Contact',
       hero_eyebrow:'Natural wax · signature scents · Baku',
       hero_title:'Candle gifts worth keeping',
-      hero_lead:'Scented gifts that make your special days even more beautiful. Wax bouquets, New Year gift boxes and wedding favour candles. Every candle is made by hand and wrapped so it’s ready to give.',
+      hero_lead:'Scented gifts that make your special days even more beautiful. Sculpted candles, New Year gift boxes and wedding favour candles. Every candle is made by hand and wrapped so it’s ready to give.',
       hero_cta:'Browse the shop', hero_wa:'Message us on Instagram',
       f1_t:'By hand', f1_d:'every candle', f2_t:'Gift-ready', f2_d:'box and bow', f3_t:'For you', f3_d:'colour and text',
       video_label:'Aroma Candle video', video_caption:'How we put your gifts together', sound_on:'Turn sound on', sound_off:'Turn sound off', pause:'Pause', play:'Play video',
@@ -98,7 +98,7 @@
       s3_t:'Receive it wrapped', s3_d:'Your gift arrives ready: boxed, with a bow and a card if you like.',
       faq_title:'Questions', ig_eyebrow:'Instagram', ig_title:'Order via DM', ig_lead:'We post new pieces, finished work and holiday ideas on Instagram. To order, just send us a DM.', ig_dm:'Send a DM', ig_follow:'Follow', quiz_eyebrow:'Questions', quiz_title:'How can we help?', quiz_lead:'Answer 4 quick questions by tapping the options. We’ll put your request together and you send it to us on Instagram.', quiz_step:'Question', quiz_of:'of', quiz_back:'Back', quiz_done:'Done! Your request', quiz_edit:'change', quiz_extra:'Add a wish (colour, text, scent)…', quiz_send:'Send on Instagram', quiz_restart:'Start over', quiz_date:'Or pick an exact date', quiz_hi:'Hello! My request:', quiz_wish:'Wishes',
       q1:'How much does a candle cost?', a1:'It depends on the size, quantity and wrapping. Add items to your order or message us and we’ll tell you the price right away.',
-      q2:'Can I choose my own colours?', a2:'Yes. We match the tulips, organza, ribbons and box to your occasion and favourite colours.',
+      q2:'Can I choose my own colours?', a2:'Yes. We match the candle colours, ribbons and box to your occasion and favourite colours.',
       q3:'Do you make wedding candles in large quantities?', a3:'Yes, we make favour candles in batches, with name and date tags. Message us early so we can agree the quantity and timing.',
       q4:'How do you deliver?', a4:'We deliver across Baku. We agree the method, cost and time with you on Instagram.',
       q5:'How do I burn a candle safely?', a5:'Place it on a flat, heat-proof surface, never leave it unattended and keep it away from curtains, children and pets. Many people keep the flower candles as decor.',
@@ -113,12 +113,12 @@
       b_hit:'Bestseller', b_ny:'New Year', b_wed:'Wedding',
     },
     tr: {
-      meta_title:'Aroma Candle — el yapımı mumlar ve hediyeler', meta_desc:'Bakü’de el yapımı mumlar ve hediye kutuları: lale buketleri, yılbaşı kutuları, düğün hediyelik mumları. Instagram’dan sipariş.',
+      meta_title:'Aroma Candle — el yapımı mumlar ve hediyeler', meta_desc:'Bakü’de el yapımı mumlar ve hediye kutuları: figürlü mumlar, yılbaşı kutuları, düğün hediyelik mumları. Instagram’dan sipariş.',
       aria_nav:'Ana menü', aria_lang:'Dil', close:'Kapat', minus:'Azalt', plus:'Artır', occ_label:'Özel günler',
       skip:'Kataloğa geç', nav_shop:'Katalog', nav_custom:'Özel sipariş', nav_gallery:'Çalışmalarımız', nav_faq:'Sorular', nav_contact:'İletişim',
       hero_eyebrow:'Doğal mum · özel kokular · Bakü',
       hero_title:'Saklamak isteyeceğiniz hediye mumlar',
-      hero_lead:'Özel günlerinizi daha da güzelleştirecek kokulu hediyeler. Mumdan buketler, yılbaşı kutuları ve düğün hediyelik mumları. Her mumu elle yapıyor ve hemen hediye edilebilecek şekilde paketliyoruz.',
+      hero_lead:'Özel günlerinizi daha da güzelleştirecek kokulu hediyeler. Figürlü mumlar, yılbaşı kutuları ve düğün hediyelik mumları. Her mumu elle yapıyor ve hemen hediye edilebilecek şekilde paketliyoruz.',
       hero_cta:'Kataloğa göz atın', hero_wa:'Instagram’dan yazın',
       f1_t:'El yapımı', f1_d:'her bir mum', f2_t:'Hediyelik', f2_d:'kutu ve fiyonk', f3_t:'Size özel', f3_d:'renk ve yazı',
       video_label:'Aroma Candle videosu', video_caption:'Hediyelerinizi böyle hazırlıyoruz', sound_on:'Sesi aç', sound_off:'Sesi kapat', pause:'Duraklat', play:'Videoyu izleyin',
@@ -134,7 +134,7 @@
       s3_t:'Paketli teslim alın', s3_d:'Hediyeniz hazır gelir: kutuda, fiyonklu ve isterseniz kartlı.',
       faq_title:'Sık sorulan sorular', ig_eyebrow:'Instagram', ig_title:'Sipariş için DM', ig_lead:'Yenilikleri, hazır işleri ve bayram fikirlerini Instagram’da paylaşıyoruz. Sipariş için bize Direct’ten yazmanız yeterli.', ig_dm:'Direct’ten yazın', ig_follow:'Takip edin', quiz_eyebrow:'Sorular', quiz_title:'Size nasıl yardımcı olalım?', quiz_lead:'Seçeneklere dokunarak 4 kısa soruyu yanıtlayın. Talebinizi hazırlayalım, siz de bize Instagram’dan gönderin.', quiz_step:'Soru', quiz_of:'/', quiz_back:'Geri', quiz_done:'Hazır! Talebiniz', quiz_edit:'değiştir', quiz_extra:'Bir istek ekleyin (renk, yazı, koku)…', quiz_send:'Instagram’dan gönderin', quiz_restart:'Baştan başla', quiz_date:'Ya da tam tarihi seçin', quiz_hi:'Merhaba! Talebim:', quiz_wish:'İstekler',
       q1:'Bir mum ne kadar?', a1:'Fiyat boyuta, adede ve pakete göre değişir. Ürünleri siparişe ekleyin veya bize yazın, fiyatı hemen söyleyelim.',
-      q2:'Kendi rengimi seçebilir miyim?', a2:'Evet. Laleleri, organzayı, kurdeleleri ve kutuyu özel gününüze ve sevdiğiniz renklere göre seçiyoruz.',
+      q2:'Kendi rengimi seçebilir miyim?', a2:'Evet. Mum renklerini, kurdeleleri ve kutuyu özel gününüze ve sevdiğiniz renklere göre seçiyoruz.',
       q3:'Düğün için çok sayıda mum yapıyor musunuz?', a3:'Evet, isim ve tarih etiketli hediyelik mumları toplu hazırlıyoruz. Erken yazın, adet ve süreyi birlikte belirleyelim.',
       q4:'Nasıl teslim ediyorsunuz?', a4:'Bakü içinde teslim ediyoruz. Yöntemi, ücreti ve saati Instagram’da sipariş sırasında belirliyoruz.',
       q5:'Mum güvenle nasıl yakılır?', a5:'Mumu düz ve yanmaz bir zemine koyun, gözetimsiz bırakmayın, perdelerden, çocuklardan ve evcil hayvanlardan uzak tutun. Çiçek mumları birçok kişi süs olarak saklıyor.',
@@ -152,13 +152,6 @@
 
   /* ---------- Товары (фото — кадры из видео мастерской) ---------- */
   const P = [
-    { id:'tulips', badge:'b_hit', imgs:['tulip-box','tulip-close','tulip-box2','swirl'],
-      name:{ru:'Тюльпаны в органзе',az:'Orqanzada lalələr',en:'Tulips in organza',tr:'Organzada laleler'},
-      desc:{ru:'Букет белых тюльпанов из воска в синей органзе, в подарочной коробке с бантом. Цвет органзы и тюльпанов подберём под ваш повод.',
-            az:'Göy orqanzada ağ mum lalə buketi, bantlı hədiyyə qutusunda. Orqanza və lalələrin rəngini münasibətinizə uyğun seçərik.',
-            en:'A bouquet of white wax tulips wrapped in blue organza, in a gift box with a bow. We’ll match the organza and tulip colours to your occasion.',
-            tr:'Mavi organzaya sarılı beyaz mum lale buketi, fiyonklu hediye kutusunda. Organza ve lale rengini özel gününüze göre seçeriz.'},
-      inc:{ru:['свеча-букет тюльпанов','органза','подарочная коробка с бантом'],az:['lalə buketi şam','orqanza','bantlı hədiyyə qutusu'],en:['tulip bouquet candle','organza wrap','gift box with a bow'],tr:['lale buketi mum','organza','fiyonklu hediye kutusu']} },
     { id:'newyear', badge:'b_ny', imgs:['xmas-open','xmas-closed','xmas-pack','xmas-table'],
       name:{ru:'Новогодний бокс',az:'Yeni il qutusu',en:'New Year gift box',tr:'Yılbaşı kutusu'},
       desc:{ru:'Красная коробка с окошком и атласным бантом: свечи-баблы с красной лентой и декоративный фонарик. Готовый подарок, который не нужно упаковывать.',
@@ -198,7 +191,7 @@
   const GAL = [
     { n:'work-mother', c:'big' }, { n:'work-butterflies' }, { n:'work-burgundy' }, { n:'work-bouquet' }, { n:'work-xmas-houses' },
     { n:'work-jar', c:'wide' }, { n:'work-tulip-pillars' }, { n:'work-trees' },
-    { n:'swirl' }, { n:'favor-rows' }, { n:'xmas-table' }, { n:'tulip-close' },
+    { n:'favor-rows' }, { n:'xmas-table' }, { n:'xmas-open' }, { n:'favor-hand' },
   ];
 
   /* ---------- Состояние ---------- */
