@@ -375,6 +375,23 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
 @media (max-width:960px){.faq__grid{grid-template-columns:1fr;gap:36px}}
 @media (max-width:760px){.faq{padding:76px 0}.qz__card{padding:22px 18px}.qz__opts{grid-template-columns:repeat(2,1fr)}.qz__opt{min-height:96px}.qz__sum li{grid-template-columns:1fr auto}.qz__sum strong{grid-column:1;text-align:left}}
 
+/* Полоса Instagram */
+.igband{padding:84px 0;background:radial-gradient(600px 300px at 12% 20%,rgba(255,236,200,.18),transparent 70%),linear-gradient(135deg,#7a6826,#5a4a14 60%,#443810);color:#fcf8f2}
+.igband__row{display:grid;grid-template-columns:auto 1fr auto;gap:44px;align-items:center}
+.igband__mark{width:120px;height:120px;border-radius:34px;display:grid;place-items:center;border:1px solid rgba(252,248,242,.35);background:rgba(252,248,242,.07)}
+.igband__mark svg{width:62px;height:62px;color:#f3e3c0}
+.igband .eyebrow{color:#e9d6a8}
+.igband h2{color:#fcf8f2;margin-bottom:.15em}
+.igband__handle{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:#f0dfb8;margin-bottom:10px}
+.igband p:not(.eyebrow):not(.igband__handle){color:rgba(252,248,242,.82)}
+.igband__cta{display:flex;flex-direction:column;gap:12px}
+.btn--light{background:#fcf8f2;color:#4a3d10;font-weight:600}
+.btn--light:hover{background:#fff}
+.btn--line{border:1px solid rgba(252,248,242,.5);color:#fcf8f2}
+.btn--line:hover{border-color:#fcf8f2;background:rgba(252,248,242,.08)}
+@media (max-width:960px){.igband__row{grid-template-columns:1fr;gap:24px;text-align:left}.igband__mark{width:84px;height:84px;border-radius:24px}.igband__mark svg{width:44px;height:44px}.igband__cta{flex-direction:row;flex-wrap:wrap}}
+@media (max-width:760px){.igband{padding:64px 0}}
+
 /* Живое пламя в логотипе */
 .fl{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 3.4s ease-in-out infinite}
 .fl-core{transform-box:fill-box;transform-origin:50% 100%;animation:flicker-core 1.9s ease-in-out infinite}
