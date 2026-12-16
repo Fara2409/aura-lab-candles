@@ -19,7 +19,7 @@
       custom_eyebrow:'На заказ', custom_title:'Сделаем свечу по вашей идее', custom_lead:'Выберите, что вам нравится, и напишите нам. Подберём цвет, аромат, упаковку и надпись под ваш повод.', custom_cta:'Обсудить идею в Instagram',
       custom_note:'Фото — примеры с Pexels, чтобы показать идею. Сделаем похожее в ваших цветах, а фото наших работ пришлём в Instagram.', example:'пример', photo_credit:'Фото', custom_card_t:'Ваша идея', custom_card_d:'Тюльпаны, пионы, розы, свечи-баблы и не только. Сделаем в ваших цветах.', custom_card_btn:'Выбрать идею',
       ask:'Спросить', want:'Хочу',
-      gal_eyebrow:'Мастерская', gal_title:'Наши работы', gal_lead:'Кадры из нашей мастерской: так выглядят подарки, которые получают наши клиенты.', photo:'Фото',
+      gal_eyebrow:'Из нашего Instagram', gal_title:'Наши работы', gal_lead:'Свечи ручной работы Aroma Candle: бабочки, бордовая коллекция, новогодние домики и подарочные наборы. Больше — в @aroma_candle.az.', photo:'Фото',
       how_eyebrow:'Просто и быстро', how_title:'Как заказать', how_lead:'Без регистрации и онлайн-оплаты. Всё обсуждаем лично в Instagram.',
       s1_t:'Выберите подарок', s1_d:'Добавьте товары в заказ или выберите идею в разделе «На заказ».',
       s2_t:'Напишите нам', s2_d:'Кнопка скопирует список и откроет Direct в Instagram: просто вставьте текст и отправьте. Мы ответим с ценой, вариантами цветов и сроком.', copied:'Текст скопирован. Вставьте его в Direct',
@@ -55,7 +55,7 @@
       custom_eyebrow:'Sifarişlə', custom_title:'İdeyanıza görə şam hazırlayaq', custom_lead:'Xoşunuza gələni seçin və bizə yazın. Rəngi, ətri, qablaşdırmanı və yazını münasibətinizə uyğun seçərik.', custom_cta:'İdeyanı Instagram-da müzakirə edin',
       custom_note:'Fotolar ideyanı göstərmək üçün Pexels-dən nümunələrdir. Oxşarını sizin rənglərdə hazırlayarıq, işlərimizin fotolarını Instagram-da göndərərik.', example:'nümunə', photo_credit:'Foto', custom_card_t:'Sizin ideyanız', custom_card_d:'Lalələr, pionlar, qızılgüllər, bubble şamlar və daha çoxu. Sizin rənglərdə hazırlayarıq.', custom_card_btn:'İdeya seçin',
       ask:'Soruşun', want:'İstəyirəm',
-      gal_eyebrow:'Emalatxana', gal_title:'İşlərimiz', gal_lead:'Emalatxanamızdan kadrlar: müştərilərimizin aldığı hədiyyələr belə görünür.', photo:'Şəkil',
+      gal_eyebrow:'Instagram-ımızdan', gal_title:'İşlərimiz', gal_lead:'Aroma Candle əl işi şamları: kəpənəklər, bordo kolleksiya, Yeni il evcikləri və hədiyyə dəstləri. Daha çoxu — @aroma_candle.az-da.', photo:'Şəkil',
       how_eyebrow:'Sadə və tez', how_title:'Necə sifariş etməli', how_lead:'Qeydiyyat və onlayn ödəniş yoxdur. Hər şeyi Instagram-da şəxsən danışırıq.',
       s1_t:'Hədiyyə seçin', s1_d:'Məhsulları sifarişə əlavə edin və ya «Sifarişlə» bölməsində ideya seçin.',
       s2_t:'Bizə yazın', s2_d:'Düymə siyahını kopyalayıb Instagram Direct-i açacaq: mətni yapışdırıb göndərin. Qiymət, rəng variantları və müddətlə cavab verəcəyik.', copied:'Mətn kopyalandı. Direct-ə yapışdırın',
@@ -91,7 +91,7 @@
       custom_eyebrow:'Custom', custom_title:'A candle made to your idea', custom_lead:'Pick what you like and message us. We’ll match the colour, scent, wrapping and text to your occasion.', custom_cta:'Discuss your idea on Instagram',
       custom_note:'Photos are examples from Pexels to show the idea. We’ll make something similar in your colours and send photos of our own work on Instagram.', example:'example', photo_credit:'Photos', custom_card_t:'Your idea', custom_card_d:'Tulips, peonies, roses, bubble candles and more. Made in your colours.', custom_card_btn:'Pick an idea',
       ask:'Ask', want:'I want',
-      gal_eyebrow:'Workshop', gal_title:'Our work', gal_lead:'Shots from our workshop: this is what our customers’ gifts look like.', photo:'Photo',
+      gal_eyebrow:'From our Instagram', gal_title:'Our work', gal_lead:'Handmade Aroma Candle pieces: butterflies, the burgundy collection, New Year houses and gift sets. More at @aroma_candle.az.', photo:'Photo',
       how_eyebrow:'Quick and easy', how_title:'How to order', how_lead:'No sign-up, no online payment. We sort everything out with you on Instagram.',
       s1_t:'Pick a gift', s1_d:'Add items to your order or choose an idea in the Custom section.',
       s2_t:'Message us', s2_d:'The button copies your list and opens Instagram Direct: just paste and send. We reply with the price, colour options and timing.', copied:'Text copied. Paste it into Direct',
@@ -127,7 +127,7 @@
       custom_eyebrow:'Özel sipariş', custom_title:'Fikrinize göre mum yapalım', custom_lead:'Beğendiğinizi seçin ve bize yazın. Rengi, kokuyu, paketi ve yazıyı özel gününüze göre seçeriz.', custom_cta:'Fikrinizi Instagram’da konuşalım',
       custom_note:'Fotoğraflar fikri göstermek için Pexels’ten örneklerdir. Benzerini sizin renklerinizde yaparız, kendi çalışmalarımızın fotoğraflarını Instagram’dan göndeririz.', example:'örnek', photo_credit:'Fotoğraflar', custom_card_t:'Sizin fikriniz', custom_card_d:'Laleler, şakayıklar, güller, bubble mumlar ve daha fazlası. Sizin renklerinizde yaparız.', custom_card_btn:'Fikir seçin',
       ask:'Sorun', want:'İstiyorum',
-      gal_eyebrow:'Atölye', gal_title:'Çalışmalarımız', gal_lead:'Atölyemizden kareler: müşterilerimizin aldığı hediyeler böyle görünüyor.', photo:'Fotoğraf',
+      gal_eyebrow:'Instagram’ımızdan', gal_title:'Çalışmalarımız', gal_lead:'El yapımı Aroma Candle mumları: kelebekler, bordo koleksiyon, yılbaşı evleri ve hediye setleri. Daha fazlası @aroma_candle.az’da.', photo:'Fotoğraf',
       how_eyebrow:'Kolay ve hızlı', how_title:'Nasıl sipariş verilir', how_lead:'Üyelik ve online ödeme yok. Her şeyi Instagram’da birlikte konuşuyoruz.',
       s1_t:'Hediyenizi seçin', s1_d:'Ürünleri siparişe ekleyin veya «Özel sipariş» bölümünden bir fikir seçin.',
       s2_t:'Bize yazın', s2_d:'Buton listeyi kopyalar ve Instagram Direct’i açar: metni yapıştırıp gönderin. Fiyat, renk seçenekleri ve süreyle yanıt veririz.', copied:'Metin kopyalandı. Direct’e yapıştırın',
@@ -194,7 +194,12 @@
     { id:'decor', px:11637590, by:'Tetiana Dubik', ru:'Свеча с цветочным декором', az:'Çiçək dekorlu şam', en:'Candle with floral decor', tr:'Çiçek süslemeli mum' },
     { id:'garden', px:34416863, by:'Rumeysa Sürücüoğlu', ru:'Сад из свечей в кашпо', az:'Dibçəkdə şam bağı', en:'Candle garden in a pot', tr:'Saksıda mum bahçesi' },
   ];
-  const GAL = ['swirl','xmas-pack','tulip-box2','favor-rows','xmas-table','tulip-close'];
+  // Наши работы: фото из Instagram aroma_candle.az (присланы Фархадом) + кадры из видео
+  const GAL = [
+    { n:'work-mother', c:'big' }, { n:'work-butterflies' }, { n:'work-burgundy' }, { n:'work-bouquet' }, { n:'work-xmas-houses' },
+    { n:'work-jar', c:'wide' }, { n:'work-tulip-pillars' }, { n:'work-trees' },
+    { n:'swirl' }, { n:'favor-rows' }, { n:'xmas-table' }, { n:'tulip-close' },
+  ];
 
   /* ---------- Состояние ---------- */
   let lang = localStorage.getItem('ac_lang') || localStorage.getItem('aura_lang') || 'ru';
@@ -404,7 +409,7 @@
   /* ---------- Галерея ---------- */
   function renderGallery(){
     $('#gal').innerHTML = GAL.map((g,i) => `
-      <button class="gal__item" data-photo="${g}" aria-label="${t('photo')} ${i+1}">${img(g, `${t('gal_title')} ${i+1}`)}</button>`).join('');
+      <button class="gal__item ${g.c ? 'gal__item--'+g.c : ''}" data-photo="${g.n}" aria-label="${t('photo')} ${i+1}">${img(g.n, `${t('gal_title')} ${i+1}`)}</button>`).join('');
   }
   $('#gal').addEventListener('click', e => {
     const b = e.target.closest('[data-photo]'); if (!b) return;
