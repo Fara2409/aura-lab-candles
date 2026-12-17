@@ -189,7 +189,8 @@
   ];
   // Наши работы: фото из Instagram aroma_candle.az (присланы Фархадом) + кадры из видео
   const GAL = [
-    { n:'work-mother', c:'big' }, { n:'work-butterflies' }, { n:'work-burgundy' }, { n:'work-bouquet' }, { n:'work-xmas-houses' },
+    { n:'work-xmas-tree-bell', c:'big' }, { n:'work-rose' }, { n:'work-flower-bouquet' }, { n:'work-bubbles' }, { n:'work-bear-bunny' },
+    { n:'work-mother', c:'big gal__item--right' }, { n:'work-butterflies' }, { n:'work-burgundy' }, { n:'work-bouquet' }, { n:'work-xmas-houses' },
     { n:'work-jar', c:'wide' }, { n:'work-tulip-pillars' }, { n:'work-trees' },
     { n:'favor-rows' }, { n:'xmas-table' }, { n:'xmas-open' }, { n:'favor-hand' },
   ];
