@@ -1,0 +1,62 @@
+# Каждые 6 часов забирает последние посты Instagram (через Behold.so)
+# и сохраняет их в data/instagram.json + img/ig/. Сайт показывает их в блоке Instagram.
+name: Instagram feed
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: instagram-feed
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      BEHOLD_FEED_URL: ${{ vars.BEHOLD_FEED_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check feed URL
+        id: cfg
+        run: |
+          if [ -z "$BEHOLD_FEED_URL" ]; then
+            echo "::warning::BEHOLD_FEED_URL is not set (Settings → Secrets and variables → Actions → Variables). Skipping."
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.cfg.outputs.skip != '1'
+        with:
+          node-version: 20
+
+      - name: Download posts
+        if: steps.cfg.outputs.skip != '1'
+        run: node tools/instagram-sync.mjs
+
+      - name: Commit if changed
+        if: steps.cfg.outputs.skip != '1'
+        id: commit
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new posts."
+            exit 0
+          fi
+          git config user.name "aroma-candle-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Instagram: update latest posts"
+          git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will rebuild on its own."
