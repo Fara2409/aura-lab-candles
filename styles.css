@@ -397,6 +397,36 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
 @media (max-width:960px){.igband__row{grid-template-columns:1fr;gap:24px;text-align:left}.igband__mark{width:84px;height:84px;border-radius:24px}.igband__mark svg{width:44px;height:44px}.igband__cta{flex-direction:row;flex-wrap:wrap}}
 @media (max-width:760px){.igband{padding:64px 0}}
 
+/* Instagram: последние посты */
+.igfeed{margin-top:56px}
+.igfeed__head{display:flex;align-items:center;gap:12px;margin-bottom:20px;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:#e9d6a8}
+.igfeed__head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(252,248,242,.35),transparent)}
+.igfeed__live{width:8px;height:8px;border-radius:50%;background:#f3e3c0;box-shadow:0 0 0 0 rgba(243,227,192,.6);animation:igLive 2.4s ease-out infinite}
+@keyframes igLive{0%{box-shadow:0 0 0 0 rgba(243,227,192,.55)}70%,100%{box-shadow:0 0 0 10px rgba(243,227,192,0)}}
+.igfeed__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.igpost{position:relative;display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:rgba(252,248,242,.08);box-shadow:0 0 0 1px rgba(252,248,242,.22),0 18px 34px -20px rgba(0,0,0,.55);text-decoration:none;isolation:isolate;
+  opacity:0;transform:translateY(18px);transition:opacity .7s ease calc(var(--i)*90ms),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i)*90ms),box-shadow .35s}
+.igfeed--in .igpost{opacity:1;transform:none}
+.igpost img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .5s}
+.igpost__type{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(51,41,26,.38);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fcf8f2;z-index:2}
+.igpost__type svg{width:17px;height:17px}
+.igpost__over{position:absolute;inset:auto 0 0 0;padding:44px 14px 13px;display:flex;flex-direction:column;gap:4px;color:#fcf8f2;background:linear-gradient(180deg,transparent,rgba(40,32,12,.82));opacity:0;transform:translateY(10px);transition:opacity .4s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.igpost__cap{font-size:.85rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.igpost__date{font-family:var(--serif);font-style:italic;font-size:1rem;color:#f0dfb8}
+.igpost:hover,.igpost:focus-visible{box-shadow:0 0 0 1px rgba(252,248,242,.6),0 24px 40px -18px rgba(0,0,0,.6)}
+.igpost:hover img,.igpost:focus-visible img{transform:scale(1.06)}
+.igpost:hover .igpost__over,.igpost:focus-visible .igpost__over{opacity:1;transform:none}
+@media (max-width:1100px){.igfeed__grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){
+  .igfeed{margin-top:40px}
+  .igfeed__grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:28px;margin:0 -28px;padding:4px 28px 8px;scrollbar-width:none}
+  .igfeed__grid::-webkit-scrollbar{display:none}
+  .igpost{flex:0 0 62%;scroll-snap-align:start}
+  .igpost__over{opacity:1;transform:none}
+}
+@media (max-width:560px){.igfeed__grid{margin:0 -18px;padding:4px 18px 8px;scroll-padding-inline:18px}.igpost{flex-basis:72%}}
+@media (prefers-reduced-motion:reduce){.igpost{opacity:1;transform:none;transition:none}.igpost img{transition:none}.igfeed__live{animation:none}}
+
 /* Живое пламя в логотипе */
 .fl{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 3.4s ease-in-out infinite}
 .fl-core{transform-box:fill-box;transform-origin:50% 100%;animation:flicker-core 1.9s ease-in-out infinite}

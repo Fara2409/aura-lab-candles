@@ -24,7 +24,7 @@
       s1_t:'Выберите подарок', s1_d:'Добавьте товары в заказ или выберите идею в разделе «На заказ».',
       s2_t:'Напишите нам', s2_d:'Кнопка скопирует список и откроет Direct в Instagram: просто вставьте текст и отправьте. Мы ответим с ценой, вариантами цветов и сроком.', copied:'Текст скопирован. Вставьте его в Direct',
       s3_t:'Получите в упаковке', s3_d:'Подарок приезжает готовым: в коробке, с бантом и, если нужно, с открыткой.',
-      faq_title:'Частые вопросы', ig_eyebrow:'Instagram', ig_title:'Заказ в Direct', ig_lead:'Новинки, готовые работы и идеи к праздникам выкладываем в Instagram. Чтобы заказать, просто напишите нам в Direct.', ig_dm:'Написать в Direct', ig_follow:'Подписаться', quiz_eyebrow:'Вопросы', quiz_title:'Чем вам помочь?', quiz_lead:'Ответьте на 4 коротких вопроса, просто нажимая на варианты. Мы соберём ваш запрос, а вы отправите его нам в Instagram.', quiz_step:'Вопрос', quiz_of:'из', quiz_back:'Назад', quiz_done:'Готово! Ваш запрос', quiz_edit:'изменить', quiz_extra:'Добавить пожелание (цвет, надпись, аромат)…', quiz_send:'Отправить в Instagram', quiz_restart:'Начать заново', quiz_date:'Или выберите точную дату', quiz_hi:'Здравствуйте! Мой запрос:', quiz_wish:'Пожелания',
+      faq_title:'Частые вопросы', ig_eyebrow:'Instagram', ig_title:'Заказ в Direct', ig_lead:'Новинки, готовые работы и идеи к праздникам выкладываем в Instagram. Чтобы заказать, просто напишите нам в Direct.', ig_dm:'Написать в Direct', ig_follow:'Подписаться', ig_latest:'Последние публикации', ig_open:'Открыть пост в Instagram', ig_more:'Все публикации', quiz_eyebrow:'Вопросы', quiz_title:'Чем вам помочь?', quiz_lead:'Ответьте на 4 коротких вопроса, просто нажимая на варианты. Мы соберём ваш запрос, а вы отправите его нам в Instagram.', quiz_step:'Вопрос', quiz_of:'из', quiz_back:'Назад', quiz_done:'Готово! Ваш запрос', quiz_edit:'изменить', quiz_extra:'Добавить пожелание (цвет, надпись, аромат)…', quiz_send:'Отправить в Instagram', quiz_restart:'Начать заново', quiz_date:'Или выберите точную дату', quiz_hi:'Здравствуйте! Мой запрос:', quiz_wish:'Пожелания',
       q1:'Сколько стоит свеча?', a1:'Цена зависит от размера, количества и упаковки. Добавьте товары в заказ или напишите нам, и мы сразу назовём цену.',
       q2:'Можно выбрать свой цвет?', a2:'Да. Цвет свечей, ленты и коробку подбираем под ваш повод и любимые цвета.',
       q3:'Делаете свечи для свадьбы большим количеством?', a3:'Да, делаем свечи-комплименты партиями, с бирками с именами и датой. Напишите заранее: количество и сроки обсудим.',
@@ -60,7 +60,7 @@
       s1_t:'Hədiyyə seçin', s1_d:'Məhsulları sifarişə əlavə edin və ya «Sifarişlə» bölməsində ideya seçin.',
       s2_t:'Bizə yazın', s2_d:'Düymə siyahını kopyalayıb Instagram Direct-i açacaq: mətni yapışdırıb göndərin. Qiymət, rəng variantları və müddətlə cavab verəcəyik.', copied:'Mətn kopyalandı. Direct-ə yapışdırın',
       s3_t:'Qablaşdırılmış alın', s3_d:'Hədiyyə hazır gəlir: qutuda, bantla və lazım olsa, açıqca ilə.',
-      faq_title:'Tez-tez verilən suallar', ig_eyebrow:'Instagram', ig_title:'Sifariş üçün DM', ig_lead:'Yeniliklər, hazır işlər və bayram ideyaları Instagram-dadır. Sifariş üçün sadəcə Direct-ə yazın.', ig_dm:'Direct-ə yazın', ig_follow:'İzləyin', quiz_eyebrow:'Suallar', quiz_title:'Sizə necə kömək edək?', quiz_lead:'4 qısa suala variantları seçməklə cavab verin. Sorğunuzu hazırlayaq, siz isə onu bizə Instagram-da göndərin.', quiz_step:'Sual', quiz_of:'/', quiz_back:'Geri', quiz_done:'Hazırdır! Sorğunuz', quiz_edit:'dəyiş', quiz_extra:'İstək əlavə edin (rəng, yazı, ətir)…', quiz_send:'Instagram-a göndərin', quiz_restart:'Yenidən başla', quiz_date:'Və ya dəqiq tarixi seçin', quiz_hi:'Salam! Sorğum:', quiz_wish:'İstəklər',
+      faq_title:'Tez-tez verilən suallar', ig_eyebrow:'Instagram', ig_title:'Sifariş üçün DM', ig_lead:'Yeniliklər, hazır işlər və bayram ideyaları Instagram-dadır. Sifariş üçün sadəcə Direct-ə yazın.', ig_dm:'Direct-ə yazın', ig_follow:'İzləyin', ig_latest:'Son paylaşımlar', ig_open:'Postu Instagram-da açın', ig_more:'Bütün paylaşımlar', quiz_eyebrow:'Suallar', quiz_title:'Sizə necə kömək edək?', quiz_lead:'4 qısa suala variantları seçməklə cavab verin. Sorğunuzu hazırlayaq, siz isə onu bizə Instagram-da göndərin.', quiz_step:'Sual', quiz_of:'/', quiz_back:'Geri', quiz_done:'Hazırdır! Sorğunuz', quiz_edit:'dəyiş', quiz_extra:'İstək əlavə edin (rəng, yazı, ətir)…', quiz_send:'Instagram-a göndərin', quiz_restart:'Yenidən başla', quiz_date:'Və ya dəqiq tarixi seçin', quiz_hi:'Salam! Sorğum:', quiz_wish:'İstəklər',
       q1:'Şam neçəyədir?', a1:'Qiymət ölçüdən, saydan və qablaşdırmadan asılıdır. Məhsulları sifarişə əlavə edin və ya bizə yazın, qiyməti dərhal deyək.',
       q2:'Öz rəngimi seçə bilərəm?', a2:'Bəli. Şamların rəngini, lentləri və qutunu münasibətinizə və sevdiyiniz rənglərə uyğun seçirik.',
       q3:'Toy üçün çoxlu şam hazırlayırsınız?', a3:'Bəli, adlar və tarix yazılmış etiketlərlə hədiyyə şamlarını partiya ilə hazırlayırıq. Əvvəlcədən yazın: say və müddəti razılaşdıraq.',
@@ -96,7 +96,7 @@
       s1_t:'Pick a gift', s1_d:'Add items to your order or choose an idea in the Custom section.',
       s2_t:'Message us', s2_d:'The button copies your list and opens Instagram Direct: just paste and send. We reply with the price, colour options and timing.', copied:'Text copied. Paste it into Direct',
       s3_t:'Receive it wrapped', s3_d:'Your gift arrives ready: boxed, with a bow and a card if you like.',
-      faq_title:'Questions', ig_eyebrow:'Instagram', ig_title:'Order via DM', ig_lead:'We post new pieces, finished work and holiday ideas on Instagram. To order, just send us a DM.', ig_dm:'Send a DM', ig_follow:'Follow', quiz_eyebrow:'Questions', quiz_title:'How can we help?', quiz_lead:'Answer 4 quick questions by tapping the options. We’ll put your request together and you send it to us on Instagram.', quiz_step:'Question', quiz_of:'of', quiz_back:'Back', quiz_done:'Done! Your request', quiz_edit:'change', quiz_extra:'Add a wish (colour, text, scent)…', quiz_send:'Send on Instagram', quiz_restart:'Start over', quiz_date:'Or pick an exact date', quiz_hi:'Hello! My request:', quiz_wish:'Wishes',
+      faq_title:'Questions', ig_eyebrow:'Instagram', ig_title:'Order via DM', ig_lead:'We post new pieces, finished work and holiday ideas on Instagram. To order, just send us a DM.', ig_dm:'Send a DM', ig_follow:'Follow', ig_latest:'Latest posts', ig_open:'Open post on Instagram', ig_more:'All posts', quiz_eyebrow:'Questions', quiz_title:'How can we help?', quiz_lead:'Answer 4 quick questions by tapping the options. We’ll put your request together and you send it to us on Instagram.', quiz_step:'Question', quiz_of:'of', quiz_back:'Back', quiz_done:'Done! Your request', quiz_edit:'change', quiz_extra:'Add a wish (colour, text, scent)…', quiz_send:'Send on Instagram', quiz_restart:'Start over', quiz_date:'Or pick an exact date', quiz_hi:'Hello! My request:', quiz_wish:'Wishes',
       q1:'How much does a candle cost?', a1:'It depends on the size, quantity and wrapping. Add items to your order or message us and we’ll tell you the price right away.',
       q2:'Can I choose my own colours?', a2:'Yes. We match the candle colours, ribbons and box to your occasion and favourite colours.',
       q3:'Do you make wedding candles in large quantities?', a3:'Yes, we make favour candles in batches, with name and date tags. Message us early so we can agree the quantity and timing.',
@@ -132,7 +132,7 @@
       s1_t:'Hediyenizi seçin', s1_d:'Ürünleri siparişe ekleyin veya «Özel sipariş» bölümünden bir fikir seçin.',
       s2_t:'Bize yazın', s2_d:'Buton listeyi kopyalar ve Instagram Direct’i açar: metni yapıştırıp gönderin. Fiyat, renk seçenekleri ve süreyle yanıt veririz.', copied:'Metin kopyalandı. Direct’e yapıştırın',
       s3_t:'Paketli teslim alın', s3_d:'Hediyeniz hazır gelir: kutuda, fiyonklu ve isterseniz kartlı.',
-      faq_title:'Sık sorulan sorular', ig_eyebrow:'Instagram', ig_title:'Sipariş için DM', ig_lead:'Yenilikleri, hazır işleri ve bayram fikirlerini Instagram’da paylaşıyoruz. Sipariş için bize Direct’ten yazmanız yeterli.', ig_dm:'Direct’ten yazın', ig_follow:'Takip edin', quiz_eyebrow:'Sorular', quiz_title:'Size nasıl yardımcı olalım?', quiz_lead:'Seçeneklere dokunarak 4 kısa soruyu yanıtlayın. Talebinizi hazırlayalım, siz de bize Instagram’dan gönderin.', quiz_step:'Soru', quiz_of:'/', quiz_back:'Geri', quiz_done:'Hazır! Talebiniz', quiz_edit:'değiştir', quiz_extra:'Bir istek ekleyin (renk, yazı, koku)…', quiz_send:'Instagram’dan gönderin', quiz_restart:'Baştan başla', quiz_date:'Ya da tam tarihi seçin', quiz_hi:'Merhaba! Talebim:', quiz_wish:'İstekler',
+      faq_title:'Sık sorulan sorular', ig_eyebrow:'Instagram', ig_title:'Sipariş için DM', ig_lead:'Yenilikleri, hazır işleri ve bayram fikirlerini Instagram’da paylaşıyoruz. Sipariş için bize Direct’ten yazmanız yeterli.', ig_dm:'Direct’ten yazın', ig_follow:'Takip edin', ig_latest:'Son paylaşımlar', ig_open:'Gönderiyi Instagram’da açın', ig_more:'Tüm paylaşımlar', quiz_eyebrow:'Sorular', quiz_title:'Size nasıl yardımcı olalım?', quiz_lead:'Seçeneklere dokunarak 4 kısa soruyu yanıtlayın. Talebinizi hazırlayalım, siz de bize Instagram’dan gönderin.', quiz_step:'Soru', quiz_of:'/', quiz_back:'Geri', quiz_done:'Hazır! Talebiniz', quiz_edit:'değiştir', quiz_extra:'Bir istek ekleyin (renk, yazı, koku)…', quiz_send:'Instagram’dan gönderin', quiz_restart:'Baştan başla', quiz_date:'Ya da tam tarihi seçin', quiz_hi:'Merhaba! Talebim:', quiz_wish:'İstekler',
       q1:'Bir mum ne kadar?', a1:'Fiyat boyuta, adede ve pakete göre değişir. Ürünleri siparişe ekleyin veya bize yazın, fiyatı hemen söyleyelim.',
       q2:'Kendi rengimi seçebilir miyim?', a2:'Evet. Mum renklerini, kurdeleleri ve kutuyu özel gününüze ve sevdiğiniz renklere göre seçiyoruz.',
       q3:'Düğün için çok sayıda mum yapıyor musunuz?', a3:'Evet, isim ve tarih etiketli hediyelik mumları toplu hazırlıyoruz. Erken yazın, adet ve süreyi birlikte belirleyelim.',
@@ -228,7 +228,7 @@
     document.title = t('meta_title');
     $('#metaDesc').setAttribute('content', t('meta_desc'));
     document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-    renderGrid(); renderKinds(); renderQuiz(); renderGallery(); renderCart(); updateVideoLabels();
+    renderGrid(); renderKinds(); renderQuiz(); renderGallery(); renderIg(); renderCart(); updateVideoLabels();
   }
   document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
     lang = b.dataset.lang; localStorage.setItem('ac_lang', lang); applyLang();
@@ -410,6 +410,37 @@
     $('#modalBody').innerHTML = `<div class="photo-view">${img(b.dataset.photo, t('gal_title'), '', true)}</div>`;
     modal.classList.add('modal--photo'); modal.removeAttribute('aria-labelledby'); modal.showModal();
   });
+
+  /* ---------- Instagram: последние посты ----------
+     data/instagram.json раз в несколько часов обновляет GitHub Action (.github/workflows/instagram.yml).
+     Нет файла или постов — блок просто остаётся как был. */
+  let IG = null;
+  const IG_ICON = {
+    reel:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 8.5h17M8 3.5l3 5M14 3.5l3 5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 12v5l4.4-2.5z" fill="currentColor"/></svg>',
+    carousel:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="13" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 15.5V6.6A2.6 2.6 0 0 1 6.6 4h8.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
+  };
+  IG_ICON.video = IG_ICON.reel;
+  const igDate = d => { try { return new Intl.DateTimeFormat(lang, { day:'numeric', month:'long' }).format(new Date(d)); } catch { return ''; } };
+  function renderIg(){
+    const box = $('#igFeed'); if (!box || !IG?.posts?.length) return;
+    const posts = IG.posts.slice(0, 6);
+    $('#igGrid').innerHTML = posts.map((p,i) => `
+      <a class="igpost" href="${esc(p.link)}" target="_blank" rel="noopener" style="--i:${i}" aria-label="${esc(t('ig_open'))}${p.caption ? ': ' + esc(p.caption) : ''}">
+        <img src="${esc(p.img)}" alt="${esc(p.alt || p.caption || '')}" loading="lazy" decoding="async"${p.w ? ` width="${p.w}" height="${p.h}"` : ''}>
+        ${IG_ICON[p.type] ? `<span class="igpost__type">${IG_ICON[p.type]}</span>` : ''}
+        <span class="igpost__over">
+          ${p.caption ? `<span class="igpost__cap">${esc(p.caption)}</span>` : ''}
+          <span class="igpost__date">${igDate(p.date)}</span>
+        </span>
+      </a>`).join('');
+    box.hidden = false;
+  }
+  if ($('#igFeed')) {
+    fetch('data/instagram.json?d=' + new Date().toISOString().slice(0,13), { cache:'no-cache' })
+      .then(r => r.ok ? r.json() : null)
+      .then(d => { IG = d; renderIg(); requestAnimationFrame(() => $('#igFeed')?.classList.add('igfeed--in')); })
+      .catch(() => {});
+  }
 
   /* ---------- Карточка товара ---------- */
   const modal = $('#modal');
