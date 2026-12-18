@@ -13,9 +13,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="favicon.svg?v=23" type="image/svg+xml">
+<link rel="icon" href="favicon.svg?v=24" type="image/svg+xml">
 <link rel="preload" as="image" href="img/promo-poster.webp">
-<link rel="stylesheet" href="styles.css?v=23">
+<link rel="stylesheet" href="styles.css?v=24">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -69,6 +69,7 @@
     <nav class="nav" data-i18n-aria="aria_nav" aria-label="Главное меню">
       <a href="#shop" data-i18n="nav_shop">Каталог</a>
       <a href="#custom" data-i18n="nav_custom">На заказ</a>
+      <a href="#builder" data-i18n="nav_builder">Конструктор</a>
       <a href="#gallery" data-i18n="nav_gallery">Наши работы</a>
       <a href="#faq" data-i18n="nav_faq">Вопросы</a>
       <a href="#contact" data-i18n="nav_contact">Контакты</a>
@@ -129,11 +130,11 @@
   <!-- Поводы -->
   <section class="occasions" aria-label="Поводы" data-i18n-aria="occ_label">
     <div class="wrap occasions__row">
-      <span data-i18n="occ1">Новый год</span><i aria-hidden="true">✦</i>
-      <span data-i18n="occ2">Свадьба и помолвка</span><i aria-hidden="true">✦</i>
-      <span data-i18n="occ3">День рождения</span><i aria-hidden="true">✦</i>
-      <span data-i18n="occ4">8 Марта</span><i aria-hidden="true">✦</i>
-      <span data-i18n="occ5">Подарки коллегам</span>
+      <a href="#gallery" data-occ="ny" data-i18n="occ1">Новый год</a><i aria-hidden="true">✦</i>
+      <a href="#gallery" data-occ="wed" data-i18n="occ2">Свадьба и помолвка</a><i aria-hidden="true">✦</i>
+      <a href="#gallery" data-occ="bd" data-i18n="occ3">День рождения</a><i aria-hidden="true">✦</i>
+      <a href="#gallery" data-occ="mom" data-i18n="occ4">8 Марта</a><i aria-hidden="true">✦</i>
+      <a href="#gallery" data-occ="corp" data-i18n="occ5">Подарки коллегам</a>
     </div>
   </section>
 
@@ -164,6 +165,20 @@
     </div>
   </section>
 
+  <!-- КОНСТРУКТОР СВЕЧИ -->
+  <section class="builder" id="builder">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow" data-i18n="cb_eyebrow">Конструктор свечи</p>
+          <h2 data-i18n="cb_title">Соберите свою свечу</h2>
+        </div>
+        <p data-i18n="cb_lead">Выберите форму, цвет воска, аромат и надпись.</p>
+      </div>
+      <div class="cb" id="cb"></div>
+    </div>
+  </section>
+
   <!-- ГАЛЕРЕЯ -->
   <section class="gallery" id="gallery">
     <div class="wrap">
@@ -174,6 +189,7 @@
         </div>
         <p data-i18n="gal_lead">Кадры из нашей мастерской: так выглядят подарки, которые получают наши клиенты.</p>
       </div>
+      <div class="occ" id="occ"></div>
       <div class="gal" id="gal"></div>
     </div>
   </section>
@@ -305,6 +321,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=23"></script>
+<script src="app.js?v=24"></script>
 </body>
 </html>

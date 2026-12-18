@@ -188,11 +188,111 @@
     { id:'garden', px:34416863, by:'Rumeysa Sürücüoğlu', ru:'Сад из свечей в кашпо', az:'Dibçəkdə şam bağı', en:'Candle garden in a pot', tr:'Saksıda mum bahçesi' },
   ];
   // Наши работы: фото из Instagram aroma_candle.az (присланы Фархадом) + кадры из видео
+  // o — к каким поводам подходит работа (ny Новый год, wed свадьба, bd день рождения, mom маме, love любимым, corp корпоратив)
   const GAL = [
-    { n:'work-xmas-tree-bell', c:'big' }, { n:'work-rose' }, { n:'work-flower-bouquet' }, { n:'work-bubbles' }, { n:'work-bear-bunny' },
-    { n:'work-mother', c:'big gal__item--right' }, { n:'work-butterflies' }, { n:'work-burgundy' }, { n:'work-bouquet' }, { n:'work-xmas-houses' },
-    { n:'work-jar', c:'wide' }, { n:'work-tulip-pillars' }, { n:'work-trees' },
-    { n:'favor-rows' }, { n:'xmas-table' }, { n:'xmas-open' }, { n:'favor-hand' },
+    { n:'work-xmas-tree-bell', c:'big', o:'ny corp' }, { n:'work-rose', o:'mom love wed bd' }, { n:'work-flower-bouquet', o:'bd wed mom' }, { n:'work-bubbles', o:'ny bd corp' }, { n:'work-bear-bunny', o:'ny bd love' },
+    { n:'work-mother', c:'big gal__item--right', o:'mom' }, { n:'work-butterflies', o:'bd mom' }, { n:'work-burgundy', o:'love bd' }, { n:'work-bouquet', o:'wed mom love' }, { n:'work-xmas-houses', o:'ny corp' },
+    { n:'work-jar', c:'wide', o:'corp bd' }, { n:'work-tulip-pillars', o:'mom bd corp' }, { n:'work-trees', o:'ny corp' },
+    { n:'favor-rows', o:'wed' }, { n:'xmas-table', o:'ny corp' }, { n:'xmas-open', o:'ny corp' }, { n:'favor-hand', o:'wed' },
+  ];
+
+  /* ---------- Подбор по поводу + конструктор: тексты ---------- */
+  const TX = {
+    ru: { nav_builder:'Конструктор',
+      cb_eyebrow:'Конструктор свечи', cb_title:'Соберите свою свечу', cb_lead:'Выберите форму, цвет воска, аромат и надпись. Свеча на картинке меняется сразу, а готовый заказ можно одним нажатием отправить нам в Instagram.',
+      cb_shape:'Форма', cb_color:'Цвет воска', cb_scent:'Аромат', cb_text:'Надпись', cb_text_ph:'Например: Любимой маме', cb_text_hint:'До 24 символов. Напишем на бирке или этикетке.', cb_pack:'Упаковка', cb_qty:'Количество',
+      cb_send:'Отправить заказ в Instagram', cb_reset:'Начать заново', cb_hi:'Здравствуйте! Хочу заказать свечу из конструктора:', cb_preview:'Так будет выглядеть ваша свеча', cb_note:'Картинка показывает идею. Готовая свеча ручной работы может немного отличаться оттенком.', cb_notes:'Ноты', cb_none:'нет', cb_for:'Повод',
+      oc_label:'Подберите по поводу', oc_all:'Все работы', oc_build:'Собрать свечу к этому поводу', oc_ask:'Спросить в Instagram', oc_hi:'Здравствуйте! Подберите, пожалуйста, подарок. Повод:' },
+    az: { nav_builder:'Konstruktor',
+      cb_eyebrow:'Şam konstruktoru', cb_title:'Öz şamınızı yaradın', cb_lead:'Formanı, mumun rəngini, ətri və yazını seçin. Şəkildəki şam dərhal dəyişir, hazır sifarişi isə bir toxunuşla Instagram-da bizə göndərə bilərsiniz.',
+      cb_shape:'Forma', cb_color:'Mumun rəngi', cb_scent:'Ətir', cb_text:'Yazı', cb_text_ph:'Məsələn: Əziz anama', cb_text_hint:'24 simvola qədər. Etiketdə yazacağıq.', cb_pack:'Qablaşdırma', cb_qty:'Say',
+      cb_send:'Sifarişi Instagram-a göndərin', cb_reset:'Yenidən başla', cb_hi:'Salam! Konstruktordan şam sifariş etmək istəyirəm:', cb_preview:'Şamınız belə görünəcək', cb_note:'Şəkil ideyanı göstərir. Əl işi olan hazır şamın çaları bir az fərqlənə bilər.', cb_notes:'Notlar', cb_none:'yoxdur', cb_for:'Münasibət',
+      oc_label:'Münasibətə görə seçin', oc_all:'Bütün işlər', oc_build:'Bu münasibət üçün şam yaradın', oc_ask:'Instagram-da soruşun', oc_hi:'Salam! Zəhmət olmasa, hədiyyə seçməyə kömək edin. Münasibət:' },
+    en: { nav_builder:'Designer',
+      cb_eyebrow:'Candle designer', cb_title:'Design your own candle', cb_lead:'Choose the shape, wax colour, scent and message. The candle in the picture changes as you go, and you can send the finished order to us on Instagram in one tap.',
+      cb_shape:'Shape', cb_color:'Wax colour', cb_scent:'Scent', cb_text:'Message', cb_text_ph:'For example: For my dear mum', cb_text_hint:'Up to 24 characters. We’ll write it on the tag or label.', cb_pack:'Wrapping', cb_qty:'Quantity',
+      cb_send:'Send order on Instagram', cb_reset:'Start over', cb_hi:'Hello! I’d like to order a candle from the designer:', cb_preview:'This is how your candle will look', cb_note:'The picture shows the idea. The finished handmade candle may differ slightly in shade.', cb_notes:'Notes', cb_none:'none', cb_for:'Occasion',
+      oc_label:'Choose by occasion', oc_all:'All works', oc_build:'Design a candle for this occasion', oc_ask:'Ask on Instagram', oc_hi:'Hello! Could you help me choose a gift? Occasion:' },
+    tr: { nav_builder:'Tasarla',
+      cb_eyebrow:'Mum tasarımcısı', cb_title:'Kendi mumunuzu tasarlayın', cb_lead:'Şekli, mum rengini, kokuyu ve yazıyı seçin. Resimdeki mum anında değişir, hazır siparişi tek dokunuşla Instagram’dan bize gönderebilirsiniz.',
+      cb_shape:'Şekil', cb_color:'Mum rengi', cb_scent:'Koku', cb_text:'Yazı', cb_text_ph:'Örneğin: Canım anneme', cb_text_hint:'En fazla 24 karakter. Etikete yazacağız.', cb_pack:'Paketleme', cb_qty:'Adet',
+      cb_send:'Siparişi Instagram’dan gönder', cb_reset:'Baştan başla', cb_hi:'Merhaba! Tasarımcıdan mum sipariş etmek istiyorum:', cb_preview:'Mumunuz böyle görünecek', cb_note:'Resim fikri gösterir. El yapımı mumun tonu biraz farklı olabilir.', cb_notes:'Notalar', cb_none:'yok', cb_for:'Özel gün',
+      oc_label:'Özel güne göre seçin', oc_all:'Tüm işler', oc_build:'Bu gün için mum tasarla', oc_ask:'Instagram’dan sor', oc_hi:'Merhaba! Hediye seçmeme yardım eder misiniz? Özel gün:' },
+  };
+  Object.keys(TX).forEach(l => Object.assign(T[l], TX[l]));
+
+  /* Поводы: какие работы показывать и с чего начать в конструкторе */
+  const OCC = [
+    { id:'ny', i:'tree', ru:'Новый год', az:'Yeni il', en:'New Year', tr:'Yılbaşı',
+      tip:{ ru:'Ёлочки, домики, баблы с красной лентой и боксы с окошком. Сразу готовы под ёлку.', az:'Şam yolkalar, evciklər, qırmızı lentli bubble şamlar və pəncərəli qutular. Yolka altına hazırdır.', en:'Candle trees, little houses, bubbles with red ribbon and window boxes. Ready to go under the tree.', tr:'Çam ağaçları, küçük evler, kırmızı kurdeleli bubble mumlar ve pencereli kutular. Ağacın altına hazır.' },
+      preset:{ shape:'tree', color:'emerald', scent:'tangerine', pack:'box', text:{ ru:'С Новым годом!', az:'Yeni iliniz mübarək!', en:'Happy New Year!', tr:'Mutlu yıllar!' } } },
+    { id:'wed', i:'rings', ru:'Свадьба', az:'Toy', en:'Wedding', tr:'Düğün',
+      tip:{ ru:'Белые свечи-цветы в фатине с бирками для гостей и букеты-свечи для стола молодожёнов.', az:'Qonaqlar üçün etiketli, fatinli ağ çiçək şamlar və bəy-gəlin masası üçün buket şamlar.', en:'White flower candles in tulle with tags for guests, and bouquet candles for the couple’s table.', tr:'Misafirler için etiketli, tüllü beyaz çiçek mumlar ve gelin-damat masası için buket mumlar.' },
+      preset:{ shape:'rose', color:'milk', scent:'rose', pack:'ribbon', text:{ ru:'Спасибо, что вы с нами', az:'Bizimlə olduğunuz üçün sağ olun', en:'Thank you for coming', tr:'Bizimle olduğunuz için teşekkürler' } } },
+    { id:'bd', i:'cake', ru:'День рождения', az:'Ad günü', en:'Birthday', tr:'Doğum günü',
+      tip:{ ru:'Яркие баблы, бабочки, мишки и букеты из свечей. Добавим имя на бирку.', az:'Parlaq bubble şamlar, kəpənəklər, ayıcıqlar və şam buketlər. Adı etiketə yazarıq.', en:'Bright bubbles, butterflies, teddy bears and candle bouquets. We’ll add a name on the tag.', tr:'Renkli bubble mumlar, kelebekler, ayıcıklar ve mum buketleri. İsmi etikete yazarız.' },
+      preset:{ shape:'bubble', color:'pink', scent:'vanilla', pack:'box', text:{ ru:'С днём рождения!', az:'Ad günün mübarək!', en:'Happy birthday!', tr:'İyi ki doğdun!' } } },
+    { id:'mom', i:'heart', ru:'Для мамы', az:'Anaya', en:'For mum', tr:'Anneye',
+      tip:{ ru:'Нежные розы, тюльпаны и свеча «Мама с малышом». Подойдёт и на 8 Марта.', az:'Zərif qızılgüllər, lalələr və «Ana və körpə» şamı. 8 Mart üçün də uyğundur.', en:'Delicate roses, tulips and the “Mother and baby” candle. Lovely for Women’s Day too.', tr:'Narin güller, laleler ve «Anne ve bebek» mumu. 8 Mart için de uygun.' },
+      preset:{ shape:'rose', color:'powder', scent:'rose', pack:'box', text:{ ru:'Любимой маме', az:'Əziz anama', en:'For my dear mum', tr:'Canım anneme' } } },
+    { id:'love', i:'love', ru:'Любимым', az:'Sevgiliyə', en:'For a loved one', tr:'Sevgiliye',
+      tip:{ ru:'Бордовые сердца, банты, розы и мишки. Для годовщины, 14 февраля или просто так.', az:'Bordo ürəklər, bantlar, qızılgüllər və ayıcıqlar. İldönümü, 14 fevral və ya səbəbsiz.', en:'Burgundy hearts, bows, roses and teddy bears. For an anniversary, Valentine’s Day or just because.', tr:'Bordo kalpler, fiyonklar, güller ve ayıcıklar. Yıldönümü, Sevgililer Günü ya da sebepsiz.' },
+      preset:{ shape:'heart', color:'burgundy', scent:'vanilla', pack:'ribbon', text:{ ru:'Люблю тебя', az:'Səni sevirəm', en:'I love you', tr:'Seni seviyorum' } } },
+    { id:'corp', i:'case', ru:'Корпоратив', az:'Korporativ', en:'Corporate', tr:'Kurumsal',
+      tip:{ ru:'Свечи в банках, наборы и новогодние боксы для коллег и клиентов. Сделаем партию с вашей надписью.', az:'Bankada şamlar, dəstlər və həmkarlar, müştərilər üçün Yeni il qutuları. Yazınızla partiya hazırlayarıq.', en:'Jar candles, sets and New Year boxes for colleagues and clients. We’ll make a batch with your message.', tr:'Kavanoz mumlar, setler ve çalışanlar, müşteriler için yılbaşı kutuları. Yazınızla toplu üretim yaparız.' },
+      preset:{ shape:'jar', color:'milk', scent:'cotton', pack:'box', text:{ ru:'Спасибо за отличный год', az:'Əla il üçün təşəkkürlər', en:'Thank you for a great year', tr:'Harika bir yıl için teşekkürler' } } },
+  ];
+  const OC_ICON = {
+    tree:'<path d="M12 3l4 5h-2.2l3.4 4.5h-2.4L19 17H5l4.2-4.5H6.8L10.2 8H8z"/><path d="M12 17v4"/>',
+    rings:'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 5l2-2 2 2-2 2z"/>',
+    cake:'<path d="M4 20h16M5 20v-7h14v7M5 16c2 1.2 3.5 1.2 5 0s3-1.2 5 0 3 1.2 4 0"/><path d="M12 13V9.5M12 5c.9 1.2 1.3 1.9 1.3 2.5a1.3 1.3 0 0 1-2.6 0c0-.6.4-1.3 1.3-2.5z"/>',
+    heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M9 10.5c.6-1 1.6-1.4 2.4-1"/>',
+    love:'<path d="M9.5 17.5s-5-3.2-5-7.2a2.9 2.9 0 0 1 5-1.9 2.9 2.9 0 0 1 5 1.9"/><path d="M16 21s-4-2.6-4-5.7a2.3 2.3 0 0 1 4-1.5 2.3 2.3 0 0 1 4 1.5c0 3.1-4 5.7-4 5.7z"/>',
+    case:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/>',
+  };
+
+  /* Конструктор: варианты (ароматы и цвета — примеры, можно поменять под ваш ассортимент) */
+  const CB_SHAPES = [
+    { id:'pillar', ru:'Колонна', az:'Sütun', en:'Pillar', tr:'Sütun' },
+    { id:'bubble', ru:'Бабл', az:'Bubble', en:'Bubble', tr:'Bubble' },
+    { id:'rose', ru:'Роза', az:'Qızılgül', en:'Rose', tr:'Gül' },
+    { id:'heart', ru:'Сердце', az:'Ürək', en:'Heart', tr:'Kalp' },
+    { id:'tree', ru:'Ёлочка', az:'Yolka', en:'Tree', tr:'Çam ağacı' },
+    { id:'jar', ru:'В банке', az:'Bankada', en:'In a jar', tr:'Kavanozda' },
+  ];
+  const CB_COLORS = [
+    { id:'milk', hex:'#f4ecdd', ru:'Молочный', az:'Süd rəngi', en:'Milky white', tr:'Süt beyazı' },
+    { id:'vanilla', hex:'#efd9a7', ru:'Ванильный', az:'Vanil', en:'Vanilla', tr:'Vanilya' },
+    { id:'powder', hex:'#e8c2bb', ru:'Пудровый', az:'Pudra', en:'Powder pink', tr:'Pudra' },
+    { id:'pink', hex:'#e996a6', ru:'Розовый', az:'Çəhrayı', en:'Pink', tr:'Pembe' },
+    { id:'lavender', hex:'#bba8d6', ru:'Лавандовый', az:'Lavanda', en:'Lavender', tr:'Lavanta' },
+    { id:'sky', hex:'#a8c6dc', ru:'Голубой', az:'Mavi', en:'Sky blue', tr:'Açık mavi' },
+    { id:'sage', hex:'#b3bf98', ru:'Шалфей', az:'Adaçayı', en:'Sage', tr:'Adaçayı' },
+    { id:'olive', hex:'#7f8550', ru:'Оливковый', az:'Zeytun', en:'Olive', tr:'Zeytin' },
+    { id:'emerald', hex:'#2f6a48', ru:'Изумрудный', az:'Zümrüd', en:'Emerald', tr:'Zümrüt' },
+    { id:'terracotta', hex:'#c77a50', ru:'Терракота', az:'Terrakota', en:'Terracotta', tr:'Terakota' },
+    { id:'red', hex:'#c3302f', ru:'Красный', az:'Qırmızı', en:'Red', tr:'Kırmızı' },
+    { id:'burgundy', hex:'#82202f', ru:'Бордовый', az:'Bordo', en:'Burgundy', tr:'Bordo' },
+  ];
+  const CB_SCENTS = [
+    { id:'vanilla', c:'#e9c98a', ru:'Ваниль и карамель', az:'Vanil və karamel', en:'Vanilla & caramel', tr:'Vanilya ve karamel',
+      n:{ ru:'ваниль · карамель · сливки', az:'vanil · karamel · qaymaq', en:'vanilla · caramel · cream', tr:'vanilya · karamel · krema' } },
+    { id:'lavender', c:'#b7a3d8', ru:'Лаванда', az:'Lavanda', en:'Lavender', tr:'Lavanta',
+      n:{ ru:'лаванда · шалфей · мускус', az:'lavanda · adaçayı · müşk', en:'lavender · sage · musk', tr:'lavanta · adaçayı · misk' } },
+    { id:'coffee', c:'#9a6b4a', ru:'Кофе и корица', az:'Qəhvə və darçın', en:'Coffee & cinnamon', tr:'Kahve ve tarçın',
+      n:{ ru:'кофе · корица · какао', az:'qəhvə · darçın · kakao', en:'coffee · cinnamon · cocoa', tr:'kahve · tarçın · kakao' } },
+    { id:'rose', c:'#e4a1ac', ru:'Роза и пион', az:'Qızılgül və pion', en:'Rose & peony', tr:'Gül ve şakayık',
+      n:{ ru:'роза · пион · белый чай', az:'qızılgül · pion · ağ çay', en:'rose · peony · white tea', tr:'gül · şakayık · beyaz çay' } },
+    { id:'tangerine', c:'#e8a04c', ru:'Мандарин и ель', az:'Mandarin və küknar', en:'Tangerine & fir', tr:'Mandalina ve köknar',
+      n:{ ru:'мандарин · хвоя · гвоздика', az:'mandarin · iynəyarpaq · mixək', en:'tangerine · pine · clove', tr:'mandalina · çam · karanfil' } },
+    { id:'cotton', c:'#b9cfd9', ru:'Чистый хлопок', az:'Təmiz pambıq', en:'Fresh cotton', tr:'Temiz pamuk',
+      n:{ ru:'хлопок · свежесть · белый мускус', az:'pambıq · təravət · ağ müşk', en:'cotton · fresh air · white musk', tr:'pamuk · ferahlık · beyaz misk' } },
+    { id:'none', c:'#d8cdb9', ru:'Без аромата', az:'Ətirsiz', en:'Unscented', tr:'Kokusuz', n:null },
+  ];
+  const CB_PACKS = [
+    { id:'none', ru:'Без упаковки', az:'Qablaşdırmasız', en:'No wrapping', tr:'Paketsiz' },
+    { id:'ribbon', ru:'Атласный бант', az:'Atlaz bant', en:'Satin bow', tr:'Saten fiyonk' },
+    { id:'box', ru:'Подарочная коробка', az:'Hədiyyə qutusu', en:'Gift box', tr:'Hediye kutusu' },
   ];
 
   /* ---------- Состояние ---------- */
@@ -228,7 +328,7 @@
     document.title = t('meta_title');
     $('#metaDesc').setAttribute('content', t('meta_desc'));
     document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-    renderGrid(); renderKinds(); renderQuiz(); renderGallery(); renderIg(); renderCart(); updateVideoLabels();
+    renderGrid(); renderKinds(); renderBuilder(); renderQuiz(); renderOcc(); renderGallery(); renderIg(); renderCart(); updateVideoLabels();
   }
   document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
     lang = b.dataset.lang; localStorage.setItem('ac_lang', lang); applyLang();
@@ -400,10 +500,219 @@
     }
   });
 
+  /* ---------- Конструктор свечи ---------- */
+  const cbS = { shape:'pillar', color:'milk', scent:'vanilla', text:'', pack:'ribbon', qty:1, occ:null };
+  const hexRgb = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
+  const mix = (h, to, a) => { const A = hexRgb(h), B = hexRgb(to); return '#' + A.map((v,i)=>Math.round(v+(B[i]-v)*a).toString(16).padStart(2,'0')).join(''); };
+  const lum = h => { const [r,g,b] = hexRgb(h); return (r*.299+g*.587+b*.114)/255; };
+  const svgEsc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const petal = (x, y, w, h, r, fill, stroke) => `<path d="M0 0C${-w} ${-h*.18} ${-w*.92} ${-h} 0 ${-h}C${w*.92} ${-h} ${w} ${-h*.18} 0 0Z" transform="translate(${x} ${y}) rotate(${r})" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`;
+  // Каждая форма: тело свечи, где фитиль, где крепить бант, правый край
+  function cbShape(id, c){
+    const l = mix(c,'#ffffff',.38), d = mix(c,'#000000',.3), s = mix(c,'#000000',.16);
+    if (id === 'pillar') return { top:150, bow:292, band:[106,214], edge:214, body:`
+      <path d="M106 150a54 11 0 0 1 108 0V320a54 11 0 0 1-108 0Z" fill="${c}"/>
+      <path d="M106 150a54 11 0 0 1 108 0V320a54 11 0 0 1-108 0Z" fill="url(#cb-shade)"/>
+      <ellipse cx="160" cy="150" rx="54" ry="11" fill="${l}"/><ellipse cx="160" cy="151.5" rx="40" ry="7" fill="${d}" opacity=".18"/>` };
+    if (id === 'bubble') {
+      const ball = (x,y,r,dim) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#cb-ball)"/>${dim?`<circle cx="${x}" cy="${y}" r="${r}" fill="#000" opacity="${dim}"/>`:''}`;
+      let b = [110,160,210].map(x => ball(x,184,23,.16)).join('');
+      [204,252,300].forEach(y => { b += [110,160,210].map(x => ball(x,y,26.5,0)).join(''); });
+      return { top:172, bow:300, edge:236, body:b };
+    }
+    if (id === 'rose') {
+      let b = '';
+      const p1 = mix(c,'#000000',.13), p2 = mix(c,'#000000',.06), ps = mix(c,'#000000',.24);
+      [-62,-34,34,62].forEach(r => b += petal(160,324,36,104,r,p1,ps));
+      [-46,-16,16,46].forEach(r => b += petal(160,324,38,96,r,p2,ps));
+      b += petal(160,324,34,112,0,c,s);
+      [-28,28].forEach(r => b += petal(160,326,44,80,r,c,s));
+      b += `<path d="M160 326C104 312 108 258 126 250c14 22 34 30 34 30s20-8 34-30c18 8 22 62-34 76z" fill="${l}" stroke="${s}" stroke-width="1"/>
+        <ellipse cx="160" cy="236" rx="24" ry="10" fill="${c}" stroke="${s}" stroke-width="1"/>
+        <path d="M146 237c2-6 22-7 26-1M152 239c2-3 10-3 12 0" fill="none" stroke="${d}" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+        <path d="M160 326C104 312 108 258 126 250c14 22 34 30 34 30s20-8 34-30c18 8 22 62-34 76z" fill="url(#cb-shade)" opacity=".7"/>`;
+      return { top:234, bow:310, edge:236, body:b };
+    }
+    if (id === 'heart') {
+      const p = 'M160 324C92 282 64 238 74 202c9-32 58-40 86-6 28-34 77-26 86 6 10 36-18 80-86 122Z';
+      return { top:194, bow:300, edge:246, body:`<path d="${p}" fill="${c}"/><path d="${p}" fill="url(#cb-shade)"/>
+        <path d="M160 196c-6 40-4 90 0 128" stroke="${d}" stroke-width="1.4" fill="none" opacity=".35"/>
+        <ellipse cx="114" cy="214" rx="20" ry="9" transform="rotate(-32 114 214)" fill="#fff" opacity=".28"/>` };
+    }
+    if (id === 'tree') {
+      let b = `<ellipse cx="160" cy="324" rx="44" ry="8" fill="${d}"/>`;
+      for (let i = 0; i < 4; i++){
+        const yb = 320 - i*46, yt = yb - (i === 3 ? 74 : 64), hw = 70 - i*14, n = 4, seg = 2*hw/n;
+        let p = `M160 ${yt}L${160+hw} ${yb}`;
+        for (let k = 0; k < n; k++) p += `a${seg/2} ${seg/2.6} 0 0 1 ${-seg} 0`;
+        p += 'Z';
+        b += `<path d="${p}" fill="${c}"/><path d="${p}" fill="url(#cb-shade)"/><path d="M160 ${yt+8}L${160+hw*.55} ${yb-10}" stroke="${l}" stroke-width="1.6" opacity=".45" fill="none"/>`;
+      }
+      return { top:112, bow:298, edge:230, body:b };
+    }
+    // jar
+    return { top:206, bow:186, band:[104,216], edge:216, jar:true, body:`
+      <path d="M108 206V314q0 12 12 12h80q12 0 12-12V206Z" fill="${c}"/>
+      <path d="M108 206V314q0 12 12 12h80q12 0 12-12V206Z" fill="url(#cb-shade)" opacity=".8"/>
+      <ellipse cx="160" cy="206" rx="52" ry="7" fill="${l}"/>
+      <path d="M104 176V316q0 14 14 14h84q14 0 14-14V176" fill="rgba(255,255,255,.28)" stroke="rgba(110,90,50,.45)" stroke-width="2"/>
+      <ellipse cx="160" cy="176" rx="56" ry="8" fill="rgba(255,255,255,.35)" stroke="rgba(110,90,50,.45)" stroke-width="2"/>
+      <rect x="112" y="186" width="7" height="128" rx="3.5" fill="#fff" opacity=".55"/>` };
+  }
+  const CB_RIB = '#b39a57', CB_RIB_D = '#8a7334';
+  const bow = (x, y, k=1) => `<g transform="translate(${x} ${y}) scale(${k})">
+      <path d="M-3 4l-14 30 8-3 5 7 6-30zM3 4l14 30-8-3-5 7-6-30z" fill="${CB_RIB_D}"/>
+      <path d="M0 0C-10-14-34-18-34-4S-12 8 0 0zM0 0C10-14 34-18 34-4S12 8 0 0z" fill="${CB_RIB}" stroke="${CB_RIB_D}" stroke-width="1.2"/>
+      <path d="M-6-3c-8-4-16-5-20-2M6-3c8-4 16-5 20-2" stroke="#fff" stroke-width="1.4" opacity=".4" fill="none"/>
+      <rect x="-6" y="-6" width="12" height="12" rx="4" fill="${CB_RIB_D}"/></g>`;
+  // Текст: одна или две строки, размер подбираем под ширину
+  function fitText(txt, w, maxSize){
+    let lines = [txt];
+    if (txt.length > 13 && txt.includes(' ')){
+      const mid = txt.length/2; let best = -1;
+      [...txt].forEach((ch,i) => { if (ch === ' ' && (best < 0 || Math.abs(i-mid) < Math.abs(best-mid))) best = i; });
+      lines = [txt.slice(0,best), txt.slice(best+1)];
+    }
+    const longest = Math.max(...lines.map(s => s.length));
+    return { lines, size: Math.min(maxSize, w / (longest * .5)) };
+  }
+  const textBlock = (txt, x, y, w, maxSize, color) => {
+    const { lines, size } = fitText(txt, w, maxSize), lh = size * 1.05, y0 = y - (lines.length-1)*lh/2;
+    return `<text x="${x}" y="${y0}" text-anchor="middle" dominant-baseline="central" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="600" font-size="${size.toFixed(1)}" fill="${color}">${lines.map((s,i)=>`<tspan x="${x}" dy="${i?lh:0}">${svgEsc(s)}</tspan>`).join('')}</text>`;
+  };
+  function cbSvg(st, mini){
+    const col = CB_COLORS.find(c => c.id === st.color).hex, sc = CB_SCENTS.find(s => s.id === st.scent);
+    const sh = cbShape(st.shape, mini ? '#e6d8bf' : col);
+    const defs = `<defs>
+      <linearGradient id="cb-shade${mini?'-'+st.shape:''}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".26"/><stop offset=".3" stop-color="#fff" stop-opacity=".22"/><stop offset=".46" stop-color="#fff" stop-opacity=".04"/><stop offset=".78" stop-color="#000" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></linearGradient>
+      <radialGradient id="cb-ball${mini?'-'+st.shape:''}" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="${mix(mini?'#e6d8bf':col,'#ffffff',.45)}"/><stop offset=".55" stop-color="${mini?'#e6d8bf':col}"/><stop offset="1" stop-color="${mix(mini?'#e6d8bf':col,'#000000',.32)}"/></radialGradient>
+      ${mini ? '' : `<radialGradient id="cb-glow"><stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/><stop offset=".45" stop-color="#ffd98a" stop-opacity=".22"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="cb-fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".55" stop-color="#f3a640"/><stop offset="1" stop-color="#d8662a"/></linearGradient>
+      <radialGradient id="cb-floor"><stop offset="0" stop-color="#5a4320" stop-opacity=".28"/><stop offset="1" stop-color="#5a4320" stop-opacity="0"/></radialGradient>`}
+    </defs>`;
+    let body = sh.body;
+    if (mini) { body = body.replaceAll('url(#cb-shade)', `url(#cb-shade-${st.shape})`).replaceAll('url(#cb-ball)', `url(#cb-ball-${st.shape})`);
+      return `<svg viewBox="50 96 220 240" aria-hidden="true">${defs}${body}<path d="M160 ${sh.top}v-10" stroke="#6b5a1f" stroke-width="3" stroke-linecap="round"/></svg>`; }
+    const x = 160, y = sh.top, txt = st.text.trim();
+    const wisps = sc.n ? [0,1,2].map(i => `<circle class="cb__wisp" style="animation-delay:${i*1.3}s" cx="${x + (i-1)*10}" cy="${y-50}" r="${9+i*3}" fill="${sc.c}"/>`).join('') : '';
+    const flame = `<circle class="fl-glow" cx="${x}" cy="${y-28}" r="56" fill="url(#cb-glow)"/>${wisps}
+      <path d="M${x} ${y}v-13" stroke="#3a2e1c" stroke-width="2.4" stroke-linecap="round"/>
+      <g class="fl"><path d="M${x} ${y-50}c8.5 11.5 12.6 18.4 12.6 25.6a12.6 12.6 0 0 1-25.2 0c0-7.2 4.1-14.1 12.6-25.6z" fill="url(#cb-fl)"/><path class="fl-core" d="M${x} ${y-32}c3.6 5 5.4 8 5.4 10.9a5.4 5.4 0 0 1-10.8 0c0-2.9 1.8-5.9 5.4-10.9z" fill="#fffaf0" opacity=".92"/></g>`;
+    let before = '', after = '';
+    const box = st.pack === 'box';
+    if (box) before += `<path d="M78 270H242L258 288H62Z" fill="#cdb98c"/><path d="M78 270H242L258 288H62Z" fill="#000" opacity=".12"/>`;
+    if (st.pack === 'ribbon') {
+      if (sh.band) after += `<path d="M${sh.band[0]} ${sh.bow-6}q${(sh.band[1]-sh.band[0])/2} 9 ${sh.band[1]-sh.band[0]} 0v11q${-(sh.band[1]-sh.band[0])/2} 9 ${-(sh.band[1]-sh.band[0])} 0z" fill="${CB_RIB}"/>`;
+      after += bow(sh.jar ? 160 : 160, sh.bow, sh.jar ? .9 : 1);
+    }
+    if (sh.jar) after += `<rect x="120" y="214" width="80" height="64" rx="5" fill="#fbf6ec" stroke="#cdbb93"/>
+      <text x="160" y="228" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="7" letter-spacing="2" fill="#6b5a1f">AROMA CANDLE</text>
+      <path d="M140 235h40" stroke="#cdbb93"/>
+      ${textBlock(txt || sc[lang] || '', 160, 256, 72, 13, '#3b3020')}`;
+    if (box) after += `<rect x="62" y="288" width="196" height="46" rx="3" fill="#efe3cb"/><rect x="62" y="288" width="196" height="46" rx="3" fill="url(#cb-shade)" opacity=".5"/>
+      <rect x="214" y="288" width="12" height="46" fill="${CB_RIB}"/>${bow(220, 296, .8)}
+      ${txt && !sh.jar ? textBlock(txt, 136, 312, 130, 17, '#4a3d1e') : `<text x="136" y="315" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="10" letter-spacing="3" fill="#6b5a1f">AROMA CANDLE</text>`}`;
+    else if (txt && !sh.jar) after += `<g transform="translate(${Math.min(sh.edge - 26, 214)} 292) rotate(-7)">
+        <path d="M-34 -16q0-4 4-4h86q4 0 4 4v32q0 4-4 4h-86q-4 0-4-4z" fill="#f6ecd6" stroke="#c9b27e"/>
+        <circle cx="-25" cy="0" r="3.2" fill="#fff" stroke="#c9b27e"/>
+        ${textBlock(txt, 18, 0, 66, 15, '#3b3020')}</g>`;
+    return `<svg viewBox="0 0 320 380" role="img" aria-label="${esc(t('cb_preview'))}">${defs}
+      <ellipse cx="160" cy="334" rx="${box ? 120 : 92}" ry="12" fill="url(#cb-floor)"/>
+      ${before}<g class="cb__candle">${body}</g>${flame}${after}</svg>`;
+  }
+  const cbName = (arr, id) => arr.find(x => x.id === id)[lang];
+  function cbMessage(){
+    const sc = CB_SCENTS.find(s => s.id === cbS.scent), txt = cbS.text.trim();
+    const rows = [t('cb_hi'),
+      `${t('cb_shape')}: ${cbName(CB_SHAPES, cbS.shape)}`,
+      `${t('cb_color')}: ${cbName(CB_COLORS, cbS.color)}`,
+      `${t('cb_scent')}: ${sc[lang]}`,
+      `${t('cb_text')}: ${txt ? `«${txt}»` : t('cb_none')}`,
+      `${t('cb_pack')}: ${cbName(CB_PACKS, cbS.pack)}`,
+      `${t('cb_qty')}: ${cbS.qty} ${t('pcs')}`];
+    if (cbS.occ) rows.push(`${t('cb_for')}: ${OCC.find(o => o.id === cbS.occ)[lang]}`);
+    return rows.join('\n');
+  }
+  function renderBuilder(){
+    const box = $('#cb'); if (!box) return;
+    const grp = (n, key, inner, extra='') => `<div class="cb__grp" role="group" aria-labelledby="cbL-${key}"><p class="cb__legend" id="cbL-${key}"><b>${n}</b>${t('cb_'+key)}<span class="cb__val" data-val="${key}"></span></p>${inner}${extra}</div>`;
+    box.innerHTML = `
+      <div class="cb__stage"><div class="cb__art" id="cbArt"></div>
+        <p class="cb__notes" id="cbNotes"></p>
+        <p class="cb__fine">${t('cb_note')}</p></div>
+      <div class="cb__panel">
+        ${grp(1,'shape', `<div class="cb__shapes">${CB_SHAPES.map(s => `<button type="button" class="cb__shp" data-k="shape" data-v="${s.id}">${cbSvg({ ...cbS, shape:s.id }, true)}<span>${s[lang]}</span></button>`).join('')}</div>`)}
+        ${grp(2,'color', `<div class="cb__colors">${CB_COLORS.map(c => `<button type="button" class="cb__sw" data-k="color" data-v="${c.id}" style="--c:${c.hex}" aria-label="${c[lang]}" title="${c[lang]}"></button>`).join('')}</div>`)}
+        ${grp(3,'scent', `<div class="cb__scents">${CB_SCENTS.map(s => `<button type="button" class="cb__chip" data-k="scent" data-v="${s.id}" style="--c:${s.c}"><i aria-hidden="true"></i>${s[lang]}</button>`).join('')}</div>`)}
+        ${grp(4,'text', `<input class="cb__input" id="cbText" type="text" maxlength="24" autocomplete="off" placeholder="${esc(t('cb_text_ph'))}" aria-labelledby="cbL-text" value="${esc(cbS.text)}"><p class="cb__hint">${t('cb_text_hint')}</p>`)}
+        ${grp(5,'pack', `<div class="cb__packs">${CB_PACKS.map(p => `<button type="button" class="cb__chip cb__chip--plain" data-k="pack" data-v="${p.id}">${p[lang]}</button>`).join('')}</div>`)}
+        <div class="cb__end">
+          <div class="qty cb__qty" aria-label="${t('cb_qty')}"><button type="button" data-cbq="-1" aria-label="${t('minus')}">−</button><span id="cbQty">${cbS.qty}</span><button type="button" data-cbq="1" aria-label="${t('plus')}">+</button></div>
+          <button type="button" class="btn btn--gold" id="cbSend">${t('cb_send')}</button>
+          <button type="button" class="cb__reset" id="cbReset">${t('cb_reset')}</button>
+        </div>
+      </div>`;
+    updateBuilder();
+  }
+  function updateBuilder(){
+    const box = $('#cb'); if (!box) return;
+    $('#cbArt').innerHTML = cbSvg(cbS);
+    box.querySelectorAll('[data-k]').forEach(b => { const on = cbS[b.dataset.k] === b.dataset.v; b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on); });
+    const sc = CB_SCENTS.find(s => s.id === cbS.scent);
+    box.querySelector('[data-val="shape"]').textContent = cbName(CB_SHAPES, cbS.shape);
+    box.querySelector('[data-val="color"]').textContent = cbName(CB_COLORS, cbS.color);
+    box.querySelector('[data-val="scent"]').textContent = sc.n ? sc.n[lang] : '';
+    box.querySelector('[data-val="pack"]').textContent = '';
+    $('#cbNotes').innerHTML = `<span style="--c:${sc.c}"></span>${sc[lang]}${sc.n ? ` <em>${t('cb_notes')}: ${sc.n[lang]}</em>` : ''}`;
+    $('#cbQty').textContent = cbS.qty;
+  }
+  $('#cb')?.addEventListener('click', e => {
+    const o = e.target.closest('[data-k]'); if (o){ cbS[o.dataset.k] = o.dataset.v; return updateBuilder(); }
+    const q = e.target.closest('[data-cbq]'); if (q){ cbS.qty = Math.max(1, Math.min(999, cbS.qty + +q.dataset.cbq)); return updateBuilder(); }
+    if (e.target.closest('#cbSend')) return send(cbMessage());
+    if (e.target.closest('#cbReset')){ Object.assign(cbS, { shape:'pillar', color:'milk', scent:'vanilla', text:'', pack:'ribbon', qty:1, occ:null }); return renderBuilder(); }
+  });
+  $('#cb')?.addEventListener('input', e => { if (e.target.id === 'cbText'){ cbS.text = e.target.value; $('#cbArt').innerHTML = cbSvg(cbS); } });
+
+  /* ---------- Подбор по поводу ---------- */
+  let galOcc = 'all';
+  function renderOcc(){
+    const box = $('#occ'); if (!box) return;
+    const cnt = id => GAL.filter(g => g.o.split(' ').includes(id)).length;
+    const cur = OCC.find(o => o.id === galOcc);
+    box.innerHTML = `<p class="occ__label">${t('oc_label')}</p>
+      <div class="occ__chips" role="group" aria-label="${esc(t('oc_label'))}">
+        <button type="button" class="occ__chip" data-occ="all" aria-pressed="${galOcc==='all'}">${t('oc_all')}<small>${GAL.length}</small></button>
+        ${OCC.map(o => `<button type="button" class="occ__chip" data-occ="${o.id}" aria-pressed="${galOcc===o.id}"><svg viewBox="0 0 24 24" aria-hidden="true">${OC_ICON[o.i]}</svg>${o[lang]}<small>${cnt(o.id)}</small></button>`).join('')}
+      </div>
+      ${cur ? `<div class="occ__tip"><p>${cur.tip[lang]}</p><div class="occ__btns">
+        <button type="button" class="btn btn--gold" data-occbuild="${cur.id}">${t('oc_build')}</button>
+        <a class="btn btn--ghost" href="${DM}" target="_blank" rel="noopener" data-copy="${esc(`${t('oc_hi')} ${cur[lang]}`)}">${t('oc_ask')}</a></div></div>` : ''}`;
+  }
+  function setOcc(id){
+    galOcc = id; renderOcc(); renderGallery();
+    $('#gal').classList.remove('gal--in'); void $('#gal').offsetWidth; $('#gal').classList.add('gal--in');
+  }
+  $('#occ')?.addEventListener('click', e => {
+    const c = e.target.closest('[data-occ]'); if (c) return setOcc(c.dataset.occ);
+    const b = e.target.closest('[data-occbuild]'); if (b){
+      const o = OCC.find(x => x.id === b.dataset.occbuild), p = o.preset;
+      Object.assign(cbS, { shape:p.shape, color:p.color, scent:p.scent, pack:p.pack, text:p.text[lang], occ:o.id });
+      renderBuilder(); $('#builder').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    }
+  });
+  // Полоса поводов под первым экраном ведёт к подходящим работам
+  document.querySelectorAll('.occasions [data-occ]').forEach(a => a.addEventListener('click', () => setOcc(a.dataset.occ)));
+
   /* ---------- Галерея ---------- */
   function renderGallery(){
-    $('#gal').innerHTML = GAL.map((g,i) => `
-      <button class="gal__item ${g.c ? 'gal__item--'+g.c : ''}" data-photo="${g.n}" aria-label="${t('photo')} ${i+1}">${img(g.n, `${t('gal_title')} ${i+1}`)}</button>`).join('');
+    // Сначала работы, для которых этот повод главный
+    const rank = g => g.o.split(' ').indexOf(galOcc);
+    const list = galOcc === 'all' ? GAL : GAL.filter(g => rank(g) >= 0).sort((a,b) => rank(a) - rank(b));
+    // В подборке первая работа крупная, остальные обычные, чтобы сетка не рвалась
+    const cls = (g, i) => galOcc === 'all' ? g.c : i === 0 ? 'big' : g.c === 'wide' ? 'wide' : '';
+    $('#gal').innerHTML = list.map((g,i) => `
+      <button class="gal__item ${cls(g,i) ? 'gal__item--'+cls(g,i) : ''}" data-photo="${g.n}" aria-label="${t('photo')} ${i+1}">${img(g.n, `${t('gal_title')} ${i+1}`)}</button>`).join('');
   }
   $('#gal').addEventListener('click', e => {
     const b = e.target.closest('[data-photo]'); if (!b) return;
