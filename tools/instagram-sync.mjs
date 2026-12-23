@@ -36,7 +36,8 @@ for (const p of raw) {
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     await writeFile(file, Buffer.from(await r.arrayBuffer()));
   } catch (e) { console.warn(`Skip ${id}: ${e.message}`); continue; }
-  const text = (p.prunedCaption ?? p.caption ?? '').replace(/\s+/g, ' ').trim();
+  // Хэштеги на сайте не показываем
+  const text = (p.prunedCaption ?? p.caption ?? '').replace(/#[\p{L}\p{N}_]+/gu, '').replace(/\s+/g, ' ').trim();
   posts.push({
     id, img: file, w: src.w || 0, h: src.h || 0,
     link: p.permalink,
