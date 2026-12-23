@@ -2,6 +2,17 @@
  "username": "aroma_candle.az",
  "posts": [
   {
+   "id": "18139250776664415",
+   "img": "img/ig/18139250776664415.jpg",
+   "w": 394,
+   "h": 700,
+   "link": "https://www.instagram.com/reel/DhSvCSehZkl/",
+   "type": "video",
+   "caption": "",
+   "alt": "",
+   "date": "2026-12-23T13:28:50.000Z"
+  },
+  {
    "id": "17984714397168106",
    "img": "img/ig/17984714397168106.jpg",
    "w": 700,
@@ -55,17 +66,6 @@
    "caption": "",
    "alt": "",
    "date": "2026-12-21T19:58:37.000Z"
-  },
-  {
-   "id": "18348754315275449",
-   "img": "img/ig/18348754315275449.jpg",
-   "w": 580,
-   "h": 700,
-   "link": "https://www.instagram.com/p/DhOSBc3ITwK/",
-   "type": "image",
-   "caption": "",
-   "alt": "",
-   "date": "2026-12-21T19:57:37.000Z"
   }
  ]
 }
