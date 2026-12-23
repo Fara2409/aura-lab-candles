@@ -19,7 +19,7 @@
       custom_eyebrow:'На заказ', custom_title:'Сделаем свечу по вашей идее', custom_lead:'Выберите, что вам нравится, и напишите нам. Подберём цвет, аромат, упаковку и надпись под ваш повод.', custom_cta:'Обсудить идею в Instagram',
       custom_note:'Фото — примеры с Pexels, чтобы показать идею. Сделаем похожее в ваших цветах, а фото наших работ пришлём в Instagram.', example:'пример', photo_credit:'Фото', custom_card_t:'Ваша идея', custom_card_d:'Тюльпаны, пионы, розы, свечи-баблы и не только. Сделаем в ваших цветах.', custom_card_btn:'Выбрать идею',
       ask:'Спросить', want:'Хочу',
-      gal_eyebrow:'Из нашего Instagram', gal_title:'Наши работы', gal_lead:'Свечи ручной работы Aroma Candle: бабочки, бордовая коллекция, новогодние домики и подарочные наборы. Больше — в @aroma_candle.az.', photo:'Фото',
+      gal_eyebrow:'Из нашего Instagram', gal_title:'Наши работы', gal_lead:'Свечи ручной работы Aroma Candle: бабочки, бордовая коллекция, новогодние домики и подарочные наборы. Больше фото в @aroma_candle.az.', photo:'Фото',
       how_eyebrow:'Просто и быстро', how_title:'Как заказать', how_lead:'Без регистрации и онлайн-оплаты. Всё обсуждаем лично в Instagram.',
       s1_t:'Выберите подарок', s1_d:'Добавьте товары в заказ или выберите идею в разделе «На заказ».',
       s2_t:'Напишите нам', s2_d:'Кнопка скопирует список и откроет Direct в Instagram: просто вставьте текст и отправьте. Мы ответим с ценой, вариантами цветов и сроком.', copied:'Текст скопирован. Вставьте его в Direct',
@@ -55,7 +55,7 @@
       custom_eyebrow:'Sifarişlə', custom_title:'İdeyanıza görə şam hazırlayaq', custom_lead:'Xoşunuza gələni seçin və bizə yazın. Rəngi, ətri, qablaşdırmanı və yazını münasibətinizə uyğun seçərik.', custom_cta:'İdeyanı Instagram-da müzakirə edin',
       custom_note:'Fotolar ideyanı göstərmək üçün Pexels-dən nümunələrdir. Oxşarını sizin rənglərdə hazırlayarıq, işlərimizin fotolarını Instagram-da göndərərik.', example:'nümunə', photo_credit:'Foto', custom_card_t:'Sizin ideyanız', custom_card_d:'Lalələr, pionlar, qızılgüllər, bubble şamlar və daha çoxu. Sizin rənglərdə hazırlayarıq.', custom_card_btn:'İdeya seçin',
       ask:'Soruşun', want:'İstəyirəm',
-      gal_eyebrow:'Instagram-ımızdan', gal_title:'İşlərimiz', gal_lead:'Aroma Candle əl işi şamları: kəpənəklər, bordo kolleksiya, Yeni il evcikləri və hədiyyə dəstləri. Daha çoxu — @aroma_candle.az-da.', photo:'Şəkil',
+      gal_eyebrow:'Instagram-ımızdan', gal_title:'İşlərimiz', gal_lead:'Aroma Candle əl işi şamları: kəpənəklər, bordo kolleksiya, Yeni il evcikləri və hədiyyə dəstləri. Daha çoxu: @aroma_candle.az', photo:'Şəkil',
       how_eyebrow:'Sadə və tez', how_title:'Necə sifariş etməli', how_lead:'Qeydiyyat və onlayn ödəniş yoxdur. Hər şeyi Instagram-da şəxsən danışırıq.',
       s1_t:'Hədiyyə seçin', s1_d:'Məhsulları sifarişə əlavə edin və ya «Sifarişlə» bölməsində ideya seçin.',
       s2_t:'Bizə yazın', s2_d:'Düymə siyahını kopyalayıb Instagram Direct-i açacaq: mətni yapışdırıb göndərin. Qiymət, rəng variantları və müddətlə cavab verəcəyik.', copied:'Mətn kopyalandı. Direct-ə yapışdırın',
@@ -181,11 +181,11 @@
   };
   const K = [
     { id:'bubbles', px:35923277, by:'Diana', ru:'Свечи-баблы', az:'Bubble şamlar', en:'Bubble candles', tr:'Bubble mumlar' },
-    { id:'roses', px:37935210, by:'Katerina Makhtadui', ru:'Свечи-розы', az:'Qızılgül şamlar', en:'Rose candles', tr:'Gül mumlar' },
+    { id:'minis', px:37935210, by:'Katerina Makhtadui', ru:'Мини-баблы набором', az:'Mini bubble dəsti', en:'Mini bubble set', tr:'Mini bubble seti' },
     { id:'bowl', px:34678549, by:'Fahad Puthawala', ru:'Цветы из воска в чаше', az:'Qabda mum çiçəklər', en:'Wax flowers in a bowl', tr:'Kasede mum çiçekler' },
-    { id:'peonies', px:20667239, by:'Ali Yilmaz', ru:'Пионы и свечи-десерты', az:'Pionlar və desert şamlar', en:'Peonies & dessert candles', tr:'Şakayıklar ve tatlı mumlar' },
-    { id:'decor', px:11637590, by:'Tetiana Dubik', ru:'Свеча с цветочным декором', az:'Çiçək dekorlu şam', en:'Candle with floral decor', tr:'Çiçek süslemeli mum' },
-    { id:'garden', px:34416863, by:'Rumeysa Sürücüoğlu', ru:'Сад из свечей в кашпо', az:'Dibçəkdə şam bağı', en:'Candle garden in a pot', tr:'Saksıda mum bahçesi' },
+    { id:'posies', px:20667239, by:'Ali Yilmaz', ru:'Свечи-букетики', az:'Mini buket şamlar', en:'Mini bouquet candles', tr:'Mini buket mumlar' },
+    { id:'tulips', px:11637590, by:'Tetiana Dubik', ru:'Тюльпаны с бантом', az:'Bantlı lalələr', en:'Tulips with a bow', tr:'Fiyonklu laleler' },
+    { id:'hatbox', px:34416863, by:'Rumeysa Sürücüoğlu', ru:'Букет в шляпной коробке', az:'Qutuda şam buketi', en:'Candle bouquet in a hat box', tr:'Kutuda mum buketi' },
   ];
   // Наши работы: фото из Instagram aroma_candle.az (присланы Фархадом) + кадры из видео
   // o — к каким поводам подходит работа (ny Новый год, wed свадьба, bd день рождения, mom маме, love любимым, corp корпоратив)
@@ -198,22 +198,22 @@
 
   /* ---------- Подбор по поводу + конструктор: тексты ---------- */
   const TX = {
-    ru: { nav_builder:'Конструктор',
+    ru: { gal_more:'Показать все работы', custom_hint:'Фото показывают идею. Готовая свеча может отличаться.', nav_builder:'Конструктор',
       cb_eyebrow:'Конструктор свечи', cb_title:'Соберите свою свечу', cb_lead:'Выберите форму, цвет воска, аромат и надпись. Свеча на картинке меняется сразу, а готовый заказ можно одним нажатием отправить нам в Instagram.',
       cb_shape:'Форма', cb_color:'Цвет воска', cb_scent:'Аромат', cb_text:'Надпись', cb_text_ph:'Например: Любимой маме', cb_text_hint:'До 24 символов. Напишем на бирке или этикетке.', cb_pack:'Упаковка', cb_qty:'Количество',
       cb_send:'Отправить заказ в Instagram', cb_reset:'Начать заново', cb_hi:'Здравствуйте! Хочу заказать свечу из конструктора:', cb_preview:'Так будет выглядеть ваша свеча', cb_note:'Картинка показывает идею. Готовая свеча ручной работы может немного отличаться оттенком.', cb_notes:'Ноты', cb_none:'нет', cb_for:'Повод',
       oc_label:'Подберите по поводу', oc_all:'Все работы', oc_build:'Собрать свечу к этому поводу', oc_ask:'Спросить в Instagram', oc_hi:'Здравствуйте! Подберите, пожалуйста, подарок. Повод:' },
-    az: { nav_builder:'Konstruktor',
+    az: { gal_more:'Bütün işləri göstər', custom_hint:'Şəkillər ideyanı göstərir. Hazır şam fərqlənə bilər.', nav_builder:'Konstruktor',
       cb_eyebrow:'Şam konstruktoru', cb_title:'Öz şamınızı yaradın', cb_lead:'Formanı, mumun rəngini, ətri və yazını seçin. Şəkildəki şam dərhal dəyişir, hazır sifarişi isə bir toxunuşla Instagram-da bizə göndərə bilərsiniz.',
       cb_shape:'Forma', cb_color:'Mumun rəngi', cb_scent:'Ətir', cb_text:'Yazı', cb_text_ph:'Məsələn: Əziz anama', cb_text_hint:'24 simvola qədər. Etiketdə yazacağıq.', cb_pack:'Qablaşdırma', cb_qty:'Say',
       cb_send:'Sifarişi Instagram-a göndərin', cb_reset:'Yenidən başla', cb_hi:'Salam! Konstruktordan şam sifariş etmək istəyirəm:', cb_preview:'Şamınız belə görünəcək', cb_note:'Şəkil ideyanı göstərir. Əl işi olan hazır şamın çaları bir az fərqlənə bilər.', cb_notes:'Notlar', cb_none:'yoxdur', cb_for:'Münasibət',
       oc_label:'Münasibətə görə seçin', oc_all:'Bütün işlər', oc_build:'Bu münasibət üçün şam yaradın', oc_ask:'Instagram-da soruşun', oc_hi:'Salam! Zəhmət olmasa, hədiyyə seçməyə kömək edin. Münasibət:' },
-    en: { nav_builder:'Designer',
+    en: { gal_more:'Show all work', custom_hint:'Photos show the idea. Your finished candle may differ.', nav_builder:'Designer',
       cb_eyebrow:'Candle designer', cb_title:'Design your own candle', cb_lead:'Choose the shape, wax colour, scent and message. The candle in the picture changes as you go, and you can send the finished order to us on Instagram in one tap.',
       cb_shape:'Shape', cb_color:'Wax colour', cb_scent:'Scent', cb_text:'Message', cb_text_ph:'For example: For my dear mum', cb_text_hint:'Up to 24 characters. We’ll write it on the tag or label.', cb_pack:'Wrapping', cb_qty:'Quantity',
       cb_send:'Send order on Instagram', cb_reset:'Start over', cb_hi:'Hello! I’d like to order a candle from the designer:', cb_preview:'This is how your candle will look', cb_note:'The picture shows the idea. The finished handmade candle may differ slightly in shade.', cb_notes:'Notes', cb_none:'none', cb_for:'Occasion',
       oc_label:'Choose by occasion', oc_all:'All works', oc_build:'Design a candle for this occasion', oc_ask:'Ask on Instagram', oc_hi:'Hello! Could you help me choose a gift? Occasion:' },
-    tr: { nav_builder:'Tasarla',
+    tr: { gal_more:'Tüm çalışmaları göster', custom_hint:'Fotoğraflar fikri gösterir. Hazır mum farklı olabilir.', nav_builder:'Tasarla',
       cb_eyebrow:'Mum tasarımcısı', cb_title:'Kendi mumunuzu tasarlayın', cb_lead:'Şekli, mum rengini, kokuyu ve yazıyı seçin. Resimdeki mum anında değişir, hazır siparişi tek dokunuşla Instagram’dan bize gönderebilirsiniz.',
       cb_shape:'Şekil', cb_color:'Mum rengi', cb_scent:'Koku', cb_text:'Yazı', cb_text_ph:'Örneğin: Canım anneme', cb_text_hint:'En fazla 24 karakter. Etikete yazacağız.', cb_pack:'Paketleme', cb_qty:'Adet',
       cb_send:'Siparişi Instagram’dan gönder', cb_reset:'Baştan başla', cb_hi:'Merhaba! Tasarımcıdan mum sipariş etmek istiyorum:', cb_preview:'Mumunuz böyle görünecek', cb_note:'Resim fikri gösterir. El yapımı mumun tonu biraz farklı olabilir.', cb_notes:'Notalar', cb_none:'yok', cb_for:'Özel gün',
@@ -296,7 +296,8 @@
   ];
 
   /* ---------- Состояние ---------- */
-  let lang = localStorage.getItem('ac_lang') || localStorage.getItem('aura_lang') || 'ru';
+  let lang = localStorage.getItem('ac_lang') || localStorage.getItem('aura_lang')
+    || (navigator.languages || [navigator.language || '']).map(l => l.slice(0,2).toLowerCase()).find(l => T[l]) || 'az';
   if (!T[lang]) lang = 'ru';
   const $ = s => document.querySelector(s);
   const t = k => T[lang][k] ?? T.ru[k] ?? k;
@@ -382,7 +383,7 @@
       </article>`).join('') + `
       <article class="card card--idea">
         <a class="card__media card__media--idea" href="#custom">
-          <span class="idea__icons" aria-hidden="true">${['tulip','peony','bubble','rose'].map(k=>`<svg viewBox="0 0 24 24">${ICON[k]}</svg>`).join('')}</span>
+          ${img('work-tulip-pillars', '', 'card__img')}
           <span class="idea__plus" aria-hidden="true">+</span>
         </a>
         <div class="card__body">
@@ -402,7 +403,7 @@
   function renderKinds(){
     $('#kinds').innerHTML = K.map((k, i) => `
       <li><a class="kind" href="${DM}" data-copy="${esc(`${t('idea_hi')} ${k[lang]}`)}" target="_blank" rel="noopener">
-        <img class="kind__img" data-own="img/custom/custom-${i+1}.jpg" data-px="https://images.pexels.com/photos/${k.px}/pexels-photo-${k.px}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900" alt="${k[lang]}" width="720" height="900" decoding="async">
+        <img class="kind__img" data-own="img/custom/custom-${i+1}.webp" data-px="https://images.pexels.com/photos/${k.px}/pexels-photo-${k.px}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900" alt="${k[lang]}" width="720" height="900" loading="lazy" decoding="async">
         <span class="kind__tag">${t('example')}</span>
         <span class="kind__name">${k[lang]}</span>
         <span class="kind__go">${t('ask')} →</span>
@@ -410,10 +411,12 @@
     // Свои фото: img/custom/custom-1.jpg … custom-6.jpg. Пока файла нет — показываем пример с Pexels.
     $('#kinds').querySelectorAll('.kind__img').forEach(im => {
       const useExample = () => { im.closest('.kind').classList.add('is-example'); im.src = im.dataset.px; };
-      if (ownPhotos[im.dataset.own] === true) { im.src = im.dataset.own; return; }
+      if (ownPhotos[im.dataset.own]) { im.src = ownPhotos[im.dataset.own]; return; }
       if (ownPhotos[im.dataset.own] === false) { useExample(); return; }
-      fetch(im.dataset.own, { method: 'HEAD', cache: 'no-cache' })
-        .then(r => { ownPhotos[im.dataset.own] = r.ok; r.ok ? (im.src = im.dataset.own) : useExample(); })
+      const jpg = im.dataset.own.replace('.webp', '.jpg');
+      const has = u => fetch(u, { method: 'HEAD', cache: 'no-cache' }).then(r => r.ok);
+      has(im.dataset.own).then(ok => ok ? im.dataset.own : has(jpg).then(ok => ok && jpg))
+        .then(u => { ownPhotos[im.dataset.own] = u; u ? (im.src = u) : useExample(); })
         .catch(useExample);
     });
   }
@@ -470,7 +473,7 @@
       body = `${bar}
         <p class="qz__count">${t('quiz_step')} ${qStep+1} ${t('quiz_of')} ${total}</p>
         <h3 class="qz__q">${s.q[lang]}</h3>
-        <div class="qz__opts">${s.opts.map((o,i)=>`<button type="button" class="qz__opt ${qAns[s.id]===i?'sel':''}" data-qi="${i}">${qIcon(o)}<span>${o[lang]}</span></button>`).join('')}</div>
+        <div class="qz__opts qz__opts--${s.opts.length}">${s.opts.map((o,i)=>`<button type="button" class="qz__opt ${qAns[s.id]===i?'sel':''}" data-qi="${i}">${qIcon(o)}<span>${o[lang]}</span></button>`).join('')}</div>
         ${s.date ? `<label class="qz__date"><span>${t('quiz_date')}</span><input type="date" id="qzDate" min="${new Date().toISOString().slice(0,10)}"></label>` : ''}
         ${qStep ? `<button type="button" class="qz__back" id="qzBack">← ${t('quiz_back')}</button>` : ''}`;
     } else {
@@ -675,7 +678,8 @@
   $('#cb')?.addEventListener('input', e => { if (e.target.id === 'cbText'){ cbS.text = e.target.value; $('#cbArt').innerHTML = cbSvg(cbS); } });
 
   /* ---------- Подбор по поводу ---------- */
-  let galOcc = 'all';
+  const GAL_FIRST = 10; // сколько работ видно до кнопки «Показать все»
+  let galOcc = 'all', galAll = false;
   function renderOcc(){
     const box = $('#occ'); if (!box) return;
     const cnt = id => GAL.filter(g => g.o.split(' ').includes(id)).length;
@@ -711,9 +715,15 @@
     const list = galOcc === 'all' ? GAL : GAL.filter(g => rank(g) >= 0).sort((a,b) => rank(a) - rank(b));
     // В подборке первая работа крупная, остальные обычные, чтобы сетка не рвалась
     const cls = (g, i) => galOcc === 'all' ? g.c : i === 0 ? 'big' : g.c === 'wide' ? 'wide' : '';
-    $('#gal').innerHTML = list.map((g,i) => `
+    const short = galOcc === 'all' && !galAll && list.length > GAL_FIRST;
+    $('#galMore').hidden = !short;
+    $('#gal').innerHTML = (short ? list.slice(0, GAL_FIRST) : list).map((g,i) => `
       <button class="gal__item ${cls(g,i) ? 'gal__item--'+cls(g,i) : ''}" data-photo="${g.n}" aria-label="${t('photo')} ${i+1}">${img(g.n, `${t('gal_title')} ${i+1}`)}</button>`).join('');
   }
+  $('#galMore').addEventListener('click', () => {
+    galAll = true; renderGallery();
+    $('#gal').children[GAL_FIRST]?.focus({ preventScroll:true });
+  });
   $('#gal').addEventListener('click', e => {
     const b = e.target.closest('[data-photo]'); if (!b) return;
     $('#modalBody').innerHTML = `<div class="photo-view">${img(b.dataset.photo, t('gal_title'), '', true)}</div>`;
@@ -729,10 +739,13 @@
     carousel:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="13" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 15.5V6.6A2.6 2.6 0 0 1 6.6 4h8.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
   };
   IG_ICON.video = IG_ICON.reel;
-  const igDate = d => { try { return new Intl.DateTimeFormat(lang, { day:'numeric', month:'long' }).format(new Date(d)); } catch { return ''; } };
+  const igDate = d => { const x = new Date(d); return isNaN(x) ? '' : `${x.getDate()} ${MONTHS[lang].split(' ')[x.getMonth()]}`; };
   function renderIg(){
     const box = $('#igFeed'); if (!box || !IG?.posts?.length) return;
-    const posts = IG.posts.slice(0, 6);
+    // Обложки видео часто смазаны: если фото хватает, показываем только фото
+    const photos = IG.posts.filter(p => !IG_ICON[p.type] || p.type === 'carousel');
+    const posts = (photos.length >= 4 ? photos : IG.posts).slice(0, 6);
+    $('#igGrid').style.setProperty('--n', posts.length);
     $('#igGrid').innerHTML = posts.map((p,i) => `
       <a class="igpost" href="${esc(p.link)}" target="_blank" rel="noopener" style="--i:${i}" aria-label="${esc(t('ig_open'))}${p.caption ? ': ' + esc(p.caption) : ''}">
         <img src="${esc(p.img)}" alt="${esc(p.alt || p.caption || '')}" loading="lazy" decoding="async"${p.w ? ` width="${p.w}" height="${p.h}"` : ''}>
@@ -840,13 +853,22 @@
     send(text);
   });
 
-  /* ---------- Форма связи ---------- */
-  $('#contactForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const f = new FormData(e.target);
-    const text = `${t('msg_hi')} ${f.get('name')}. ${t('msg_phone')}: ${f.get('phone')}.\n${f.get('msg')||''}`;
-    send(text);
-  });
+  /* ---------- Меню на телефоне ---------- */
+  const burger = $('#burger'), nav = $('#nav');
+  const setMenu = open => { nav.classList.toggle('nav--open', open); burger.setAttribute('aria-expanded', String(open)); };
+  burger.addEventListener('click', e => { e.stopPropagation(); setMenu(burger.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('click', e => { if (e.target.closest('.nav a') || !e.target.closest('.nav')) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && burger.getAttribute('aria-expanded') === 'true') { setMenu(false); burger.focus(); } });
+
+  /* Плавающая кнопка прячется там, где закрывала бы варианты выбора или дублировала кнопки Instagram */
+  if ('IntersectionObserver' in window) {
+    const inView = new Set();
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => e.isIntersecting ? inView.add(e.target) : inView.delete(e.target));
+      $('#waFloat').classList.toggle('is-off', inView.size > 0);
+    }, { rootMargin:'-55% 0px 0px 0px' });
+    ['#hero', '#builder', '#faq', '#contact'].forEach(s => io.observe($(s)));
+  }
 
   /* ---------- Уведомление ---------- */
   let tt;
